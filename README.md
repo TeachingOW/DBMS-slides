@@ -5,7 +5,7 @@ One place for every CS 4550 lecture deck. The 16 PowerPoint decks published on t
 Goals:
 
 1. Fix the existing decks (audit below).
-2. Shorten the SQL deck to fit three meetings.
+2. Keep the SQL deck whole and teach it in at most three meetings (done: three PowerPoint sections).
 3. Add two new lectures: cloud databases and ETL.
 4. Publish student versions through the pipeline in DBMS-teaching-materials (`docs/deck-pipeline.md`), which turns a reviewed deck into the JSON slides on the student site. This repository holds only the decks; no solutions or exams.
 
@@ -35,7 +35,7 @@ Counts are from an automated pass over the PowerPoint files on 2026-12-21 (pytho
 
 | Deck | Problem | Fix |
 |---|---|---|
-| 02 SQL | 217 slides for what is now three meetings | Cut to about 90 slides: keep one worked example per construct, move the rest to the practice labs |
+| 02 SQL | 217 slides for what is now three meetings | Done: no slides cut; the deck has three sections, one per meeting. Session 1 = slides 1–53 (tables, types, keys, constraints, single-table queries); session 2 = 54–143 (foreign keys, joins, set operators, nested and correlated queries); session 3 = 144–217 (aggregation, GROUP BY and HAVING, NULLs, outer joins, practice). Slide 205 is hidden, as before |
 | 02 SQL | Links to old lab pages that no longer exist (`Lab2_3`, `Lab2_4`, `inclass/Lab2` on the DBMS-SQL-Labs site) and an old SQL Fiddle link | Point to the current lab pages, or drop |
 | 03 ER Modeling | 268 slides, 75 without a title, 4 shapes off the slide; the site also carries six variant ER and design decks (`er-v26*`, `db-design*`) | Merge into one deck for two meetings; titles on every slide |
 | 05 Normalization | 195 slides, 10 shapes off the slide | Fix layout; trim to two meetings |
