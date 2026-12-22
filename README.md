@@ -48,6 +48,10 @@ The same JSON slide pages that DBMS-F26 serves are in this repository, so every 
 
 To view it, run `python3 -m http.server 8000` in the repository folder and open `http://localhost:8000/`, which goes to the lecture library. Opening the HTML files straight from disk does not work, because the pages load their JSON with `fetch`.
 
+### Making it public
+
+This repository holds no solutions, keys, grades or exams. The slides and JSON pages are the same ones already public on DBMS-F26; worked "Solution" slides are lecture examples, and the email addresses in the decks are made-up sample data or public college office addresses. A `.nojekyll` file is included so GitHub Pages serves every folder as is. Once the repository is public and Pages is on (Settings, Pages, deploy from the `main` branch, root folder), the slides will be at `https://teachingow.github.io/DBMS-slides/`, which is the address the Brightspace package in DBMS-teaching-materials links to.
+
 ## Key slides
 
 Every slide is kept. The important ones, 223 across all decks, are marked so they stand out:
