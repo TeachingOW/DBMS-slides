@@ -973,6 +973,52 @@
      "title": "Review Questions"
     }
    ]
+  },
+  "content/decks-json/lecture-16-cloud-databases.json": {
+   "pptx": "decks/16_Cloud_Databases.pptx",
+   "slides": [
+    {
+     "number": 3,
+     "title": "Shared responsibility"
+    },
+    {
+     "number": 5,
+     "title": "Read replicas"
+    },
+    {
+     "number": 6,
+     "title": "High availability and failover"
+    },
+    {
+     "number": 7,
+     "title": "Separating storage and compute"
+    },
+    {
+     "number": 11,
+     "title": "Operational database or warehouse?"
+    }
+   ]
+  },
+  "content/decks-json/lecture-17-etl.json": {
+   "pptx": "decks/17_ETL.pptx",
+   "slides": [
+    {
+     "number": 4,
+     "title": "Extract: full or incremental"
+    },
+    {
+     "number": 6,
+     "title": "Transform with SQL"
+    },
+    {
+     "number": 8,
+     "title": "Load so a rerun is safe"
+    },
+    {
+     "number": 9,
+     "title": "Data quality checks"
+    }
+   ]
   }
  }
 }

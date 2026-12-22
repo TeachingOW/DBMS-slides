@@ -7,7 +7,7 @@ Goals:
 1. Fix the existing decks (audit below).
 2. Keep the SQL deck whole and teach it in at most three meetings (done: three PowerPoint sections).
 3. Add two new lectures: cloud databases and ETL.
-4. Mark the important slides without removing any (done: 223 key slides, see below).
+4. Mark the important slides without removing any (done: 232 key slides, see below).
 5. Publish student versions through the pipeline in DBMS-teaching-materials (`docs/deck-pipeline.md`), which turns a reviewed deck into the JSON slides on the student site. This repository holds decks and their web slides only; no solutions or exams.
 
 ## Decks
@@ -30,6 +30,8 @@ Goals:
 | 14_MongoDB.pptx | 27 (short version) | 18 | 18 | 0 | 0 / 0 |
 | 14_MongoDB_Full.pptx | 27-28 | 53 | 12 | 0 | 0 / 0 |
 | 15_Review.pptx | 13, 30 | 107 | 16 | 1 | 2 / 0 |
+| 16_Cloud_Databases.pptx | 28 | 13 | 0 | 0 | 7 / 1 |
+| 17_ETL.pptx | 29 | 13 | 0 | 0 | 5 / 0 |
 Counts are from an automated pass over the PowerPoint files on 2026-12-21 (python-pptx). Repeated titles are common because many slides build a diagram step by step, so they are not counted as problems.
 
 ## Web slides (JSON presentations)
@@ -39,9 +41,9 @@ The same JSON slide pages that DBMS-F26 serves are in this repository, so every 
 | Folder | What it holds |
 |---|---|
 | `decks/` | The PowerPoint files, the only copy (the web pages link here for download) |
-| `content/decks-json/` | 26 JSON decks (schema 1.3), one per web presentation |
+| `content/decks-json/` | 28 JSON decks (schema 1.3), one per web presentation |
 | `content/pages/`, `content/site.json` | Page content and the route list, as in DBMS-F26 |
-| `lectures/library/` | One page per lecture (01, 03 to 15), plus the index; SQL opens the reviewed deck below |
+| `lectures/library/` | One page per lecture (01, 03 to 17), plus the index; SQL opens the reviewed deck below |
 | `presentations/editable/`, `presentations/reviewed/` | The other F26 presentations, including `reviewed/lecture-02-sql` and `reviewed/lecture-14-mongodb` |
 | `assets/` | Pictures used by the JSON slides |
 | `runtime/` | The F26 page loader and viewers, plus `key-slides.js` and `key-slides.css` |
@@ -54,7 +56,7 @@ This repository holds no solutions, keys, grades or exams. The slides and JSON p
 
 ## Key slides
 
-Every slide is kept. The important ones, 223 across all decks, are marked so they stand out:
+Every slide is kept. The important ones, 232 across all decks, are marked so they stand out:
 
 - In PowerPoint, each key slide has a gold "★ Key slide" label at the top right (a shape named `KeySlideMarker`, so it can be found or removed by script).
 - In the web viewer, a key slide gets a gold outline and a "★ Key slide" badge, and a bar under the slide controls has "Next key slide" and a list of the deck's key slides.
@@ -85,9 +87,11 @@ The web slides' static pictures (`assets/reviewed-media`, shown by the "static r
 
 ## New lectures
 
-| Deck | Status | Outline |
+| Deck | Status | What it covers |
 |---|---|---|
-| 16 Cloud Databases | To write | Managed relational databases (Amazon RDS and Aurora, Cloud SQL, Azure SQL), separation of storage and compute, serverless and autoscaling, read replicas and failover, cloud data warehouses (BigQuery, Snowflake, Redshift), cost and lock-in, and a short MySQL-on-the-cloud demo |
-| 17 ETL | To write | Extract, transform, load versus ELT, batch versus change data capture, staging tables, data quality checks, idempotent loads and upserts in MySQL, scheduling, and a small pipeline loading CSV into MySQL with Python |
+| 16 Cloud Databases | Done (2026-12-22), 13 slides, overview | Managed MySQL services and the shared-responsibility split, backups and point-in-time recovery, read replicas and lag, failover and retrying transactions, storage and compute separation (Aurora), scaling writes, serverless, cost, operational database versus warehouse, choosing a service |
+| 17 ETL and Data Pipelines | Done (2026-12-22), 13 slides, overview | Why move data, ETL versus ELT, incremental extracts with a watermark, staging tables and LOAD DATA, cleaning with SQL, removing duplicates with ROW_NUMBER, idempotent loads with ON DUPLICATE KEY UPDATE, quality checks, a small Connector/Python pipeline, scheduling and change data capture |
 
-ETL and cloud warehouses also appear in CS 6030 Data Warehousing; these decks stay at the introductory level and point there for depth.
+Both decks are short overviews placed after MongoDB (meetings 28 and 29). The full treatment is in CS 6030 Data Warehousing: cloud warehouses in sessions 1 and 8; dimensional design and slowly changing dimensions in sessions 4 and 5; ELT with dbt in session 6; ETL, change data capture, orchestration and data quality in session 9; lakehouse in session 13; streaming in session 14. The decks say so on their first and last slides, and do not repeat that material.
+
+They are built by `tools/build_overview_decks.py` in the style of the short MongoDB deck, and their web slides by `tools/add_overview_web.py` (it uses the course converter in DBMS-teaching-materials). Edit the text in `build_overview_decks.py` and run both again.

@@ -850,6 +850,114 @@
         "\n    "
        ]
       },
+      {
+       "tag": "li",
+       "children": [
+        "\n      ",
+        {
+         "tag": "h2",
+         "children": [
+          "Cloud Databases"
+         ]
+        },
+        "\n      ",
+        {
+         "tag": "p",
+         "children": [
+          "Managed services, backups, replicas, failover, storage and compute, cost. Depth in CS 6030."
+         ]
+        },
+        "\n      ",
+        {
+         "tag": "p",
+         "children": [
+          {
+           "tag": "a",
+           "attrs": {
+            "href": "16_Cloud_Databases/index.html"
+           },
+           "children": [
+            "Open slides"
+           ]
+          },
+          "\n        ",
+          {
+           "tag": "a",
+           "attrs": {
+            "href": "../../decks/16_Cloud_Databases.pptx",
+            "download": ""
+           },
+           "children": [
+            "PowerPoint"
+           ]
+          },
+          "\n        ",
+          {
+           "tag": "span",
+           "children": [
+            "13 slides"
+           ]
+          }
+         ]
+        },
+        "\n    "
+       ]
+      },
+      "\n    ",
+      {
+       "tag": "li",
+       "children": [
+        "\n      ",
+        {
+         "tag": "h2",
+         "children": [
+          "ETL and Data Pipelines"
+         ]
+        },
+        "\n      ",
+        {
+         "tag": "p",
+         "children": [
+          "Incremental extracts, staging, cleaning, idempotent loads and quality checks in MySQL. Depth in CS 6030."
+         ]
+        },
+        "\n      ",
+        {
+         "tag": "p",
+         "children": [
+          {
+           "tag": "a",
+           "attrs": {
+            "href": "17_ETL/index.html"
+           },
+           "children": [
+            "Open slides"
+           ]
+          },
+          "\n        ",
+          {
+           "tag": "a",
+           "attrs": {
+            "href": "../../decks/17_ETL.pptx",
+            "download": ""
+           },
+           "children": [
+            "PowerPoint"
+           ]
+          },
+          "\n        ",
+          {
+           "tag": "span",
+           "children": [
+            "13 slides"
+           ]
+          }
+         ]
+        },
+        "\n    "
+       ]
+      },
+      "\n    ",
       "\n    ",
       {
        "tag": "li",

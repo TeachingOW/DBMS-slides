@@ -376,6 +376,32 @@
         "runtime/key-slides.js"
       ],
       "deck": "content/decks-json/lecture-14-mongodb.json"
+    },
+    "lectures/library/16_Cloud_Databases/index.html": {
+      "document": "content/pages/lectures/library/16_Cloud_Databases/index.json",
+      "styles": [
+        "lectures/library/library.css",
+        "runtime/key-slides.css"
+      ],
+      "data": [],
+      "scripts": [
+        "lectures/library/viewer.js",
+        "runtime/key-slides.js"
+      ],
+      "deck": "content/decks-json/lecture-16-cloud-databases.json"
+    },
+    "lectures/library/17_ETL/index.html": {
+      "document": "content/pages/lectures/library/17_ETL/index.json",
+      "styles": [
+        "lectures/library/library.css",
+        "runtime/key-slides.css"
+      ],
+      "data": [],
+      "scripts": [
+        "lectures/library/viewer.js",
+        "runtime/key-slides.js"
+      ],
+      "deck": "content/decks-json/lecture-17-etl.json"
     }
   }
 }
