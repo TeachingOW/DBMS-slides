@@ -62,19 +62,26 @@ Every slide is kept. The important ones, 223 across all decks, are marked so the
 
 ## Audit: what to fix
 
+Fixes in the "Done" rows were made by `tools/fix_decks.py` (PowerPoint) and `tools/sync_json.py` (web slides) on 2026-12-22. No slide was removed: every deck has the same number of slides as before. What each fix changed, slide by slide, is in `tools/fix-report.json`.
+
 | Deck | Problem | Fix |
 |---|---|---|
 | 02 SQL | 217 slides for what is now three meetings | Done: no slides cut; the deck has three sections, one per meeting. Session 1 = slides 1–53 (tables, types, keys, constraints, single-table queries); session 2 = 54–143 (foreign keys, joins, set operators, nested and correlated queries); session 3 = 144–217 (aggregation, GROUP BY and HAVING, NULLs, outer joins, practice). Slide 205 is hidden, as before |
-| 02 SQL | Links to old lab pages that no longer exist (`Lab2_3`, `Lab2_4`, `inclass/Lab2` on the DBMS-SQL-Labs site) and an old SQL Fiddle link | Point to the current lab pages, or drop |
-| 03 ER Modeling | 268 slides, 75 without a title, 4 shapes off the slide; the site also carries six variant ER and design decks (`er-v26*`, `db-design*`) | Merge into one deck for two meetings; titles on every slide |
-| 05 Normalization | 195 slides, 10 shapes off the slide | Fix layout; trim to two meetings |
-| 06 Window Functions | Mixes MySQL and PostgreSQL syntax (101 and 87 mentions); 88 slides without a title; links to MySQL 8.0 docs | MySQL 8.4 only, as the course now uses MySQL; titles; update links |
-| 07 Recursive SQL | Only 15 slides; links to `inclass/Lab4`, which no longer exists | Add worked hierarchy and graph examples; fix the link |
-| 08 Stored Programs | Links to MySQL 8.0 docs and mysqltutorial.org | Update to MySQL 8.4 docs |
-| 13 Transactions | 183 slides across four meetings; loads `inclass/users.sql` from DBMS-SQL-Labs, which no longer exists at that path (it is now `sql/users.sql`) | Fix the data link; split by meeting |
-| 14 MongoDB | Two versions (18 and 53 slides); the short one has no slide titles | Keep one deck |
-| 01 Introduction | The site has three introduction decks (`intro`, `lecture1`, `lecture-01-introduction`); `intro` says Spring 2026 | Keep one; no term dates |
-| All | Several decks still show the PostgreSQL syntax used by the fall 2026 labs | Change graded examples to MySQL 8.4 |
+| All | 296 slides had no slide title, so the outline, screen readers and the web viewer could not name them | Done: every slide now has a title. 148 headings drawn as text boxes became real titles with the same look; the other 148 slides (diagram build-ups, pictures) got a hidden title, named after the slide before plus "(continued)", or the key-slide title. A hidden title is marked hidden and sits just above the slide, so it does not show |
+| All | About 40 shapes hung past the slide edge | Done for text boxes, tables and groups (made narrower or shorter, or moved in). Left as they are: titles that sit at the edge by design, diagram lines and braces, and filled boxes in diagrams (23 shapes). Five slide-number boxes placed entirely off the Triggers slides were removed |
+| 02 SQL | Links to old lab pages that no longer exist (`Lab2_3`, `Lab2_4`, `inclass/Lab2` on the DBMS-SQL-Labs site), an old SQL Fiddle link and a short link to it | Done: pointed to the current aggregation and set/nested query labs |
+| 03 ER Modeling | 268 slides; the site also carries six variant ER and design decks (`er-v26*`, `db-design*`) | Titles and layout done. Open: merge into one deck for two meetings. Slide 117 links `erd.sql` in a personal OneDrive folder; check it before the repository is public |
+| 05 Normalization | 195 slides, shapes off the slide | Layout done. Open: trim to two meetings |
+| 06 Window Functions | PostgreSQL syntax in a MySQL deck; 88 slides without a title; links to MySQL 8.0 docs | Done: `::numeric` casts became `ROUND(...)`, `SERIAL` became `INT AUTO_INCREMENT PRIMARY KEY`, curly quotes in the `emp` setup became straight quotes, the GROUPS frame mode (not in MySQL) is noted as missing, the PostgreSQL docs link points to MySQL 8.4, "MySQL 8.0+" reads "MySQL 8.4", and the stray "N / 85" page numbers from the source deck were removed. The query output is still in the psql table layout. The credit to Bruce Momjian's "Postgres Window Magic" stays, as its licence requires |
+| 07 Recursive SQL | Only 15 slides; links to `inclass/Lab4`, which no longer exists | Link done (window and recursive lab). Open: add worked hierarchy and graph examples |
+| 08 Stored Programs | Links to MySQL 8.0 docs and mysqltutorial.org | MySQL docs done (8.4). The mysqltutorial.org link was not checked |
+| 13 Transactions | 183 slides across four meetings; loads `inclass/users.sql`, now `sql/users.sql` | Data link done. Open: split by meeting |
+| 01, 10, 12 | Links to Stanford activity notebooks (`Lecture_1_1.ipynb`) that are not in any repository | Done: the dead links were removed; the slide text stays |
+| 14 MongoDB | Two versions (18 and 53 slides); the short one had no slide titles | Titles done. Open: keep one deck |
+| 01 Introduction | The site has three introduction decks (`intro`, `lecture1`, `lecture-01-introduction`); `intro` says Spring 2026 | Open: keep one; no term dates |
+| All | Several decks still show the PostgreSQL syntax used by the fall 2026 labs | Open outside the window deck: change graded examples to MySQL 8.4 |
+
+The web slides' static pictures (`assets/reviewed-media`, shown by the "static reference" toggle) were not regenerated, so they still show the old text on the changed slides.
 
 ## New lectures
 

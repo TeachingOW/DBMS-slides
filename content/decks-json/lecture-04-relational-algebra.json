@@ -41497,7 +41497,7 @@
       "id": "authored:2be2c14f00d641699f0ece5a0a4ea2fc",
       "source_part": "ppt/slides/slide24.xml",
       "number": 24,
-      "title": "Notation: R1 ⋈ R2",
+      "title": "Five basic operators: (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -47079,7 +47079,7 @@
       "id": "authored:5bc65eb286a44bc8a4915275f2b9409c",
       "source_part": "ppt/slides/slide26.xml",
       "number": 26,
-      "title": "𝑆𝑡𝑢𝑑𝑒𝑛𝑡𝑠 ⋈𝑃𝑒𝑜𝑝𝑙𝑒",
+      "title": "Another example:",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -66228,7 +66228,7 @@
       "id": "authored:53d51ff325c5473985aabb41234f549e",
       "source_part": "ppt/slides/slide38.xml",
       "number": 38,
-      "title": "Five basic operators:",
+      "title": "What you will learn about in this section (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -75965,7 +75965,7 @@
       "id": "authored:7f1135ad967f4e3093267cd2bff56451",
       "source_part": "ppt/slides/slide43.xml",
       "number": 43,
-      "title": "Equi-join (⋈ A=B)",
+      "title": "Theta Join (⋈q) (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -85839,7 +85839,7 @@
       "id": "authored:e1adac2698aa470eb18b06829474988d",
       "source_part": "ppt/slides/slide47.xml",
       "number": 47,
-      "title": "Theta Join (⋈q)",
+      "title": "Fancier RA (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -88475,7 +88475,7 @@
       "id": "authored:e3c49409ca0b4d818017ebe7b3201d7b",
       "source_part": "ppt/slides/slide48.xml",
       "number": 48,
-      "title": "Equi-join (⋈ A=B)",
+      "title": "Fancier RA (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -91365,7 +91365,7 @@
       "id": "authored:b1054b0250834c6cbf8edbd79cf308aa",
       "source_part": "ppt/slides/slide49.xml",
       "number": 49,
-      "title": "Semijoin (⋉)",
+      "title": "Fancier RA (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -140207,7 +140207,7 @@
       "id": "authored:3d7e40caa0fd42c491e15036d9a4c5b3",
       "source_part": "ppt/slides/slide73.xml",
       "number": 73,
-      "title": "EXPLAIN",
+      "title": "SQL (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -142637,7 +142637,7 @@
       "id": "authored:4fc215018efc47f9a48f5190436391b4",
       "source_part": "ppt/slides/slide75.xml",
       "number": 75,
-      "title": "Returns all tuples which satisfy a condition",
+      "title": "Keep in mind: RA operates on sets! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -145295,7 +145295,7 @@
       "id": "authored:0f745e2faf2d45e98a969013ae2596f8",
       "source_part": "ppt/slides/slide76.xml",
       "number": 76,
-      "title": "Returns all tuples which satisfy a condition",
+      "title": "Keep in mind: RA operates on sets! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -147953,7 +147953,7 @@
       "id": "authored:640d0c649cc64905983b02afed5c7f59",
       "source_part": "ppt/slides/slide77.xml",
       "number": 77,
-      "title": "sSalary > 40000 (Employee)",
+      "title": "Another example:",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -149220,7 +149220,7 @@
       "id": "authored:ddf41ed8b8e34def9b0eb287ccb76da2",
       "source_part": "ppt/slides/slide78.xml",
       "number": 78,
-      "title": "Eliminates columns, then removes duplicates",
+      "title": "Another example: (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -151761,7 +151761,7 @@
       "id": "authored:35fbbc96d28a4d63ad9a4b271bb3ad96",
       "source_part": "ppt/slides/slide79.xml",
       "number": 79,
-      "title": "Eliminates columns, then removes duplicates",
+      "title": "Another example: (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -154302,7 +154302,7 @@
       "id": "authored:44d5d80fa3f84943aa9b79cac07b63ec",
       "source_part": "ppt/slides/slide80.xml",
       "number": 80,
-      "title": "P Name,Salary (Employee)",
+      "title": "Another example:",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -157774,7 +157774,7 @@
       "id": "authored:0d14d759f13e415a9ba6d23957b5a7b6",
       "source_part": "ppt/slides/slide82.xml",
       "number": 82,
-      "title": "Each tuple in R1 with each tuple in R2",
+      "title": "Note that RA Operators are Compositional! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -160207,7 +160207,7 @@
       "id": "authored:a1295ba53f4143dd8cdef28388c8e9af",
       "source_part": "ppt/slides/slide83.xml",
       "number": 83,
-      "title": "𝑆𝑡𝑢𝑑𝑒𝑛𝑡𝑠 × 𝑃𝑒𝑜𝑝𝑙𝑒",
+      "title": "Another example:",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -161879,7 +161879,7 @@
       "id": "authored:b90157a92ef342c3bfc1c005afe4da53",
       "source_part": "ppt/slides/slide84.xml",
       "number": 84,
-      "title": "Changes the schema, not the instance",
+      "title": "Another example: (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -164942,7 +164942,7 @@
       "id": "authored:d846a85501e242c1b0024cad4f3458c3",
       "source_part": "ppt/slides/slide85.xml",
       "number": 85,
-      "title": "𝜌𝑠𝑡𝑢𝑑𝐼𝑑,𝑛𝑎𝑚𝑒,𝑔𝑟𝑎𝑑𝑒𝑃𝑡𝐴𝑣𝑔(𝑆𝑡𝑢𝑑𝑒𝑛𝑡𝑠)",
+      "title": "Another example:",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -166371,7 +166371,7 @@
       "id": "authored:17d13a90e26748158165af591528ec06",
       "source_part": "ppt/slides/slide86.xml",
       "number": 86,
-      "title": "Notation: R1 ⋈ R2",
+      "title": "Another example: (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -170700,7 +170700,7 @@
       "id": "authored:a9782bdfad734cadb8cb624e6b518213",
       "source_part": "ppt/slides/slide87.xml",
       "number": 87,
-      "title": "𝑆𝑡𝑢𝑑𝑒𝑛𝑡𝑠 ⋈𝑃𝑒𝑜𝑝𝑙𝑒",
+      "title": "Another example:",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -179380,7 +179380,7 @@
       "id": "authored:800aad4589f247d38db9427d7f922950",
       "source_part": "ppt/slides/slide92.xml",
       "number": 92,
-      "title": "Each tuple in R1 with each tuple in R2",
+      "title": "Note that RA Operators are Compositional! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -181813,7 +181813,7 @@
       "id": "authored:f10ed362c45244c484611193ad171f4c",
       "source_part": "ppt/slides/slide93.xml",
       "number": 93,
-      "title": "𝑆𝑡𝑢𝑑𝑒𝑛𝑡𝑠 × 𝑃𝑒𝑜𝑝𝑙𝑒",
+      "title": "Another example:",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -183485,7 +183485,7 @@
       "id": "authored:d04f97d3d5f9477180fd7947f5f7664e",
       "source_part": "ppt/slides/slide94.xml",
       "number": 94,
-      "title": "Changes the schema, not the instance",
+      "title": "Another example: (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -186548,7 +186548,7 @@
       "id": "authored:4843a8dbeccb4c9ebf178507ff1de200",
       "source_part": "ppt/slides/slide95.xml",
       "number": 95,
-      "title": "𝜌𝑠𝑡𝑢𝑑𝐼𝑑,𝑛𝑎𝑚𝑒,𝑔𝑟𝑎𝑑𝑒𝑃𝑡𝐴𝑣𝑔(𝑆𝑡𝑢𝑑𝑒𝑛𝑡𝑠)",
+      "title": "Another example:",
       "subtitle": null,
       "hidden": false,
       "content": [

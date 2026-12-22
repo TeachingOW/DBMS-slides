@@ -47014,7 +47014,7 @@
       "id": "authored:0ce1707d187d4afbaf525b69e7d4968c",
       "source_part": "ppt/slides/slide11.xml",
       "number": 11,
-      "title": "Random Access Memory (RAM) or Main Memory:",
+      "title": "High-level: Disk vs. Main Memory",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -51597,7 +51597,7 @@
       "id": "authored:54c4bc31624d4d92a554a1fc1c69aafd",
       "source_part": "ppt/slides/slide13.xml",
       "number": 13,
-      "title": "Keep in mind the tradeoffs here as motivation for the mechanisms we introduce",
+      "title": "High-level: Disk vs. Main Memory",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -163304,7 +163304,7 @@
       "id": "authored:9c37603a09a448b18ee1c5e7302d0ab5",
       "source_part": "ppt/slides/slide75.xml",
       "number": 75,
-      "title": "Occurring with / because of a RW conflict",
+      "title": "Classic Anomalies with Interleaved Execution",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -166210,7 +166210,7 @@
       "id": "authored:b799ef7283c74aa0a5082d4564e24a84",
       "source_part": "ppt/slides/slide76.xml",
       "number": 76,
-      "title": "Occurring with / because of a WR conflict",
+      "title": "Classic Anomalies with Interleaved Execution",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -193650,7 +193650,7 @@
       "id": "authored:d3e5cd890d314c59bd42c0a3dc5a69fe",
       "source_part": "ppt/slides/slide83.xml",
       "number": 83,
-      "title": "Serial Schedule:",
+      "title": "What can we say about “good” vs. “bad” conflict graphs?",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -245276,7 +245276,7 @@
       "id": "authored:5a9d3af0a27342f79ce7cebd6ae20b8a",
       "source_part": "ppt/slides/slide101.xml",
       "number": 101,
-      "title": "Occurring with / because of a RW conflict",
+      "title": "Classic Anomalies with Interleaved Execution",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -248182,7 +248182,7 @@
       "id": "authored:5f74e2b465ad4132863d9aaac5f65358",
       "source_part": "ppt/slides/slide102.xml",
       "number": 102,
-      "title": "Occurring with / because of a WR conflict",
+      "title": "Classic Anomalies with Interleaved Execution",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -272991,7 +272991,7 @@
       "id": "authored:8d21b95eb812435eac9e3165a115ed5d",
       "source_part": "ppt/slides/slide110.xml",
       "number": 110,
-      "title": "DBMS-F26",
+      "title": "Ways of Defining “Good” vs. “Bad” Schedules (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -296628,7 +296628,7 @@
       "id": "authored:ea8f9b5e9718430e91a22568c48ceae1",
       "source_part": "ppt/slides/slide117.xml",
       "number": 117,
-      "title": "DBMS-F26",
+      "title": "The Conflict Graph (continued)",
       "subtitle": null,
       "hidden": true,
       "content": [
@@ -300621,7 +300621,7 @@
       "id": "authored:47ce833e79f347ce876c389a5ae3e5ce",
       "source_part": "ppt/slides/slide118.xml",
       "number": 118,
-      "title": "Serial Schedule:",
+      "title": "What can we say about “good” vs. “bad” conflict graphs?",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -308826,7 +308826,7 @@
       "id": "authored:82b2f9b1e5e4435ea476191f9d71ceb5",
       "source_part": "ppt/slides/slide119.xml",
       "number": 119,
-      "title": "DBMS-F26",
+      "title": "What can we say about “good” vs. “bad” conflict graphs? (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -311249,7 +311249,7 @@
       "id": "authored:867507bef4954f78ac4f70a302969c14",
       "source_part": "ppt/slides/slide120.xml",
       "number": 120,
-      "title": "Serial Schedule:",
+      "title": "What can we say about “good” vs. “bad” conflict graphs?",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -323716,7 +323716,7 @@
       "id": "authored:311311c73f294ef9af1a18062c47af8d",
       "source_part": "ppt/slides/slide127.xml",
       "number": 127,
-      "title": "Consider the following two transactions and schedule (time goes from left to right). Is this",
+      "title": "Consider the following two transactions and schedule (time goes from left to right). Is this schedule conflict-serializable? Explain why or why not.",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -335808,7 +335808,7 @@
             "x": 975333,
             "y": 3132709,
             "width": 10515600,
-            "height": 4351339,
+            "height": 4106291,
             "rotation_60000deg": 0,
             "flipH": false,
             "flipV": false
@@ -342751,7 +342751,7 @@
       "id": "authored:84b23a7e719b4038800d57cab1772ede",
       "source_part": "ppt/slides/slide137.xml",
       "number": 137,
-      "title": "Isolation Levels",
+      "title": "(ACID Properties) Isolation (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -350641,11 +350641,11 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "SQL data: https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql"
+            "SQL data: https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql"
           ],
           "rich_paragraphs": [
             {
-              "text": "SQL data: https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql",
+              "text": "SQL data: https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql",
               "level": 0,
               "alignment": null,
               "runs": [
@@ -350658,7 +350658,7 @@
                   }
                 },
                 {
-                  "text": "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql",
+                  "text": "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql",
                   "style": {
                     "sz": "2133"
                   }
@@ -351280,11 +351280,11 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "SQL data: https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql"
+            "SQL data: https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql"
           ],
           "rich_paragraphs": [
             {
-              "text": "SQL data: https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql",
+              "text": "SQL data: https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql",
               "level": 0,
               "alignment": null,
               "runs": [
@@ -351297,7 +351297,7 @@
                   }
                 },
                 {
-                  "text": "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql",
+                  "text": "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql",
                   "style": {
                     "sz": "2133"
                   }
@@ -351696,7 +351696,7 @@
       "animation_timing_xml": null,
       "speaker_notes": "",
       "source_links": [
-        "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql"
+        "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql"
       ],
       "provenance": {
         "slide_id": "lecture-13-transactions:573",
@@ -351741,7 +351741,7 @@
         "reference_repair": null
       },
       "website_links": [
-        "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql"
+        "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql"
       ]
     },
     {
@@ -372672,7 +372672,7 @@
       "id": "authored:aa9536b76b904e7499f3b23316d1fef4",
       "source_part": "ppt/slides/slide160.xml",
       "number": 160,
-      "title": "DBMS-F26",
+      "title": "Example V (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -386768,7 +386768,7 @@
       "id": "authored:8ea8690405bb48e0adfd33b5c0f20e3b",
       "source_part": "ppt/slides/slide168.xml",
       "number": 168,
-      "title": "DBMS-F26",
+      "title": "Strict 2PL (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -408825,7 +408825,7 @@
       "id": "authored:066b665700254dd38ecc4b72d84b5027",
       "source_part": "ppt/slides/slide178.xml",
       "number": 178,
-      "title": "R(A)",
+      "title": "Presentation on Isolation Levels (continued)",
       "subtitle": null,
       "hidden": true,
       "content": [
@@ -413151,7 +413151,7 @@
       "id": "authored:dda87eaa7c434f738ec2d906069b7862",
       "source_part": "ppt/slides/slide180.xml",
       "number": 180,
-      "title": "Transactions",
+      "title": "Transactions (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -413430,7 +413430,7 @@
             "x": 1743433,
             "y": 6296573,
             "width": 8301888,
-            "height": 1569660,
+            "height": 942427,
             "rotation_60000deg": 0,
             "flipH": false,
             "flipV": false
@@ -414427,7 +414427,7 @@
       "id": "authored:023b1963c83c4dacbc5f02b184b6915f",
       "source_part": "ppt/slides/slide181.xml",
       "number": 181,
-      "title": "Transactions made a promise to the programmer about complexities they didn't have to worry about",
+      "title": "Transactions (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -415722,7 +415722,7 @@
       "id": "authored:92e10e49a98a4bde841bc7a3d923223a",
       "source_part": "ppt/slides/slide182.xml",
       "number": 182,
-      "title": "Transactions",
+      "title": "Transactions (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [

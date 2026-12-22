@@ -100897,7 +100897,7 @@
       "id": "authored:5792bda83968418ca15ac700f1b17372",
       "source_part": "ppt/slides/slide36.xml",
       "number": 36,
-      "title": "Currently",
+      "title": "Constraints in E/R Diagrams (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -117312,7 +117312,7 @@
       "id": "authored:3469bbec8d0f418cb90554dcd9ae146e",
       "source_part": "ppt/slides/slide39.xml",
       "number": 39,
-      "title": "There can only be one relationship for every unique combination of entities",
+      "title": "RECALL: Mathematical def. of Relationship (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -183491,7 +183491,7 @@
       "id": "authored:aac22a1726584fbc9297b2e0c254d67a",
       "source_part": "ppt/slides/slide62.xml",
       "number": 62,
-      "title": "R(A,B,C,D,E)",
+      "title": "BCNF Decomposition Algorithm (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -196616,7 +196616,7 @@
           "object_type": "sp",
           "shape_id": "3",
           "bounds_emu": {
-            "x": 3759427,
+            "x": 3117928,
             "y": 1690688,
             "width": 9074072,
             "height": 1200329,
@@ -272191,7 +272191,7 @@
       "id": "authored:1963a5ef2c2f48cb8d606dbd2d2cf388",
       "source_part": "ppt/slides/slide88.xml",
       "number": 88,
-      "title": "DBMS-F26",
+      "title": "This is in 2NF (Why not 3NF?) (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -273000,7 +273000,7 @@
       "id": "authored:8f4533af4b5d43f7853f061cbd19bc22",
       "source_part": "ppt/slides/slide89.xml",
       "number": 89,
-      "title": "DBMS-F26",
+      "title": "This is in 2NF (Why not 3NF?) (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -275586,7 +275586,7 @@
       "id": "authored:9f0343b27d10404f8993d42129343532",
       "source_part": "ppt/slides/slide91.xml",
       "number": 91,
-      "title": "What is the key for R if F = {{A, B} → C, {B, D} → {E, F}, {A, D} → {G, H}, A → I, H → J }? Demonstrate it using inference rules. Decompose R in 2NF then 3NF in this case",
+      "title": "2NF -> 3NF (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -279164,7 +279164,7 @@
       "id": "authored:f769b11cb30e4131b3120d4ed3874ce4",
       "source_part": "ppt/slides/slide93.xml",
       "number": 93,
-      "title": "Deadlock exists as there is a cycle",
+      "title": "Deadlock (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -281282,7 +281282,7 @@
       "id": "authored:3af88d2fdccd4a158b5ac7a4b2b666e7",
       "source_part": "ppt/slides/slide94.xml",
       "number": 94,
-      "title": "What are the conflicts and implied transaction precedence for the following schedule:",
+      "title": "Deadlock (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -282259,7 +282259,7 @@
       "id": "authored:5c773102254842779fb0146e320c1f6d",
       "source_part": "ppt/slides/slide95.xml",
       "number": 95,
-      "title": "What are the conflicts and implied transaction precedence for the following schedule:",
+      "title": "Deadlock (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -284514,7 +284514,7 @@
       "id": "authored:9a827d60e7d64cc789a5fa1ed3251b1d",
       "source_part": "ppt/slides/slide96.xml",
       "number": 96,
-      "title": "Draw the Precedence Graph for the schedule and indicate if it is conflict serializable",
+      "title": "Deadlock (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -288001,7 +288001,7 @@
       "id": "authored:2908bee06b4d4f83a9971a121576746b",
       "source_part": "ppt/slides/slide99.xml",
       "number": 99,
-      "title": "CREATE TABLE Person(pid integer primary key,",
+      "title": "Q1 (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -290825,7 +290825,7 @@
       "id": "authored:12ab949edd9b4467acb7d0aaca0cf1c4",
       "source_part": "ppt/slides/slide101.xml",
       "number": 101,
-      "title": "Answer 1",
+      "title": "Q1 (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -295572,7 +295572,7 @@
       "id": "authored:378e4882330b41ab8177035096942b2d",
       "source_part": "ppt/slides/slide104.xml",
       "number": 104,
-      "title": "INSERT INTO Relationship",
+      "title": "Q2 continued",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -296881,7 +296881,7 @@
       "id": "authored:f7b4114af8564aac856b2e49d5968fe3",
       "source_part": "ppt/slides/slide105.xml",
       "number": 105,
-      "title": "Consider a relation R(A, B, C, D, E) that satisfies the following functional dependencies",
+      "title": "Q2 continued",
       "subtitle": null,
       "hidden": false,
       "content": [

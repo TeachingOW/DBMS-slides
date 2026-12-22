@@ -5180,7 +5180,7 @@
           "placeholder_idx": "1",
           "paragraphs": [
             "None of this is original, look at it as a digest from: http://dev.mysql.com/doc/.",
-            "More specifically, we’ll be talking about material found in: https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html."
+            "More specifically, we’ll be talking about material found in: https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html."
           ],
           "rich_paragraphs": [
             {
@@ -5241,7 +5241,7 @@
               }
             },
             {
-              "text": "More specifically, we’ll be talking about material found in: https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html.",
+              "text": "More specifically, we’ll be talking about material found in: https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html.",
               "level": 0,
               "alignment": null,
               "runs": [
@@ -5257,7 +5257,7 @@
                   }
                 },
                 {
-                  "text": "https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html",
+                  "text": "https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -5655,7 +5655,7 @@
           "placeholder_idx": "1",
           "paragraphs": [
             "None of this is original, look at it as a digest from: http://dev.mysql.com/doc/.",
-            "More specifically, we’ll be talking about material found in: https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html."
+            "More specifically, we’ll be talking about material found in: https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html."
           ],
           "rich_paragraphs": [
             {
@@ -5716,7 +5716,7 @@
               }
             },
             {
-              "text": "More specifically, we’ll be talking about material found in: https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html.",
+              "text": "More specifically, we’ll be talking about material found in: https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html.",
               "level": 0,
               "alignment": null,
               "runs": [
@@ -5732,7 +5732,7 @@
                   }
                 },
                 {
-                  "text": "https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html",
+                  "text": "https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -6182,7 +6182,7 @@
       "speaker_notes": "",
       "source_links": [
         "http://dev.mysql.com/doc/",
-        "https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html"
+        "https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html"
       ],
       "provenance": {
         "slide_id": "lecture-08-stored-programs:340",
@@ -6228,7 +6228,7 @@
       },
       "website_links": [
         "http://dev.mysql.com/doc/",
-        "https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html"
+        "https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html"
       ]
     },
     {
@@ -45416,7 +45416,7 @@
       "id": "authored:815d95040f294d758be425a70de71d21",
       "source_part": "ppt/slides/slide36.xml",
       "number": 36,
-      "title": "SQL Triggers",
+      "title": "Another Example of Functions (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -47601,12 +47601,12 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "Please see: https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html",
+            "Please see: https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html",
             "for the complete specification for triggers."
           ],
           "rich_paragraphs": [
             {
-              "text": "Please see: https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html",
+              "text": "Please see: https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html",
               "level": 0,
               "alignment": null,
               "runs": [
@@ -47617,7 +47617,7 @@
                   }
                 },
                 {
-                  "text": "https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html",
+                  "text": "https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html",
                   "style": {
                     "sz": "2400"
                   }
@@ -48320,12 +48320,12 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "Please see: https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html",
+            "Please see: https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html",
             "for the complete specification for triggers."
           ],
           "rich_paragraphs": [
             {
-              "text": "Please see: https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html",
+              "text": "Please see: https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html",
               "level": 0,
               "alignment": null,
               "runs": [
@@ -48336,7 +48336,7 @@
                   }
                 },
                 {
-                  "text": "https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html",
+                  "text": "https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html",
                   "style": {
                     "sz": "2400"
                   }
@@ -48739,7 +48739,7 @@
       "animation_timing_xml": null,
       "speaker_notes": "",
       "source_links": [
-        "https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html"
+        "https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html"
       ],
       "provenance": {
         "slide_id": "lecture-08-stored-programs:355",
@@ -48784,7 +48784,7 @@
         "reference_repair": null
       },
       "website_links": [
-        "https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html"
+        "https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html"
       ]
     },
     {
@@ -49764,7 +49764,7 @@
       "id": "authored:0378777e979441e99cc033ea1967c141",
       "source_part": "ppt/slides/slide39.xml",
       "number": 39,
-      "title": "SQL Triggers: Another Example",
+      "title": "SQL Triggers: An Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -50902,7 +50902,7 @@
       "id": "authored:27951dd02cfc452a967e44f5442c2964",
       "source_part": "ppt/slides/slide40.xml",
       "number": 40,
-      "title": "SQL Triggers: Another Example – Part 2",
+      "title": "SQL Triggers: An Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -52141,7 +52141,7 @@
       "id": "authored:5b65e6d5dedc4cfd9b81eab6de7bd297",
       "source_part": "ppt/slides/slide41.xml",
       "number": 41,
-      "title": "SQL Triggers: Another Example – Part 3",
+      "title": "SQL Triggers: An Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -53178,7 +53178,7 @@
       "id": "authored:736b4a8125fe41569fcdb1ca0d817181",
       "source_part": "ppt/slides/slide42.xml",
       "number": 42,
-      "title": "SQL Triggers: An Example – Part 4",
+      "title": "SQL Triggers: An Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -53987,7 +53987,7 @@
       "id": "authored:064c7efde35448cf9be840165eb43371",
       "source_part": "ppt/slides/slide43.xml",
       "number": 43,
-      "title": "SQL Triggers: Another Example – Part 5",
+      "title": "SQL Triggers: An Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -55032,7 +55032,7 @@
       "id": "authored:933f8b4064f4451ba9770eeb3c9ae27c",
       "source_part": "ppt/slides/slide44.xml",
       "number": 44,
-      "title": "SQL Triggers: Another Example – Part 6",
+      "title": "SQL Triggers: An Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -61193,7 +61193,7 @@
           "object_type": "sp",
           "shape_id": "4",
           "bounds_emu": {
-            "x": 1410828,
+            "x": 225972,
             "y": 1528903,
             "width": 11966028,
             "height": 4524315,
@@ -64894,7 +64894,7 @@
           "object_type": "sp",
           "shape_id": "5",
           "bounds_emu": {
-            "x": 1637613,
+            "x": 472966,
             "y": 1264555,
             "width": 11719034,
             "height": 5478423,

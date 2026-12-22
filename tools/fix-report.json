@@ -1,0 +1,2088 @@
+{
+ "01_Introduction.pptx": {
+  "titles_from_heading": [
+   [
+    30,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [],
+  "titles_filled": [],
+  "moved": [],
+  "links": [
+   [
+    19,
+    "Lecture_1_1.ipynb",
+    "link removed (file does not exist)"
+   ]
+  ],
+  "text": [],
+  "removed": []
+ },
+ "02_SQL.pptx": {
+  "titles_from_heading": [
+   [
+    217,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    163,
+    "HAVING Clause (continued)"
+   ],
+   [
+    164,
+    "HAVING Clause (continued)"
+   ]
+  ],
+  "titles_filled": [
+   [
+    131,
+    "Nested Queries (continued)"
+   ],
+   [
+    139,
+    "Correlated Queries Using External Vars in Internal Subquery (continued)"
+   ],
+   [
+    197,
+    "Other Outer Joins (continued)"
+   ]
+  ],
+  "moved": [
+   [
+    63,
+    "Content Placeholder 2"
+   ],
+   [
+    131,
+    "Table 4"
+   ]
+  ],
+  "links": [],
+  "text": [
+   [
+    103,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    104,
+    "http://sqlfiddle.com/#!17/96ef0/9",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    106,
+    "http://sqlfiddle.com/#!17/96ef0/9",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    107,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    108,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    109,
+    "http://sqlfiddle.com/#!17/96ef0/9",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    110,
+    "http://sqlfiddle.com/#!17/96ef0/9",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    114,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    115,
+    "http://sqlfiddle.com/#!17/96ef0/9",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    116,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    117,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    118,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    119,
+    "http://sqlfiddle.com/#!17/96ef0/9",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    120,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    121,
+    "https://tinyurl.com/sqlsetop",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ],
+   [
+    146,
+    "https://teachingow.github.io/DBMS-SQL-Labs/Lab2_3",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/aggregation/aggregation-grouping.html"
+   ],
+   [
+    147,
+    "https://teachingow.github.io/DBMS-SQL-Labs/Lab2_3",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/aggregation/aggregation-grouping.html"
+   ],
+   [
+    190,
+    "https://teachingow.github.io/DBMS-SQL-Labs/Lab2_4",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/aggregation/aggregation-grouping.html"
+   ],
+   [
+    200,
+    "https://teachingow.github.io/DBMS-SQL-Labs/inclass/Lab2",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/set-nested/set-nested-queries.html"
+   ]
+  ],
+  "removed": []
+ },
+ "03_ER_Modeling.pptx": {
+  "titles_from_heading": [
+   [
+    268,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    53,
+    "Conceptual Ternary Relationship (continued)"
+   ],
+   [
+    57,
+    "Conceptual Ternary Relationship (continued)"
+   ],
+   [
+    58,
+    "Conceptual Ternary Relationship (continued)"
+   ],
+   [
+    82,
+    "Note two copies of the Teams entity here! (continued)"
+   ],
+   [
+    83,
+    "Note two copies of the Teams entity here! (continued)"
+   ],
+   [
+    84,
+    "Note two copies of the Teams entity here! (continued)"
+   ],
+   [
+    86,
+    "ENHANCE YOUR E/R DIAGRAM! (continued)"
+   ],
+   [
+    87,
+    "ENHANCE YOUR E/R DIAGRAM! (continued)"
+   ],
+   [
+    89,
+    "Mapping natural language (continued)"
+   ],
+   [
+    99,
+    "Note two copies of the Teams entity here! (continued)"
+   ],
+   [
+    100,
+    "Note two copies of the Teams entity here! (continued)"
+   ],
+   [
+    101,
+    "Note two copies of the Teams entity here! (continued)"
+   ],
+   [
+    103,
+    "ENHANCE YOUR E/R DIAGRAM! (continued)"
+   ],
+   [
+    104,
+    "ENHANCE YOUR E/R DIAGRAM! (continued)"
+   ],
+   [
+    124,
+    "From E/R Diagram to Relational Schema (continued)"
+   ],
+   [
+    125,
+    "From E/R Diagram to Relational Schema (continued)"
+   ],
+   [
+    126,
+    "From E/R Diagram to Relational Schema (continued)"
+   ],
+   [
+    136,
+    "Discussion and Summary of Mapping for ER Model Constructs (continued)"
+   ],
+   [
+    139,
+    "Discussion and Summary of Mapping for ER Model Constructs (continued)"
+   ],
+   [
+    147,
+    "Not Recommended (continued)"
+   ],
+   [
+    154,
+    "Think like tables… (continued)"
+   ],
+   [
+    175,
+    "ACTIVITY: E/R Diagrams (continued)"
+   ],
+   [
+    177,
+    "ADD IN: SUBCLASSES, CONSTRAINTS, AND WEAK ENTITY SETS (continued)"
+   ],
+   [
+    178,
+    "ADD IN: SUBCLASSES, CONSTRAINTS, AND WEAK ENTITY SETS (continued)"
+   ],
+   [
+    182,
+    "ACTIVITY: E/R Diagrams (continued)"
+   ],
+   [
+    183,
+    "ACTIVITY: E/R Diagrams (continued)"
+   ],
+   [
+    185,
+    "ADD IN: SUBCLASSES, CONSTRAINTS, AND WEAK ENTITY SETS (continued)"
+   ],
+   [
+    186,
+    "ADD IN: SUBCLASSES, CONSTRAINTS, AND WEAK ENTITY SETS (continued)"
+   ],
+   [
+    188,
+    "ER-to-Relational Mapping Algorithm (cont’d.)"
+   ],
+   [
+    189,
+    "ER-to-Relational Mapping Algorithm (cont’d.)"
+   ],
+   [
+    190,
+    "ER-to-Relational Mapping Algorithm (cont’d.)"
+   ],
+   [
+    198,
+    "Mapping of Categories (Union Types) (continued)"
+   ],
+   [
+    212,
+    "ERD Problems (continued)"
+   ],
+   [
+    217,
+    "ERD Examples (continued)"
+   ],
+   [
+    218,
+    "ERD Examples (continued)"
+   ],
+   [
+    219,
+    "ERD Examples (continued)"
+   ],
+   [
+    220,
+    "ERD Examples (continued)"
+   ],
+   [
+    221,
+    "ERD Examples (continued)"
+   ],
+   [
+    235,
+    "Convert to logical Schema (continued)"
+   ],
+   [
+    239,
+    "Convert to logical Schema (continued)"
+   ],
+   [
+    241,
+    "Problem 2 — Airport Database (continued)"
+   ],
+   [
+    242,
+    "Problem 2 — Airport Database (continued)"
+   ],
+   [
+    243,
+    "Problem 2 — Airport Database (continued)"
+   ],
+   [
+    245,
+    "Convert to a Logical Schema (continued)"
+   ],
+   [
+    247,
+    "Convert to logical Schema (continued)"
+   ],
+   [
+    248,
+    "Convert to logical Schema (continued)"
+   ],
+   [
+    250,
+    "ERD Example (continued)"
+   ],
+   [
+    254,
+    "Lab: model, map, audit (continued)"
+   ],
+   [
+    266,
+    "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)"
+   ]
+  ],
+  "titles_filled": [
+   [
+    52,
+    "Conceptual Ternary Relationship (continued)"
+   ],
+   [
+    115,
+    "From E/R Diagram to Relational Schema (continued)"
+   ],
+   [
+    117,
+    "From E/R Diagram to Relational Schema (continued)"
+   ],
+   [
+    118,
+    "From E/R Diagram to Relational Schema (continued)"
+   ],
+   [
+    151,
+    "Modeling Subclasses (continued)"
+   ],
+   [
+    174,
+    "ACTIVITY: E/R Diagrams (continued)"
+   ],
+   [
+    203,
+    "ERD Examples (continued)"
+   ],
+   [
+    204,
+    "ERD Examples (continued)"
+   ],
+   [
+    205,
+    "ERD Examples (continued)"
+   ],
+   [
+    206,
+    "ERD Examples (continued)"
+   ],
+   [
+    207,
+    "ERD Examples (continued)"
+   ],
+   [
+    227,
+    "Congress (continued)"
+   ],
+   [
+    229,
+    "Problem 2 (continued)"
+   ],
+   [
+    230,
+    "Problem 2 (continued)"
+   ],
+   [
+    232,
+    "Problem 2 (continued)"
+   ],
+   [
+    233,
+    "Problem 2 (continued)"
+   ],
+   [
+    237,
+    "Convert to logical Schema (continued)"
+   ],
+   [
+    238,
+    "Convert to logical Schema (continued)"
+   ],
+   [
+    257,
+    "ERD Example (continued)"
+   ],
+   [
+    258,
+    "ERD Example (continued)"
+   ],
+   [
+    261,
+    "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)"
+   ],
+   [
+    262,
+    "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)"
+   ],
+   [
+    263,
+    "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)"
+   ],
+   [
+    264,
+    "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)"
+   ],
+   [
+    265,
+    "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)"
+   ]
+  ],
+  "moved": [
+   [
+    114,
+    "Group 2"
+   ],
+   [
+    116,
+    "Group 2"
+   ]
+  ],
+  "links": [],
+  "text": [],
+  "removed": []
+ },
+ "04_Relational_Algebra.pptx": {
+  "titles_from_heading": [
+   [
+    26,
+    "Another example:"
+   ],
+   [
+    77,
+    "Another example:"
+   ],
+   [
+    80,
+    "Another example:"
+   ],
+   [
+    83,
+    "Another example:"
+   ],
+   [
+    85,
+    "Another example:"
+   ],
+   [
+    87,
+    "Another example:"
+   ],
+   [
+    93,
+    "Another example:"
+   ],
+   [
+    95,
+    "Another example:"
+   ],
+   [
+    98,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    23,
+    "Five basic operators:"
+   ],
+   [
+    24,
+    "Five basic operators: (continued)"
+   ],
+   [
+    38,
+    "What you will learn about in this section (continued)"
+   ],
+   [
+    42,
+    "Theta Join (⋈q)"
+   ],
+   [
+    43,
+    "Theta Join (⋈q) (continued)"
+   ],
+   [
+    44,
+    "Semijoin (⋉)"
+   ],
+   [
+    47,
+    "Fancier RA (continued)"
+   ],
+   [
+    48,
+    "Fancier RA (continued)"
+   ],
+   [
+    49,
+    "Fancier RA (continued)"
+   ],
+   [
+    75,
+    "Keep in mind: RA operates on sets! (continued)"
+   ],
+   [
+    76,
+    "Keep in mind: RA operates on sets! (continued)"
+   ],
+   [
+    78,
+    "Another example: (continued)"
+   ],
+   [
+    79,
+    "Another example: (continued)"
+   ],
+   [
+    82,
+    "Note that RA Operators are Compositional! (continued)"
+   ],
+   [
+    84,
+    "Another example: (continued)"
+   ],
+   [
+    86,
+    "Another example: (continued)"
+   ],
+   [
+    92,
+    "Note that RA Operators are Compositional! (continued)"
+   ],
+   [
+    94,
+    "Another example: (continued)"
+   ]
+  ],
+  "titles_filled": [
+   [
+    73,
+    "SQL (continued)"
+   ]
+  ],
+  "moved": [],
+  "links": [],
+  "text": [],
+  "removed": []
+ },
+ "05_Normalization.pptx": {
+  "titles_from_heading": [
+   [
+    195,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    151,
+    "BCNF Decomposition Algorithm (continued)"
+   ],
+   [
+    163,
+    "2NF -> 3NF (continued)"
+   ],
+   [
+    183,
+    "BCNF Decomposition Algorithm (continued)"
+   ]
+  ],
+  "titles_filled": [],
+  "moved": [
+   [
+    71,
+    "TextBox 15"
+   ],
+   [
+    72,
+    "TextBox 15"
+   ],
+   [
+    134,
+    "Content Placeholder 2"
+   ],
+   [
+    135,
+    "Rectangle 5"
+   ],
+   [
+    156,
+    "Content Placeholder 2"
+   ],
+   [
+    158,
+    "Content Placeholder 2"
+   ],
+   [
+    161,
+    "Rectangle 5"
+   ],
+   [
+    162,
+    "Rectangle 5"
+   ]
+  ],
+  "links": [],
+  "text": [],
+  "removed": []
+ },
+ "06_Window_Functions.pptx": {
+  "titles_from_heading": [
+   [
+    1,
+    "MySQL Window Magic"
+   ],
+   [
+    2,
+    "Outline"
+   ],
+   [
+    3,
+    "1. Introduction to Window Functions"
+   ],
+   [
+    4,
+    "MySQL Data Analytics Features"
+   ],
+   [
+    5,
+    "What Is a Window Function?"
+   ],
+   [
+    6,
+    "Aggregates Called as Normal Functions"
+   ],
+   [
+    7,
+    "Aggregates Called as Window Functions"
+   ],
+   [
+    8,
+    "Count to Ten"
+   ],
+   [
+    9,
+    "Simplest Window Function"
+   ],
+   [
+    10,
+    "Two OVER Clauses"
+   ],
+   [
+    11,
+    "WINDOW Clause"
+   ],
+   [
+    12,
+    "Let’s See the Defaults"
+   ],
+   [
+    13,
+    "2. Window Function Syntax"
+   ],
+   [
+    14,
+    "Window Syntax"
+   ],
+   [
+    15,
+    "What Are the Defaults?"
+   ],
+   [
+    16,
+    "CURRENT ROW"
+   ],
+   [
+    17,
+    "CURRENT ROW"
+   ],
+   [
+    18,
+    "Visual Window Terms"
+   ],
+   [
+    19,
+    "SQL for Window Frames"
+   ],
+   [
+    20,
+    "3. Window Syntax with Generic Aggregates"
+   ],
+   [
+    21,
+    "Back to the Last Query"
+   ],
+   [
+    22,
+    "ROWS Instead of RANGE"
+   ],
+   [
+    23,
+    "Default End Frame (CURRENT ROW)"
+   ],
+   [
+    24,
+    "Only CURRENT ROW"
+   ],
+   [
+    25,
+    "Use Defaults"
+   ],
+   [
+    26,
+    "UNBOUNDED FOLLOWING"
+   ],
+   [
+    27,
+    "PRECEDING"
+   ],
+   [
+    28,
+    "Use FOLLOWING"
+   ],
+   [
+    29,
+    "3 PRECEDING"
+   ],
+   [
+    30,
+    "ORDER BY"
+   ],
+   [
+    31,
+    "Default Frame Speciﬁed"
+   ],
+   [
+    32,
+    "Only CURRENT ROW"
+   ],
+   [
+    33,
+    "Create Table with Duplicates"
+   ],
+   [
+    34,
+    "Empty Window Speciﬁcation"
+   ],
+   [
+    35,
+    "RANGE With Duplicates"
+   ],
+   [
+    36,
+    "Show Defaults"
+   ],
+   [
+    37,
+    "ROWS"
+   ],
+   [
+    38,
+    "RANGE on CURRENT ROW"
+   ],
+   [
+    39,
+    "ROWS on CURRENT ROW"
+   ],
+   [
+    40,
+    "PARTITION BY"
+   ],
+   [
+    41,
+    "Create Two Partitions"
+   ],
+   [
+    42,
+    "ORDER BY"
+   ],
+   [
+    43,
+    "Show Defaults"
+   ],
+   [
+    44,
+    "ROWS"
+   ],
+   [
+    45,
+    "4. Window-Speciﬁc Functions"
+   ],
+   [
+    46,
+    "ROW_NUMBER"
+   ],
+   [
+    47,
+    "LAG"
+   ],
+   [
+    48,
+    "LAG(2)"
+   ],
+   [
+    49,
+    "LAG and LEAD"
+   ],
+   [
+    50,
+    "FIRST_VALUE and LAST_VALUE"
+   ],
+   [
+    51,
+    "UNBOUNDED Window Frame"
+   ],
+   [
+    52,
+    "NTH_VALUE"
+   ],
+   [
+    53,
+    "Show Defaults"
+   ],
+   [
+    54,
+    "UNBOUNDED Window Frame"
+   ],
+   [
+    55,
+    "RANK and DENSE_RANK"
+   ],
+   [
+    56,
+    "Show Defaults"
+   ],
+   [
+    57,
+    "ROWS"
+   ],
+   [
+    58,
+    "Operates on Peers, so Needs ORDER BY"
+   ],
+   [
+    59,
+    "PERCENT_RANK, CUME_DIST, NTILE"
+   ],
+   [
+    60,
+    "PARTITION BY"
+   ],
+   [
+    61,
+    "PARTITION BY and Other Rank Functions"
+   ],
+   [
+    62,
+    "5. Window Function Examples"
+   ],
+   [
+    63,
+    "Create emp Table and Populate"
+   ],
+   [
+    64,
+    "Emp Table"
+   ],
+   [
+    65,
+    "Generic Aggregates"
+   ],
+   [
+    66,
+    "GROUP BY"
+   ],
+   [
+    67,
+    "ROLLUP"
+   ],
+   [
+    68,
+    "Emp.name and Salary"
+   ],
+   [
+    69,
+    "OVER"
+   ],
+   [
+    70,
+    "Percentages"
+   ],
+   [
+    71,
+    "Cumulative Totals Using ORDER BY"
+   ],
+   [
+    72,
+    "Window AVG"
+   ],
+   [
+    73,
+    "Difference Compared to Average"
+   ],
+   [
+    74,
+    "Compared to the Next Value"
+   ],
+   [
+    75,
+    "Compared to Lowest-Paid Employee"
+   ],
+   [
+    76,
+    "RANK and DENSE_RANK"
+   ],
+   [
+    77,
+    "Departmental Average"
+   ],
+   [
+    78,
+    "WINDOW Clause"
+   ],
+   [
+    79,
+    "Compared to Next Department Salary"
+   ],
+   [
+    80,
+    "Departmental and Global Ranks"
+   ],
+   [
+    81,
+    "6. Considerations"
+   ],
+   [
+    82,
+    "Tips"
+   ],
+   [
+    83,
+    "Window Function Summary"
+   ],
+   [
+    84,
+    "Conclusion"
+   ],
+   [
+    85,
+    "Original Source and MySQL Adaptation"
+   ],
+   [
+    150,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    86,
+    "Original Source and MySQL Adaptation (continued)"
+   ]
+  ],
+  "titles_filled": [
+   [
+    147,
+    "Window Functions in MariaDB (continued)"
+   ]
+  ],
+  "moved": [
+   [
+    8,
+    "TextBox 4"
+   ]
+  ],
+  "links": [
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_cume-dist",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_cume-dist"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_dense-rank",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_dense-rank"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_first-value",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_first-value"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_lag",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_lag"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_last-value",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_last-value"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_lead",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_lead"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_nth-value",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_nth-value"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_ntile",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_ntile"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_percent-rank",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_percent-rank"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_rank",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_rank"
+   ],
+   [
+    147,
+    "https://dev.mysql.com/doc/refman/8.0/en/window-function-descriptions.html#function_row-number",
+    "https://dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html#function_row-number"
+   ]
+  ],
+  "text": [
+   [
+    5,
+    "dev.mysql.com/doc/refman/8.0/",
+    "dev.mysql.com/doc/refman/8.4/"
+   ],
+   [
+    14,
+    "{ RANGE | ROWS | ROWS }",
+    "{ RANGE | ROWS }"
+   ],
+   [
+    14,
+    "dev.mysql.com/doc/refman/8.0/",
+    "dev.mysql.com/doc/refman/8.4/"
+   ],
+   [
+    27,
+    "groups with values plus/minus offset of the current peer’s value, while GROUPS mode is plus/minus offset groups.",
+    "groups with values plus/minus offset of the current peer’s value. MySQL has no GROUPS mode."
+   ],
+   [
+    46,
+    "https://www.",
+    "https://"
+   ],
+   [
+    46,
+    "postgresql.org/docs/current/functions-window.html",
+    "dev.mysql.com/doc/refman/8.4/en/window-function-descriptions.html"
+   ],
+   [
+    59,
+    "SELECT x, (PERCENT_RANK() OVER w)::numeric(10, 2),",
+    "SELECT x, ROUND(PERCENT_RANK() OVER w, 2),"
+   ],
+   [
+    59,
+    "(CUME_DIST() OVER w)::numeric(10, 2), NTILE(3) OVER w",
+    "ROUND(CUME_DIST() OVER w, 2), NTILE(3) OVER w"
+   ],
+   [
+    63,
+    "id SERIAL,",
+    "id INT AUTO_INCREMENT PRIMARY KEY,"
+   ],
+   [
+    63,
+    "curly quotes in SQL",
+    "straight quotes"
+   ],
+   [
+    63,
+    "dev.mysql.com/doc/refman/8.0/",
+    "dev.mysql.com/doc/refman/8.4/"
+   ],
+   [
+    82,
+    "RANGE/GROUPS vs ROW",
+    "RANGE vs ROWS"
+   ],
+   [
+    85,
+    "dev.mysql.com/doc/refman/8.0/",
+    "dev.mysql.com/doc/refman/8.4/"
+   ],
+   [
+    109,
+    "MySQL (8.0) tries merging, otherwise reuse",
+    "MySQL 8.4 tries merging, otherwise reuse"
+   ]
+  ],
+  "removed": [
+   [
+    1,
+    "1 / 85"
+   ],
+   [
+    2,
+    "2 / 85"
+   ],
+   [
+    3,
+    "3 / 85"
+   ],
+   [
+    5,
+    "5 / 85"
+   ],
+   [
+    6,
+    "6 / 85"
+   ],
+   [
+    7,
+    "7 / 85"
+   ],
+   [
+    8,
+    "9 / 85"
+   ],
+   [
+    9,
+    "10 / 85"
+   ],
+   [
+    10,
+    "11 / 85"
+   ],
+   [
+    11,
+    "12 / 85"
+   ],
+   [
+    12,
+    "13 / 85"
+   ],
+   [
+    13,
+    "14 / 85"
+   ],
+   [
+    14,
+    "15 / 85"
+   ],
+   [
+    15,
+    "16 / 85"
+   ],
+   [
+    16,
+    "17 / 85"
+   ],
+   [
+    17,
+    "18 / 85"
+   ],
+   [
+    18,
+    "19 / 85"
+   ],
+   [
+    19,
+    "20 / 85"
+   ],
+   [
+    20,
+    "21 / 85"
+   ],
+   [
+    21,
+    "22 / 85"
+   ],
+   [
+    22,
+    "23 / 85"
+   ],
+   [
+    23,
+    "24 / 85"
+   ],
+   [
+    24,
+    "25 / 85"
+   ],
+   [
+    25,
+    "26 / 85"
+   ],
+   [
+    26,
+    "27 / 85"
+   ],
+   [
+    27,
+    "28 / 85"
+   ],
+   [
+    28,
+    "29 / 85"
+   ],
+   [
+    29,
+    "30 / 85"
+   ],
+   [
+    30,
+    "31 / 85"
+   ],
+   [
+    31,
+    "32 / 85"
+   ],
+   [
+    32,
+    "33 / 85"
+   ],
+   [
+    33,
+    "34 / 85"
+   ],
+   [
+    34,
+    "35 / 85"
+   ],
+   [
+    35,
+    "36 / 85"
+   ],
+   [
+    36,
+    "37 / 85"
+   ],
+   [
+    37,
+    "38 / 85"
+   ],
+   [
+    38,
+    "39 / 85"
+   ],
+   [
+    39,
+    "40 / 85"
+   ],
+   [
+    40,
+    "41 / 85"
+   ],
+   [
+    41,
+    "42 / 85"
+   ],
+   [
+    42,
+    "43 / 85"
+   ],
+   [
+    43,
+    "44 / 85"
+   ],
+   [
+    44,
+    "45 / 85"
+   ],
+   [
+    45,
+    "46 / 85"
+   ],
+   [
+    46,
+    "47 / 85"
+   ],
+   [
+    47,
+    "48 / 85"
+   ],
+   [
+    48,
+    "49 / 85"
+   ],
+   [
+    49,
+    "50 / 85"
+   ],
+   [
+    50,
+    "dutch postgresql"
+   ],
+   [
+    50,
+    "51 / 85"
+   ],
+   [
+    51,
+    "52 / 85"
+   ],
+   [
+    52,
+    "53 / 85"
+   ],
+   [
+    53,
+    "54 / 85"
+   ],
+   [
+    54,
+    "55 / 85"
+   ],
+   [
+    55,
+    "56 / 85"
+   ],
+   [
+    56,
+    "57 / 85"
+   ],
+   [
+    57,
+    "58 / 85"
+   ],
+   [
+    58,
+    "59 / 85"
+   ],
+   [
+    59,
+    "60 / 85"
+   ],
+   [
+    60,
+    "61 / 85"
+   ],
+   [
+    61,
+    "62 / 85"
+   ],
+   [
+    62,
+    "63 / 85"
+   ],
+   [
+    63,
+    "64 / 85"
+   ],
+   [
+    64,
+    "65 / 85"
+   ],
+   [
+    65,
+    "66 / 85"
+   ],
+   [
+    66,
+    "67 / 85"
+   ],
+   [
+    67,
+    "68 / 85"
+   ],
+   [
+    68,
+    "69 / 85"
+   ],
+   [
+    69,
+    "70 / 85"
+   ],
+   [
+    70,
+    "71 / 85"
+   ],
+   [
+    71,
+    "72 / 85"
+   ],
+   [
+    72,
+    "73 / 85"
+   ],
+   [
+    73,
+    "74 / 85"
+   ],
+   [
+    74,
+    "75 / 85"
+   ],
+   [
+    75,
+    "76 / 85"
+   ],
+   [
+    76,
+    "77 / 85"
+   ],
+   [
+    77,
+    "78 / 85"
+   ],
+   [
+    78,
+    "79 / 85"
+   ],
+   [
+    79,
+    "80 / 85"
+   ],
+   [
+    80,
+    "81 / 85"
+   ],
+   [
+    81,
+    "82 / 85"
+   ],
+   [
+    82,
+    "83 / 85"
+   ],
+   [
+    83,
+    "84 / 85"
+   ],
+   [
+    84,
+    "85 / 85"
+   ]
+  ]
+ },
+ "07_Recursive_SQL.pptx": {
+  "titles_from_heading": [
+   [
+    15,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [],
+  "titles_filled": [],
+  "moved": [],
+  "links": [],
+  "text": [
+   [
+    12,
+    "https://teachingow.github.io/DBMS-SQL-Labs/inclass/Lab4",
+    "https://teachingow.github.io/DBMS-SQL-Labs/labs/window-recursive/window-recursive.html"
+   ]
+  ],
+  "removed": []
+ },
+ "08_Stored_Programs.pptx": {
+  "titles_from_heading": [
+   [
+    59,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    36,
+    "Another Example of Functions (continued)"
+   ],
+   [
+    39,
+    "SQL Triggers: An Example (continued)"
+   ],
+   [
+    40,
+    "SQL Triggers: An Example (continued)"
+   ],
+   [
+    41,
+    "SQL Triggers: An Example (continued)"
+   ],
+   [
+    42,
+    "SQL Triggers: An Example (continued)"
+   ],
+   [
+    43,
+    "SQL Triggers: An Example (continued)"
+   ],
+   [
+    44,
+    "SQL Triggers: An Example (continued)"
+   ]
+  ],
+  "titles_filled": [],
+  "moved": [
+   [
+    49,
+    "Rectangle 3"
+   ],
+   [
+    51,
+    "Rectangle 4"
+   ]
+  ],
+  "links": [
+   [
+    5,
+    "https://dev.mysql.com/doc/refman/8.0/en/sql-compound-statements.html",
+    "https://dev.mysql.com/doc/refman/8.4/en/sql-compound-statements.html"
+   ],
+   [
+    37,
+    "https://dev.mysql.com/doc/refman/8.0/en/create-trigger.html",
+    "https://dev.mysql.com/doc/refman/8.4/en/create-trigger.html"
+   ]
+  ],
+  "text": [
+   [
+    5,
+    "dev.mysql.com/doc/refman/8.0/",
+    "dev.mysql.com/doc/refman/8.4/"
+   ],
+   [
+    37,
+    "dev.mysql.com/doc/refman/8.0/",
+    "dev.mysql.com/doc/refman/8.4/"
+   ]
+  ],
+  "removed": []
+ },
+ "09_Triggers.pptx": {
+  "titles_from_heading": [
+   [
+    40,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [],
+  "titles_filled": [
+   [
+    3,
+    "Constraints (continued)"
+   ],
+   [
+    16,
+    "Trigger: Referencing Values (continued)"
+   ],
+   [
+    39,
+    "Exercise (continued)"
+   ]
+  ],
+  "moved": [],
+  "links": [],
+  "text": [],
+  "removed": [
+   [
+    14,
+    "slide number placeholder off the slide"
+   ],
+   [
+    15,
+    "slide number placeholder off the slide"
+   ],
+   [
+    17,
+    "slide number placeholder off the slide"
+   ],
+   [
+    18,
+    "slide number placeholder off the slide"
+   ],
+   [
+    19,
+    "slide number placeholder off the slide"
+   ]
+  ]
+ },
+ "10_Storage_and_Indexes.pptx": {
+  "titles_from_heading": [
+   [
+    107,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [],
+  "titles_filled": [],
+  "moved": [],
+  "links": [
+   [
+    32,
+    "Lecture_1_1.ipynb",
+    "link removed (file does not exist)"
+   ]
+  ],
+  "text": [],
+  "removed": []
+ },
+ "11_Join_Algorithms.pptx": {
+  "titles_from_heading": [
+   [
+    89,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    28,
+    "Sort Merge Join (SMJ): Basic Procedure (continued)"
+   ],
+   [
+    29,
+    "Sort Merge Join (SMJ): Basic Procedure (continued)"
+   ],
+   [
+    30,
+    "Sort Merge Join (SMJ): Basic Procedure (continued)"
+   ],
+   [
+    31,
+    "Sort Merge Join (SMJ): Basic Procedure (continued)"
+   ],
+   [
+    32,
+    "Sort Merge Join (SMJ): Basic Procedure (continued)"
+   ],
+   [
+    33,
+    "Sort Merge Join (SMJ): Basic Procedure (continued)"
+   ]
+  ],
+  "titles_filled": [],
+  "moved": [],
+  "links": [],
+  "text": [],
+  "removed": []
+ },
+ "12_Query_Optimization.pptx": {
+  "titles_from_heading": [
+   [
+    49,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    8,
+    "RDBMS Architecture (continued)"
+   ]
+  ],
+  "titles_filled": [],
+  "moved": [],
+  "links": [
+   [
+    24,
+    "Lecture_1_1.ipynb",
+    "link removed (file does not exist)"
+   ],
+   [
+    46,
+    "Lecture_1_1.ipynb",
+    "link removed (file does not exist)"
+   ]
+  ],
+  "text": [],
+  "removed": []
+ },
+ "13_Transactions.pptx": {
+  "titles_from_heading": [
+   [
+    11,
+    "High-level: Disk vs. Main Memory"
+   ],
+   [
+    13,
+    "High-level: Disk vs. Main Memory"
+   ],
+   [
+    75,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    76,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    77,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    78,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    83,
+    "What can we say about “good” vs. “bad” conflict graphs?"
+   ],
+   [
+    101,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    102,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    103,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    104,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    118,
+    "What can we say about “good” vs. “bad” conflict graphs?"
+   ],
+   [
+    120,
+    "What can we say about “good” vs. “bad” conflict graphs?"
+   ],
+   [
+    127,
+    "Consider the following two transactions and schedule (time goes from left to right). Is this schedule conflict-serializable? Explain why or why not."
+   ],
+   [
+    183,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    117,
+    "The Conflict Graph (continued)"
+   ],
+   [
+    178,
+    "Presentation on Isolation Levels (continued)"
+   ],
+   [
+    180,
+    "Transactions (continued)"
+   ],
+   [
+    182,
+    "Transactions (continued)"
+   ]
+  ],
+  "titles_filled": [
+   [
+    110,
+    "Ways of Defining “Good” vs. “Bad” Schedules (continued)"
+   ],
+   [
+    119,
+    "What can we say about “good” vs. “bad” conflict graphs? (continued)"
+   ],
+   [
+    137,
+    "(ACID Properties) Isolation (continued)"
+   ],
+   [
+    160,
+    "Example V (continued)"
+   ],
+   [
+    168,
+    "Strict 2PL (continued)"
+   ],
+   [
+    181,
+    "Transactions (continued)"
+   ]
+  ],
+  "moved": [
+   [
+    134,
+    "Content Placeholder 6"
+   ],
+   [
+    180,
+    "TextBox 1"
+   ]
+  ],
+  "links": [
+   [
+    142,
+    "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql",
+    "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql"
+   ]
+  ],
+  "text": [
+   [
+    142,
+    "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/inclass/users.sql",
+    "https://raw.githubusercontent.com/TeachingOW/DBMS-SQL-Labs/refs/heads/main/sql/users.sql"
+   ]
+  ],
+  "removed": []
+ },
+ "14_MongoDB.pptx": {
+  "titles_from_heading": [
+   [
+    1,
+    "MongoDB"
+   ],
+   [
+    2,
+    "The shop practice database"
+   ],
+   [
+    3,
+    "Collections, documents, and BSON"
+   ],
+   [
+    4,
+    "Flexible schemas and validation"
+   ],
+   [
+    5,
+    "Filters and projections"
+   ],
+   [
+    6,
+    "Nested fields and arrays"
+   ],
+   [
+    7,
+    "Insert, update, and delete"
+   ],
+   [
+    8,
+    "Multiple conditions on one array element"
+   ],
+   [
+    9,
+    "Filter, group, and summarize"
+   ],
+   [
+    10,
+    "One result per array element"
+   ],
+   [
+    11,
+    "Embedded orders and catalog references"
+   ],
+   [
+    12,
+    "Indexes and execution plans"
+   ],
+   [
+    13,
+    "Replication, sharding, and atomicity"
+   ],
+   [
+    14,
+    "The CAP theorem"
+   ],
+   [
+    15,
+    "One laptop, three replicas"
+   ],
+   [
+    16,
+    "Different requests, different guarantees"
+   ],
+   [
+    17,
+    "MongoDB read and write settings"
+   ],
+   [
+    18,
+    "PACELC and normal operation"
+   ]
+  ],
+  "titles_hidden": [],
+  "titles_filled": [],
+  "moved": [],
+  "links": [],
+  "text": [],
+  "removed": []
+ },
+ "14_MongoDB_Full.pptx": {
+  "titles_from_heading": [
+   [
+    17,
+    "Availability"
+   ],
+   [
+    18,
+    "Eventual Consistency"
+   ],
+   [
+    19,
+    "Eventual Consistency"
+   ],
+   [
+    20,
+    "MongoDB capabilities and tradeoffs"
+   ],
+   [
+    29,
+    "Flexible schema and validation"
+   ],
+   [
+    39,
+    "Embedding and joins with $lookup"
+   ],
+   [
+    42,
+    "Current CRUD methods"
+   ],
+   [
+    53,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    3,
+    "High-Level Overview (continued)"
+   ]
+  ],
+  "titles_filled": [
+   [
+    1,
+    "MongoDB · Full lecture"
+   ],
+   [
+    31,
+    "Data Model Comparison Relational DB vs. NoSQL (continued)"
+   ],
+   [
+    32,
+    "Data Model Comparison Relational DB vs. NoSQL (continued)"
+   ]
+  ],
+  "moved": [],
+  "links": [],
+  "text": [],
+  "removed": []
+ },
+ "15_Review.pptx": {
+  "titles_from_heading": [
+   [
+    85,
+    "Classic Anomalies with Interleaved Execution"
+   ],
+   [
+    107,
+    "Practice and hosted labs"
+   ]
+  ],
+  "titles_hidden": [
+   [
+    36,
+    "Constraints in E/R Diagrams (continued)"
+   ],
+   [
+    39,
+    "RECALL: Mathematical def. of Relationship (continued)"
+   ],
+   [
+    62,
+    "BCNF Decomposition Algorithm (continued)"
+   ]
+  ],
+  "titles_filled": [
+   [
+    88,
+    "This is in 2NF (Why not 3NF?) (continued)"
+   ],
+   [
+    89,
+    "This is in 2NF (Why not 3NF?) (continued)"
+   ],
+   [
+    91,
+    "2NF -> 3NF (continued)"
+   ],
+   [
+    93,
+    "Deadlock (continued)"
+   ],
+   [
+    94,
+    "Deadlock (continued)"
+   ],
+   [
+    95,
+    "Deadlock (continued)"
+   ],
+   [
+    96,
+    "Deadlock (continued)"
+   ],
+   [
+    99,
+    "Q1 (continued)"
+   ],
+   [
+    101,
+    "Q1 (continued)"
+   ],
+   [
+    104,
+    "Q2 continued"
+   ],
+   [
+    105,
+    "Q2 continued"
+   ]
+  ],
+  "moved": [
+   [
+    66,
+    "TextBox 2"
+   ]
+  ],
+  "links": [],
+  "text": [],
+  "removed": []
+ }
+}

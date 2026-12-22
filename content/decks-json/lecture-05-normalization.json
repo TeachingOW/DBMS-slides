@@ -144302,7 +144302,7 @@
           "object_type": "sp",
           "shape_id": "16",
           "bounds_emu": {
-            "x": 7207625,
+            "x": 6084712,
             "y": 1678083,
             "width": 6107288,
             "height": 923330,
@@ -146218,7 +146218,7 @@
           "object_type": "sp",
           "shape_id": "16",
           "bounds_emu": {
-            "x": 7207625,
+            "x": 6084712,
             "y": 1678083,
             "width": 6107288,
             "height": 923330,
@@ -293180,7 +293180,7 @@
           "object_type": "sp",
           "shape_id": "3",
           "bounds_emu": {
-            "x": 6096000,
+            "x": 5336309,
             "y": 1253331,
             "width": 6855691,
             "height": 4351338,
@@ -296154,7 +296154,7 @@
           "object_type": "sp",
           "shape_id": "6",
           "bounds_emu": {
-            "x": 6911008,
+            "x": 6096000,
             "y": 5576233,
             "width": 6096000,
             "height": 923330,
@@ -336307,7 +336307,7 @@
       "id": "authored:a62c4edb31954e73800cfdb1eb5cfd12",
       "source_part": "ppt/slides/slide151.xml",
       "number": 151,
-      "title": "R(A,B,C,D,E)",
+      "title": "BCNF Decomposition Algorithm (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -348221,7 +348221,7 @@
           "object_type": "sp",
           "shape_id": "3",
           "bounds_emu": {
-            "x": 6096000,
+            "x": 5336309,
             "y": 1253331,
             "width": 6855691,
             "height": 4351338,
@@ -353838,7 +353838,7 @@
           "object_type": "sp",
           "shape_id": "3",
           "bounds_emu": {
-            "x": 6096000,
+            "x": 5336309,
             "y": 1253331,
             "width": 6855691,
             "height": 4351338,
@@ -360231,7 +360231,7 @@
           "object_type": "sp",
           "shape_id": "6",
           "bounds_emu": {
-            "x": 6951316,
+            "x": 6096000,
             "y": 5343011,
             "width": 6096000,
             "height": 1200329,
@@ -362507,7 +362507,7 @@
           "object_type": "sp",
           "shape_id": "6",
           "bounds_emu": {
-            "x": 6951316,
+            "x": 6096000,
             "y": 5343011,
             "width": 6096000,
             "height": 1200329,
@@ -364410,7 +364410,7 @@
       "id": "authored:0795ebc8b23b419394083d101d06724b",
       "source_part": "ppt/slides/slide163.xml",
       "number": 163,
-      "title": "BCNF:",
+      "title": "2NF -> 3NF (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -409384,7 +409384,7 @@
       "id": "authored:27a32c113bf042a99b4e1dcae971759e",
       "source_part": "ppt/slides/slide183.xml",
       "number": 183,
-      "title": "R(A,B,C,D,E)",
+      "title": "BCNF Decomposition Algorithm (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [

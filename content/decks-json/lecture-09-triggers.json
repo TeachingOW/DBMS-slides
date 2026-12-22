@@ -2885,7 +2885,7 @@
       "id": "authored:3390bd311de3462b91dead2c40de35e6",
       "source_part": "ppt/slides/slide3.xml",
       "number": 3,
-      "title": "Create Table Employee(",
+      "title": "Constraints (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -29045,7 +29045,7 @@
       "id": "authored:0cf49ac0e3254d45a3a7ea3877f882ae",
       "source_part": "ppt/slides/slide16.xml",
       "number": 16,
-      "title": "-- drop trigger studentage_u;",
+      "title": "Trigger: Referencing Values (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -72435,7 +72435,7 @@
       "id": "authored:992d7593e23e4a0f93f6bc20fd5d4bd8",
       "source_part": "ppt/slides/slide39.xml",
       "number": 39,
-      "title": "Cursor example",
+      "title": "Exercise (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -73591,7 +73591,7 @@
       "id": "authored:8698a226740d4449a5c708d77c7012c2",
       "source_part": "ppt/slides/slide40.xml",
       "number": 40,
-      "title": "40",
+      "title": "Practice and hosted labs",
       "subtitle": null,
       "hidden": false,
       "content": [

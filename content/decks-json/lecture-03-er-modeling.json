@@ -160190,7 +160190,7 @@
       "id": "authored:b998873f359c4cac9e82cd997fcbba98",
       "source_part": "ppt/slides/slide52.xml",
       "number": 52,
-      "title": "DBMS-F26",
+      "title": "Conceptual Ternary Relationship (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -165988,7 +165988,7 @@
       "id": "authored:41f3d36d138f4d4581df427dc1401ce7",
       "source_part": "ppt/slides/slide53.xml",
       "number": 53,
-      "title": "address",
+      "title": "Conceptual Ternary Relationship (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -181107,7 +181107,7 @@
       "id": "authored:a3a7d30ccb774ee784bf1578d6af7262",
       "source_part": "ppt/slides/slide57.xml",
       "number": 57,
-      "title": "makes",
+      "title": "Conceptual Ternary Relationship (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -186078,7 +186078,7 @@
       "id": "authored:8a8127507b014affaaee451c61143b34",
       "source_part": "ppt/slides/slide58.xml",
       "number": 58,
-      "title": "address",
+      "title": "Conceptual Ternary Relationship (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -268726,7 +268726,7 @@
       "id": "authored:1006de0710744f78a3f28b36a396cebd",
       "source_part": "ppt/slides/slide82.xml",
       "number": 82,
-      "title": "Players",
+      "title": "Note two copies of the Teams entity here! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -286530,7 +286530,7 @@
       "id": "authored:700811d72cbc443dba74946944bd9f77",
       "source_part": "ppt/slides/slide83.xml",
       "number": 83,
-      "title": "A Game is made up of  Plays that result in a  yardage gain/loss, and  potentially a touchdown",
+      "title": "Note two copies of the Teams entity here! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -313004,7 +313004,7 @@
       "id": "authored:6b54904827d8450ebe0cfaab8bd69d7e",
       "source_part": "ppt/slides/slide84.xml",
       "number": 84,
-      "title": "ParticipateIn",
+      "title": "Note two copies of the Teams entity here! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -321101,7 +321101,7 @@
       "id": "authored:5acf21c3037d4e718483800a039821f5",
       "source_part": "ppt/slides/slide86.xml",
       "number": 86,
-      "title": "Players can achieve  a Personal Record  linked to a specific  Game and Play",
+      "title": "ENHANCE YOUR E/R DIAGRAM! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -322308,7 +322308,7 @@
       "id": "authored:9661338939a24c5d8353bcf1f9573541",
       "source_part": "ppt/slides/slide87.xml",
       "number": 87,
-      "title": "ParticipateIn",
+      "title": "ENHANCE YOUR E/R DIAGRAM! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -330013,7 +330013,7 @@
       "id": "authored:70e4be1a9c474fe29f06c4247606ccaf",
       "source_part": "ppt/slides/slide89.xml",
       "number": 89,
-      "title": "ParticipateIn",
+      "title": "Mapping natural language (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -365477,7 +365477,7 @@
       "id": "authored:a3c7a0b01ea34c1da4f6585735dab6d2",
       "source_part": "ppt/slides/slide99.xml",
       "number": 99,
-      "title": "Players",
+      "title": "Note two copies of the Teams entity here! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -382388,7 +382388,7 @@
       "id": "authored:6507db42db2b4ba08b08df856d5f997e",
       "source_part": "ppt/slides/slide100.xml",
       "number": 100,
-      "title": "A Game is made up of  Plays that result in a  yardage gain/loss, and  potentially a touchdown",
+      "title": "Note two copies of the Teams entity here! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -407670,7 +407670,7 @@
       "id": "authored:b89ccab6e9034e5c80de6336aa7efb97",
       "source_part": "ppt/slides/slide101.xml",
       "number": 101,
-      "title": "ParticipateIn",
+      "title": "Note two copies of the Teams entity here! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -415611,7 +415611,7 @@
       "id": "authored:041e472d34b242538b52615214b05bc3",
       "source_part": "ppt/slides/slide103.xml",
       "number": 103,
-      "title": "Players can achieve  a Personal Record  linked to a specific  Game and Play",
+      "title": "ENHANCE YOUR E/R DIAGRAM! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -416818,7 +416818,7 @@
       "id": "authored:33c26694249a42fc96a90dcdf5c44311",
       "source_part": "ppt/slides/slide104.xml",
       "number": 104,
-      "title": "ParticipateIn",
+      "title": "ENHANCE YOUR E/R DIAGRAM! (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -447919,7 +447919,7 @@
           "object_type": "grpSp",
           "shape_id": "3",
           "bounds_emu": {
-            "x": 4982510,
+            "x": 4747588,
             "y": 1509998,
             "width": 7444412,
             "height": 3245878,
@@ -452582,7 +452582,7 @@
       "id": "authored:cf5065f4ae7c486db18c25247ef81cbe",
       "source_part": "ppt/slides/slide115.xml",
       "number": 115,
-      "title": "Create statements",
+      "title": "From E/R Diagram to Relational Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -454409,7 +454409,7 @@
           "object_type": "grpSp",
           "shape_id": "3",
           "bounds_emu": {
-            "x": 4982510,
+            "x": 4747588,
             "y": 1509998,
             "width": 7444412,
             "height": 3245878,
@@ -459077,7 +459077,7 @@
       "id": "authored:fa68a2021ec147fab1f58eb1bd2d908a",
       "source_part": "ppt/slides/slide117.xml",
       "number": 117,
-      "title": "erd.sql",
+      "title": "From E/R Diagram to Relational Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -460205,7 +460205,7 @@
       "id": "authored:455a0431ae734c7a9a3e5a7071b18675",
       "source_part": "ppt/slides/slide118.xml",
       "number": 118,
-      "title": "DBMS-F26",
+      "title": "From E/R Diagram to Relational Schema (continued)",
       "subtitle": null,
       "hidden": true,
       "content": [
@@ -479717,7 +479717,7 @@
       "id": "authored:be2cce99d1634a50b4f89ba16fe2b278",
       "source_part": "ppt/slides/slide124.xml",
       "number": 124,
-      "title": "DBMS-F26",
+      "title": "From E/R Diagram to Relational Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -480536,7 +480536,7 @@
       "id": "authored:5e3b0d4d8f70444b8b1e4e7dd6958bfd",
       "source_part": "ppt/slides/slide125.xml",
       "number": 125,
-      "title": "DBMS-F26",
+      "title": "From E/R Diagram to Relational Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -481361,7 +481361,7 @@
       "id": "authored:ef16a7ef6c08413181905e08255f5a2a",
       "source_part": "ppt/slides/slide126.xml",
       "number": 126,
-      "title": "It has SQL for the previous example",
+      "title": "From E/R Diagram to Relational Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -495109,7 +495109,7 @@
       "id": "authored:f79dc2e0b497421faff00c6b20b04bb8",
       "source_part": "ppt/slides/slide136.xml",
       "number": 136,
-      "title": "DBMS-F26",
+      "title": "Discussion and Summary of Mapping for ER Model Constructs (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -498588,7 +498588,7 @@
       "id": "authored:e0227fe658de40d59d7353d90baa8d36",
       "source_part": "ppt/slides/slide139.xml",
       "number": 139,
-      "title": "DBMS-F26",
+      "title": "Discussion and Summary of Mapping for ER Model Constructs (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -510290,7 +510290,7 @@
       "id": "authored:1eec037442c246689bb387b004b4a9b7",
       "source_part": "ppt/slides/slide147.xml",
       "number": 147,
-      "title": "CREATE TABLE Person(",
+      "title": "Not Recommended (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -516561,7 +516561,7 @@
       "id": "authored:6662464bca0d47c4ada6bf0bb10d309b",
       "source_part": "ppt/slides/slide151.xml",
       "number": 151,
-      "title": "Modeling Subclasses",
+      "title": "Modeling Subclasses (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -532121,7 +532121,7 @@
       "id": "authored:aeab440fd057451d8f0a84bb770cc5f4",
       "source_part": "ppt/slides/slide154.xml",
       "number": 154,
-      "title": "Product",
+      "title": "Think like tables… (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -588581,7 +588581,7 @@
       "id": "authored:f5b52cc809134567befeb272c7bc0348",
       "source_part": "ppt/slides/slide174.xml",
       "number": 174,
-      "title": "Players have a weight which changes in on vs. off-season",
+      "title": "ACTIVITY: E/R Diagrams (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -589788,7 +589788,7 @@
       "id": "authored:58e179c691924f3a95b79e90920277f5",
       "source_part": "ppt/slides/slide175.xml",
       "number": 175,
-      "title": "ParticipateIn",
+      "title": "ACTIVITY: E/R Diagrams (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -603804,7 +603804,7 @@
       "id": "authored:d6e9916da3d84587ad618f08bff1e7dd",
       "source_part": "ppt/slides/slide177.xml",
       "number": 177,
-      "title": "LocatedIn",
+      "title": "ADD IN: SUBCLASSES, CONSTRAINTS, AND WEAK ENTITY SETS (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -612265,7 +612265,7 @@
       "id": "authored:e0a03e12a055464bb225e45a75fa0470",
       "source_part": "ppt/slides/slide178.xml",
       "number": 178,
-      "title": "Teams",
+      "title": "ADD IN: SUBCLASSES, CONSTRAINTS, AND WEAK ENTITY SETS (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -645264,7 +645264,7 @@
       "id": "authored:ac253f85ac8c4bd79ad7ff977b8745f8",
       "source_part": "ppt/slides/slide182.xml",
       "number": 182,
-      "title": "Players have a weight which changes in on vs. off-season",
+      "title": "ACTIVITY: E/R Diagrams (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -646243,7 +646243,7 @@
       "id": "authored:5481388ab7af4eef98bd8228c4c21b47",
       "source_part": "ppt/slides/slide183.xml",
       "number": 183,
-      "title": "ParticipateIn",
+      "title": "ACTIVITY: E/R Diagrams (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -659900,7 +659900,7 @@
       "id": "authored:5d572d90f6fc476abae506b05f6af908",
       "source_part": "ppt/slides/slide185.xml",
       "number": 185,
-      "title": "LocatedIn",
+      "title": "ADD IN: SUBCLASSES, CONSTRAINTS, AND WEAK ENTITY SETS (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -667977,7 +667977,7 @@
       "id": "authored:6d01bcfce6cb4da5a1ed7cfcfdc69985",
       "source_part": "ppt/slides/slide186.xml",
       "number": 186,
-      "title": "Teams",
+      "title": "ADD IN: SUBCLASSES, CONSTRAINTS, AND WEAK ENTITY SETS (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -698115,7 +698115,7 @@
       "id": "authored:718a204162b8454ba57b7243c9fdaf45",
       "source_part": "ppt/slides/slide188.xml",
       "number": 188,
-      "title": "name",
+      "title": "ER-to-Relational Mapping Algorithm (cont’d.)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -708746,7 +708746,7 @@
       "id": "authored:cc99d193e141422a9e733769515de690",
       "source_part": "ppt/slides/slide189.xml",
       "number": 189,
-      "title": "name",
+      "title": "ER-to-Relational Mapping Algorithm (cont’d.)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -719287,7 +719287,7 @@
       "id": "authored:a8d6b5b84a124ea981af39a08e48b210",
       "source_part": "ppt/slides/slide190.xml",
       "number": 190,
-      "title": "name",
+      "title": "ER-to-Relational Mapping Algorithm (cont’d.)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -748138,7 +748138,7 @@
       "id": "authored:fd01062650ee475b9ee93f7362650b38",
       "source_part": "ppt/slides/slide198.xml",
       "number": 198,
-      "title": "Person",
+      "title": "Mapping of Categories (Union Types) (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -761126,7 +761126,7 @@
       "id": "authored:48328e31780f49b1957bda0785c5368e",
       "source_part": "ppt/slides/slide203.xml",
       "number": 203,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -762081,7 +762081,7 @@
       "id": "authored:f7a2d518242c4b7593be9bb772f04ccc",
       "source_part": "ppt/slides/slide204.xml",
       "number": 204,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -763036,7 +763036,7 @@
       "id": "authored:227faefe7aa245c5889a9848f84b69f1",
       "source_part": "ppt/slides/slide205.xml",
       "number": 205,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -763991,7 +763991,7 @@
       "id": "authored:d86283c8e9da4326a47f6fcb170b1d7d",
       "source_part": "ppt/slides/slide206.xml",
       "number": 206,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -764946,7 +764946,7 @@
       "id": "authored:7cc61bd7ff2a4790bb1b0f9ca4419b40",
       "source_part": "ppt/slides/slide207.xml",
       "number": 207,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -779926,7 +779926,7 @@
       "id": "authored:c5ac4e0d7c5c4fadab3076c278c15eae",
       "source_part": "ppt/slides/slide212.xml",
       "number": 212,
-      "title": "Person",
+      "title": "ERD Problems (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -792539,7 +792539,7 @@
       "id": "authored:c6a8ee0d09fa42a2b752bf3e4ee0f697",
       "source_part": "ppt/slides/slide217.xml",
       "number": 217,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -793378,7 +793378,7 @@
       "id": "authored:82077e1af2ab47e780892e361b18fa92",
       "source_part": "ppt/slides/slide218.xml",
       "number": 218,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -794217,7 +794217,7 @@
       "id": "authored:0c9f9d48a8794667854e7a80a7a45f58",
       "source_part": "ppt/slides/slide219.xml",
       "number": 219,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -795056,7 +795056,7 @@
       "id": "authored:c580a6a890d84c76ad5d292ea3bc7ef6",
       "source_part": "ppt/slides/slide220.xml",
       "number": 220,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -795895,7 +795895,7 @@
       "id": "authored:41afdbaab124456bbac341f7590dd377",
       "source_part": "ppt/slides/slide221.xml",
       "number": 221,
-      "title": "DBMS-F26",
+      "title": "ERD Examples (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -812014,7 +812014,7 @@
       "id": "authored:8f18734448a844e4bc0ee9bf13e3c46c",
       "source_part": "ppt/slides/slide227.xml",
       "number": 227,
-      "title": "Diagram https://www.tldraw.com/r/12YKkWcscWMT87vOHgE_b?d=v0.0.1920.919.page",
+      "title": "Congress (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -815427,7 +815427,7 @@
       "id": "authored:cf3fee9bc75d4e3cbf7959ade70f2e3b",
       "source_part": "ppt/slides/slide229.xml",
       "number": 229,
-      "title": "Check notes",
+      "title": "Problem 2 (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -816470,7 +816470,7 @@
       "id": "authored:ec136c3a8980437186fc6d1399e04337",
       "source_part": "ppt/slides/slide230.xml",
       "number": 230,
-      "title": "Diagram https://www.tldraw.com/r/12YKkWcscWMT87vOHgE_b?d=v0.0.1920.919.page",
+      "title": "Problem 2 (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -819974,7 +819974,7 @@
       "id": "authored:fe98da5ca0a24c4d81031febc2495d13",
       "source_part": "ppt/slides/slide232.xml",
       "number": 232,
-      "title": "Check notes",
+      "title": "Problem 2 (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -821017,7 +821017,7 @@
       "id": "authored:5f2e0ea617cd4a4f9572a4f0d15d3f07",
       "source_part": "ppt/slides/slide233.xml",
       "number": 233,
-      "title": "DBMS-F26",
+      "title": "Problem 2 (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -825140,7 +825140,7 @@
       "id": "authored:720e294f619449a5920073d0ef6e0d81",
       "source_part": "ppt/slides/slide235.xml",
       "number": 235,
-      "title": "Company(ID,  name , address )",
+      "title": "Convert to logical Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -828565,7 +828565,7 @@
       "id": "authored:d0a5c8b0c9e44a61bea02f6d9221a114",
       "source_part": "ppt/slides/slide237.xml",
       "number": 237,
-      "title": "DBMS-F26",
+      "title": "Convert to logical Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -829494,7 +829494,7 @@
       "id": "authored:c1759f0ff41a4f18a022eb7094ed17ef",
       "source_part": "ppt/slides/slide238.xml",
       "number": 238,
-      "title": "DBMS-F26",
+      "title": "Convert to logical Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -830423,7 +830423,7 @@
       "id": "authored:0a51fee63a5c428881d14f91bfe553a0",
       "source_part": "ppt/slides/slide239.xml",
       "number": 239,
-      "title": "Diagram https://www.tldraw.com/r/12YKkWcscWMT87vOHgE_b?d=v0.0.1920.919.page",
+      "title": "Convert to logical Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -833599,7 +833599,7 @@
       "id": "authored:2ca50d21260d40cfb3c7f5ba15367424",
       "source_part": "ppt/slides/slide241.xml",
       "number": 241,
-      "title": "Check notes",
+      "title": "Problem 2 — Airport Database (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -834528,7 +834528,7 @@
       "id": "authored:81a4d26d1d81471bacb1e6f98b80b54d",
       "source_part": "ppt/slides/slide242.xml",
       "number": 242,
-      "title": "Check notes",
+      "title": "Problem 2 — Airport Database (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -835457,7 +835457,7 @@
       "id": "authored:e562889497e84129a694ec27dd4b0c83",
       "source_part": "ppt/slides/slide243.xml",
       "number": 243,
-      "title": "DBMS-F26",
+      "title": "Problem 2 — Airport Database (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -838653,7 +838653,7 @@
       "id": "authored:de711d8ad8ab4573aa36aa95e21cedee",
       "source_part": "ppt/slides/slide245.xml",
       "number": 245,
-      "title": "Company(ID,  name , address )",
+      "title": "Convert to a Logical Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -841863,7 +841863,7 @@
       "id": "authored:ee3793f813564ab4bd1356e7f43dce37",
       "source_part": "ppt/slides/slide247.xml",
       "number": 247,
-      "title": "DBMS-F26",
+      "title": "Convert to logical Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -842682,7 +842682,7 @@
       "id": "authored:506cca6a1b4b4de8b75dd9ac0ee82980",
       "source_part": "ppt/slides/slide248.xml",
       "number": 248,
-      "title": "create table bank(code char(10), name varchar(20), addr varchar(100), primary key code)",
+      "title": "Convert to logical Schema (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -845910,7 +845910,7 @@
       "id": "authored:ba305ec73be54b8ca01d6df80531f9f8",
       "source_part": "ppt/slides/slide250.xml",
       "number": 250,
-      "title": "Employee(",
+      "title": "ERD Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -852216,7 +852216,7 @@
       "id": "authored:fd1e8de92b924e51a9545b9d62545717",
       "source_part": "ppt/slides/slide254.xml",
       "number": 254,
-      "title": "ParticipateIn",
+      "title": "Lab: model, map, audit (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -859065,7 +859065,7 @@
       "id": "authored:1b8e112389fc4ffbbf44869031919225",
       "source_part": "ppt/slides/slide257.xml",
       "number": 257,
-      "title": "DBMS-F26",
+      "title": "ERD Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -859874,7 +859874,7 @@
       "id": "authored:f1d8ae324c7645a2bf27c35ad51d187b",
       "source_part": "ppt/slides/slide258.xml",
       "number": 258,
-      "title": "DBMS-F26",
+      "title": "ERD Example (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -862837,7 +862837,7 @@
       "id": "authored:99be73e5ee494a34946821e8e8be5fea",
       "source_part": "ppt/slides/slide261.xml",
       "number": 261,
-      "title": "DBMS-F26",
+      "title": "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -863646,7 +863646,7 @@
       "id": "authored:10fb5d9f8ff64c699ed7fa41c481f98f",
       "source_part": "ppt/slides/slide262.xml",
       "number": 262,
-      "title": "DBMS-F26",
+      "title": "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -864455,7 +864455,7 @@
       "id": "authored:75c0cf2669b54f7f930630f37d17be43",
       "source_part": "ppt/slides/slide263.xml",
       "number": 263,
-      "title": "DBMS-F26",
+      "title": "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -865382,7 +865382,7 @@
       "id": "authored:76c25d3c9a234277a7a27f058ba34c66",
       "source_part": "ppt/slides/slide264.xml",
       "number": 264,
-      "title": "DBMS-F26",
+      "title": "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -866309,7 +866309,7 @@
       "id": "authored:b96a9befcdd74091a70347da56849651",
       "source_part": "ppt/slides/slide265.xml",
       "number": 265,
-      "title": "DBMS-F26",
+      "title": "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -867236,7 +867236,7 @@
       "id": "authored:31d0453c5eb04e5b984f362efd9e017b",
       "source_part": "ppt/slides/slide266.xml",
       "number": 266,
-      "title": "Design an ER schema for keeping track of information about votes taken in the U.S. House of Representatives during the current two-year congressional session. The database needs to keep track of each U.S. STATEs Name (e.g., Texas, New York, California) and include the Region of the state(whose domain is Northeast, Midwest, Southeast, Southwest, West). Each CONGRESSPERSON in the House of Representatives is described by his or her Name, plus the District represented, the Start date when the congressperson was first elected, and the political Party to which he or she belongs (whose domain is Republican, Democrat, Independent, Other). The database keeps track of each BILL (i.e., proposed law), including the Bill name, the Date of vote on the bill, whether the bill Passed or failed (whose domain is Yes, No), and the Sponsor (the congressperson(s) who sponsored that is, proposed the bill). The database also keeps track of how each congressperson voted on each bill (domain of Vote attribute is Yes, No, Abstain, Absent). Draw an ER schema diagram for this application. State clearly any assumptions you make",
+      "title": "Suppose the bookstore adds music cassettes and compactdisks to its collection. The same music item may be present in cassette or compactdisk format, with differing prices. Extend the E-R diagram to model this addition, ignoring the effect on shopping baskets. .Now extend the E-R diagram, using generalization,to model the case where a shopping basket may contain any combination of books, musiccassettes, or compactdisks. (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [

@@ -7,7 +7,7 @@
       "id": "authored:998f5cc3c0e443bf9b3a274084006194",
       "source_part": "ppt/slides/slide1.xml",
       "number": 1,
-      "title": "DBMS-F26",
+      "title": "MongoDB · Full lecture",
       "subtitle": "MongoDB-1",
       "hidden": false,
       "content": [
@@ -1973,7 +1973,7 @@
       "id": "authored:6b52f8ba2eaa4298b106ea14ac7a1974",
       "source_part": "ppt/slides/slide3.xml",
       "number": 3,
-      "title": "Name comes from “Humongous” & huge data",
+      "title": "High-Level Overview (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -39166,7 +39166,7 @@
       "id": "authored:e008c047231c46de9d3c4059678841e5",
       "source_part": "ppt/slides/slide31.xml",
       "number": 31,
-      "title": "Complex relationships",
+      "title": "Data Model Comparison Relational DB vs. NoSQL (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
@@ -40311,7 +40311,7 @@
       "id": "authored:c511899b4d2d4cf495da7db10519902e",
       "source_part": "ppt/slides/slide32.xml",
       "number": 32,
-      "title": "DBMS-F26",
+      "title": "Data Model Comparison Relational DB vs. NoSQL (continued)",
       "subtitle": null,
       "hidden": false,
       "content": [
