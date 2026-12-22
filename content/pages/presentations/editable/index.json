@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "title": "Editable course presentations",
+  "bodyAttributes": {},
+  "nodes": [
+    {
+      "tag": "nav",
+      "attrs": {
+        "aria-label": "Course navigation"
+      },
+      "children": [
+        {
+          "tag": "a",
+          "attrs": {
+            "href": "../../lectures/library/index.html"
+          },
+          "children": [
+            "Student materials"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "h1",
+      "children": [
+        "Editable course presentations"
+      ]
+    },
+    {
+      "tag": "p",
+      "children": [
+        "Content is stored as JSON; these HTML decks render text and tables without slide screenshots."
+      ]
+    },
+    {
+      "tag": "ul",
+      "children": [
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "db-design/index.html"
+              },
+              "children": [
+                "db design"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "db-design-enhanced/index.html"
+              },
+              "children": [
+                "db design enhanced"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "db-design-with-labs/index.html"
+              },
+              "children": [
+                "db design with labs"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "er-v26/index.html"
+              },
+              "children": [
+                "er v26"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "er-v26-enhanced/index.html"
+              },
+              "children": [
+                "er v26 enhanced"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "er-v26-with-labs/index.html"
+              },
+              "children": [
+                "er v26 with labs"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "indexes/index.html"
+              },
+              "children": [
+                "indexes"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "intro/index.html"
+              },
+              "children": [
+                "intro"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "lecture1/index.html"
+              },
+              "children": [
+                "lecture1"
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "li",
+          "children": [
+            {
+              "tag": "a",
+              "attrs": {
+                "href": "mysql-window-functions/index.html"
+              },
+              "children": [
+                "mysql window functions"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

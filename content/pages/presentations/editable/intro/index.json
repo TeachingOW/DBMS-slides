@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "title": "intro (reviewed source) · DBMS-F26",
+  "bodyAttributes": {},
+  "nodes": [
+    {
+      "tag": "header",
+      "attrs": {
+        "class": "bar"
+      },
+      "children": [
+        {
+          "tag": "a",
+          "attrs": {
+            "href": "../index.html"
+          },
+          "children": [
+            "Course content"
+          ]
+        },
+        {
+          "tag": "strong",
+          "attrs": {
+            "id": "deck"
+          }
+        },
+        {
+          "tag": "span",
+          "attrs": {
+            "id": "count"
+          }
+        }
+      ]
+    },
+    {
+      "tag": "main",
+      "children": [
+        {
+          "tag": "div",
+          "attrs": {
+            "class": "eyebrow",
+            "id": "eyebrow"
+          }
+        },
+        {
+          "tag": "h1",
+          "attrs": {
+            "class": "title",
+            "id": "title"
+          }
+        },
+        {
+          "tag": "p",
+          "attrs": {
+            "class": "subtitle",
+            "id": "subtitle",
+            "hidden": ""
+          }
+        },
+        {
+          "tag": "article",
+          "attrs": {
+            "class": "body",
+            "id": "body"
+          }
+        }
+      ]
+    },
+    {
+      "tag": "nav",
+      "attrs": {
+        "class": "controls"
+      },
+      "children": [
+        {
+          "tag": "a",
+          "attrs": {
+            "href": "../../../lectures/library/index.html",
+            "class": "materials-link"
+          },
+          "children": [
+            "Student materials"
+          ]
+        },
+        {
+          "tag": "button",
+          "attrs": {
+            "id": "prev"
+          },
+          "children": [
+            "← Previous"
+          ]
+        },
+        {
+          "tag": "span",
+          "attrs": {
+            "id": "status"
+          }
+        },
+        {
+          "tag": "button",
+          "attrs": {
+            "id": "next"
+          },
+          "children": [
+            "Next →"
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "details",
+      "attrs": {
+        "class": "extracted-text",
+        "style": "max-width:1100px;margin:1rem auto;padding:1rem;background:white"
+      },
+      "children": [
+        {
+          "tag": "summary",
+          "children": [
+            "Plain text and tables from this slide"
+          ]
+        },
+        {
+          "tag": "pre",
+          "attrs": {
+            "id": "slide-transcript",
+            "style": "white-space:pre-wrap;font:inherit"
+          }
+        }
+      ]
+    }
+  ]
+}

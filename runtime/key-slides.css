@@ -1,0 +1,5 @@
+.key-slide-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.5rem 0;font:600 .95rem system-ui,sans-serif}
+.key-slide-badge{display:none;background:#f5c518;color:#1d1d1d;border-radius:999px;padding:.15rem .7rem}
+.key-slide-on .key-slide-badge{display:inline-block}
+.key-slide-on .json-slide-view,.key-slide-on main{outline:4px solid #f5c518;outline-offset:4px}
+.key-slide-bar button,.key-slide-bar select{font:inherit;font-weight:400}

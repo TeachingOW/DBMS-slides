@@ -1,0 +1,978 @@
+{
+ "schemaVersion": 1,
+ "description": "Key slides: the ones every student must know. All other slides stay in the deck.",
+ "decks": {
+  "content/decks-json/lecture-01-introduction.json": {
+   "pptx": "decks/01_Introduction.pptx",
+   "slides": [
+    {
+     "number": 3,
+     "title": "Key Questions We Will Answer"
+    },
+    {
+     "number": 11,
+     "title": "What is a DBMS?"
+    },
+    {
+     "number": 13,
+     "title": "Data models"
+    },
+    {
+     "number": 18,
+     "title": "Data independence"
+    },
+    {
+     "number": 25,
+     "title": "Transactions"
+    },
+    {
+     "number": 29,
+     "title": "Summary of DBMS"
+    }
+   ]
+  },
+  "content/decks-json/lecture-02-sql.json": {
+   "pptx": "decks/02_SQL.pptx",
+   "slides": [
+    {
+     "number": 2,
+     "title": "SQL is declarative: say what, not how"
+    },
+    {
+     "number": 25,
+     "title": "SQL tables are bags by default"
+    },
+    {
+     "number": 26,
+     "title": "Data Types in SQL"
+    },
+    {
+     "number": 29,
+     "title": "Key constraints"
+    },
+    {
+     "number": 31,
+     "title": "NULL and NOT NULL"
+    },
+    {
+     "number": 33,
+     "title": "Summary of Schema Information"
+    },
+    {
+     "number": 40,
+     "title": "SQL Query"
+    },
+    {
+     "number": 49,
+     "title": "Relational algebra is the mental model"
+    },
+    {
+     "number": 52,
+     "title": "DISTINCT: Eliminating Duplicates"
+    },
+    {
+     "number": 62,
+     "title": "Declaring Foreign Keys"
+    },
+    {
+     "number": 63,
+     "title": "Foreign Keys and update operations"
+    },
+    {
+     "number": 70,
+     "title": "Joins"
+    },
+    {
+     "number": 73,
+     "title": "Meaning (Semantics) of SQL Queries"
+    },
+    {
+     "number": 80,
+     "title": "Semantics describes the answer - not the plan"
+    },
+    {
+     "number": 102,
+     "title": "Multiset Operations in SQL"
+    },
+    {
+     "number": 127,
+     "title": "One Solution: Nested Queries"
+    },
+    {
+     "number": 138,
+     "title": "Correlated Queries Using External Vars in Internal Subquery"
+    },
+    {
+     "number": 141,
+     "title": "Basic SQL Summary"
+    },
+    {
+     "number": 156,
+     "title": "3. Compute the SELECT clause: grouped attributes and aggregates"
+    },
+    {
+     "number": 162,
+     "title": "HAVING Clause"
+    },
+    {
+     "number": 166,
+     "title": "General form of Grouping and Aggregation"
+    },
+    {
+     "number": 170,
+     "title": "Debug GROUP BY in four passes"
+    },
+    {
+     "number": 187,
+     "title": "NULL safety checklist"
+    },
+    {
+     "number": 191,
+     "title": "Outer Joins"
+    },
+    {
+     "number": 196,
+     "title": "Other Outer Joins"
+    },
+    {
+     "number": 210,
+     "title": "Summary"
+    },
+    {
+     "number": 212,
+     "title": "Choose types from the operations you need"
+    }
+   ]
+  },
+  "content/decks-json/lecture-03-er-modeling.json": {
+   "pptx": "decks/03_ER_Modeling.pptx",
+   "slides": [
+    {
+     "number": 2,
+     "title": "E/R is the bridge between requirements and tables"
+    },
+    {
+     "number": 11,
+     "title": "Turn requirement sentences into a model"
+    },
+    {
+     "number": 15,
+     "title": "Entities vs. Entity Sets"
+    },
+    {
+     "number": 16,
+     "title": "Keys"
+    },
+    {
+     "number": 17,
+     "title": "Multivalued and Derived Attributes"
+    },
+    {
+     "number": 43,
+     "title": "Relationships"
+    },
+    {
+     "number": 48,
+     "title": "Multiplicity of E/R Relationships"
+    },
+    {
+     "number": 49,
+     "title": "Minimum Cardinality"
+    },
+    {
+     "number": 50,
+     "title": "Maximum Cardinality"
+    },
+    {
+     "number": 55,
+     "title": "Cardinality needs two answers"
+    },
+    {
+     "number": 59,
+     "title": "Decision: Relationship vs. Entity?"
+    },
+    {
+     "number": 65,
+     "title": "Converting Multi-way Relationships to Binary"
+    },
+    {
+     "number": 71,
+     "title": "Choose an entity when the event has identity"
+    },
+    {
+     "number": 106,
+     "title": "E/R Summary"
+    },
+    {
+     "number": 127,
+     "title": "ER-to-Relational Mapping Algorithm"
+    },
+    {
+     "number": 137,
+     "title": "Mapping Summary"
+    },
+    {
+     "number": 143,
+     "title": "Mapping decisions you should make automatically"
+    },
+    {
+     "number": 157,
+     "title": "IsA Review"
+    },
+    {
+     "number": 165,
+     "title": "Participation Constraints: Partial v. Total"
+    },
+    {
+     "number": 168,
+     "title": "Referential Integrity Constraints"
+    },
+    {
+     "number": 171,
+     "title": "Strong and Weak Entities"
+    },
+    {
+     "number": 179,
+     "title": "Weak entities borrow identity - not just existence"
+    },
+    {
+     "number": 191,
+     "title": "Mapping EER Model Constructs to Relations"
+    },
+    {
+     "number": 192,
+     "title": "Mapping of Specialization or Generalization"
+    },
+    {
+     "number": 199,
+     "title": "Chen Notation (Summary)"
+    }
+   ]
+  },
+  "content/decks-json/lecture-04-relational-algebra.json": {
+   "pptx": "decks/04_Relational_Algebra.pptx",
+   "slides": [
+    {
+     "number": 8,
+     "title": "The Relational Model: Schemata"
+    },
+    {
+     "number": 18,
+     "title": "Virtues of the model"
+    },
+    {
+     "number": 23,
+     "title": "Five basic operators:"
+    },
+    {
+     "number": 25,
+     "title": "Natural Join"
+    },
+    {
+     "number": 28,
+     "title": "Example: Converting SFW Query → RA"
+    },
+    {
+     "number": 29,
+     "title": "Logical Equivalence of RA Plans"
+    },
+    {
+     "number": 39,
+     "title": "1. Union (∪) and 2. Difference (–)"
+    },
+    {
+     "number": 42,
+     "title": "Theta Join (⋈q)"
+    },
+    {
+     "number": 44,
+     "title": "Semijoin (⋉)"
+    },
+    {
+     "number": 51,
+     "title": "Anti Join (▷)"
+    },
+    {
+     "number": 62,
+     "title": "Operations on Multisets"
+    },
+    {
+     "number": 64,
+     "title": "DIVISION ÷"
+    },
+    {
+     "number": 74,
+     "title": "Keep in mind: RA operates on sets!"
+    },
+    {
+     "number": 81,
+     "title": "Note that RA Operators are Compositional!"
+    }
+   ]
+  },
+  "content/decks-json/lecture-05-normalization.json": {
+   "pptx": "decks/05_Normalization.pptx",
+   "slides": [
+    {
+     "number": 2,
+     "title": "Why normalization exists"
+    },
+    {
+     "number": 11,
+     "title": "Data Anomalies & Constraints"
+    },
+    {
+     "number": 25,
+     "title": "Functional Dependency"
+    },
+    {
+     "number": 35,
+     "title": "FDs for Relational Schema Design"
+    },
+    {
+     "number": 44,
+     "title": "Evidence is not a business rule"
+    },
+    {
+     "number": 87,
+     "title": "A repeatable FD inference routine"
+    },
+    {
+     "number": 89,
+     "title": "Closure of a set of Attributes"
+    },
+    {
+     "number": 108,
+     "title": "Closure Algorithm"
+    },
+    {
+     "number": 118,
+     "title": "Fast path to candidate keys"
+    },
+    {
+     "number": 119,
+     "title": "Superkeys and Keys"
+    },
+    {
+     "number": 129,
+     "title": "Superkey vs Key"
+    },
+    {
+     "number": 133,
+     "title": "Definitions for Normal Forms"
+    },
+    {
+     "number": 140,
+     "title": "Boyce-Codd Normal Form (BCNF)"
+    },
+    {
+     "number": 150,
+     "title": "BCNF Decomposition Algorithm"
+    },
+    {
+     "number": 154,
+     "title": "Normal forms answer different questions"
+    },
+    {
+     "number": 160,
+     "title": "3NF"
+    },
+    {
+     "number": 185,
+     "title": "Lossless join decomposition"
+    },
+    {
+     "number": 187,
+     "title": "Two checks after decomposition"
+    },
+    {
+     "number": 190,
+     "title": "Summary"
+    }
+   ]
+  },
+  "content/decks-json/lecture-06-window-functions.json": {
+   "pptx": "decks/06_Window_Functions.pptx",
+   "slides": [
+    {
+     "number": 5,
+     "title": "What Is a Window Function?"
+    },
+    {
+     "number": 11,
+     "title": "WINDOW Clause"
+    },
+    {
+     "number": 14,
+     "title": "Window Syntax"
+    },
+    {
+     "number": 15,
+     "title": "What Are the Defaults?"
+    },
+    {
+     "number": 18,
+     "title": "Visual Window Terms"
+    },
+    {
+     "number": 19,
+     "title": "SQL for Window Frames"
+    },
+    {
+     "number": 22,
+     "title": "ROWS Instead of RANGE"
+    },
+    {
+     "number": 35,
+     "title": "RANGE With Duplicates"
+    },
+    {
+     "number": 40,
+     "title": "PARTITION BY"
+    },
+    {
+     "number": 46,
+     "title": "ROW_NUMBER"
+    },
+    {
+     "number": 49,
+     "title": "LAG and LEAD"
+    },
+    {
+     "number": 55,
+     "title": "RANK and DENSE_RANK"
+    },
+    {
+     "number": 59,
+     "title": "PERCENT_RANK, CUME_DIST, NTILE"
+    },
+    {
+     "number": 71,
+     "title": "Cumulative Totals Using ORDER BY"
+    },
+    {
+     "number": 82,
+     "title": "Tips"
+    },
+    {
+     "number": 83,
+     "title": "Window Function Summary"
+    },
+    {
+     "number": 97,
+     "title": "Summary on CTEs"
+    },
+    {
+     "number": 145,
+     "title": "Window functions summary"
+    }
+   ]
+  },
+  "content/decks-json/lecture-07-recursive-sql.json": {
+   "pptx": "decks/07_Recursive_SQL.pptx",
+   "slides": [
+    {
+     "number": 6,
+     "title": "CTE Queries"
+    },
+    {
+     "number": 7,
+     "title": "Recursive CTE Query"
+    },
+    {
+     "number": 9,
+     "title": "How it works"
+    },
+    {
+     "number": 13,
+     "title": "Query Execution"
+    }
+   ]
+  },
+  "content/decks-json/lecture-08-stored-programs.json": {
+   "pptx": "decks/08_Stored_Programs.pptx",
+   "slides": [
+    {
+     "number": 4,
+     "title": "Basic Programming Structures"
+    },
+    {
+     "number": 6,
+     "title": "Stored Procedures in MySQL"
+    },
+    {
+     "number": 8,
+     "title": "Conditions and Handlers"
+    },
+    {
+     "number": 12,
+     "title": "Looping"
+    },
+    {
+     "number": 26,
+     "title": "Example using Cursors"
+    },
+    {
+     "number": 33,
+     "title": "Functions"
+    },
+    {
+     "number": 37,
+     "title": "Triggers"
+    },
+    {
+     "number": 46,
+     "title": "The Special Powers of a Trigger"
+    },
+    {
+     "number": 55,
+     "title": "Dynamic SQL"
+    }
+   ]
+  },
+  "content/decks-json/lecture-09-triggers.json": {
+   "pptx": "decks/09_Triggers.pptx",
+   "slides": [
+    {
+     "number": 7,
+     "title": "Trigger Components"
+    },
+    {
+     "number": 10,
+     "title": "Granularity of Event"
+    },
+    {
+     "number": 15,
+     "title": "Trigger: Referencing Values"
+    },
+    {
+     "number": 21,
+     "title": "Row-Level vs. Statement-Level Triggers"
+    },
+    {
+     "number": 24,
+     "title": "Order Of Trigger Firing"
+    },
+    {
+     "number": 26,
+     "title": "Assertions"
+    },
+    {
+     "number": 33,
+     "title": "Assertions vs. Triggers"
+    },
+    {
+     "number": 37,
+     "title": "Triggers & Assertions"
+    }
+   ]
+  },
+  "content/decks-json/lecture-10-storage-and-indexes.json": {
+   "pptx": "decks/10_Storage_and_Indexes.pptx",
+   "slides": [
+    {
+     "number": 6,
+     "title": "High-level: Disk vs. Main Memory"
+    },
+    {
+     "number": 14,
+     "title": "The Buffer Manager"
+    },
+    {
+     "number": 24,
+     "title": "Indexes: High-level"
+    },
+    {
+     "number": 26,
+     "title": "Operations on an Index"
+    },
+    {
+     "number": 30,
+     "title": "Covering Indexes"
+    },
+    {
+     "number": 31,
+     "title": "High-level Categories of Index Types"
+    },
+    {
+     "number": 43,
+     "title": "B+ Tree Basics"
+    },
+    {
+     "number": 49,
+     "title": "B+ Tree: High Fanout = Smaller & Lower IO"
+    },
+    {
+     "number": 53,
+     "title": "Simple Cost Model for Search"
+    },
+    {
+     "number": 55,
+     "title": "Clustered Indexes"
+    },
+    {
+     "number": 57,
+     "title": "Clustered vs. Unclustered Index"
+    },
+    {
+     "number": 58,
+     "title": "Summary"
+    },
+    {
+     "number": 72,
+     "title": "Recap: External Merge Algorithm"
+    },
+    {
+     "number": 83,
+     "title": "Calculating IO Cost"
+    },
+    {
+     "number": 93,
+     "title": "Using B+1 buffer pages to reduce # of passes"
+    },
+    {
+     "number": 106,
+     "title": "Summary"
+    }
+   ]
+  },
+  "content/decks-json/lecture-11-join-algorithms.json": {
+   "pptx": "decks/11_Join_Algorithms.pptx",
+   "slides": [
+    {
+     "number": 5,
+     "title": "Semantically: A Subset of the Cross Product"
+    },
+    {
+     "number": 14,
+     "title": "Nested Loop Join (NLJ)"
+    },
+    {
+     "number": 19,
+     "title": "Block Nested Loop Join (BNLJ)"
+    },
+    {
+     "number": 21,
+     "title": "BNLJ vs. NLJ: Benefits of IO Aware"
+    },
+    {
+     "number": 24,
+     "title": "Index Nested Loop Join (INLJ)"
+    },
+    {
+     "number": 27,
+     "title": "Sort Merge Join (SMJ): Basic Procedure"
+    },
+    {
+     "number": 40,
+     "title": "SMJ: Total cost"
+    },
+    {
+     "number": 46,
+     "title": "Takeaway points from SMJ"
+    },
+    {
+     "number": 53,
+     "title": "Hash Join: High-level procedure"
+    },
+    {
+     "number": 83,
+     "title": "How much memory do we need for HJ?"
+    },
+    {
+     "number": 84,
+     "title": "Hash Join Summary"
+    },
+    {
+     "number": 86,
+     "title": "Sort-Merge v. Hash Join"
+    },
+    {
+     "number": 88,
+     "title": "Summary"
+    }
+   ]
+  },
+  "content/decks-json/lecture-12-query-optimization.json": {
+   "pptx": "decks/12_Query_Optimization.pptx",
+   "slides": [
+    {
+     "number": 3,
+     "title": "Logical vs. Physical Optimization"
+    },
+    {
+     "number": 12,
+     "title": "Note: We can visualize the plan as a tree"
+    },
+    {
+     "number": 14,
+     "title": "“Pushing down” projection"
+    },
+    {
+     "number": 15,
+     "title": "Takeaways"
+    },
+    {
+     "number": 16,
+     "title": "RA commutators"
+    },
+    {
+     "number": 23,
+     "title": "Optimizing RA Plan"
+    },
+    {
+     "number": 27,
+     "title": "Index Selection"
+    },
+    {
+     "number": 30,
+     "title": "Simple Heuristic"
+    },
+    {
+     "number": 32,
+     "title": "Ex: Clustered vs. Unclustered"
+    },
+    {
+     "number": 35,
+     "title": "IO Cost Estimation via Histograms"
+    },
+    {
+     "number": 39,
+     "title": "Fundamental Tradeoffs"
+    },
+    {
+     "number": 48,
+     "title": "Course Summary"
+    }
+   ]
+  },
+  "content/decks-json/lecture-13-transactions.json": {
+   "pptx": "decks/13_Transactions.pptx",
+   "slides": [
+    {
+     "number": 17,
+     "title": "Transactions: Basic Definition"
+    },
+    {
+     "number": 31,
+     "title": "Transaction Properties: ACID"
+    },
+    {
+     "number": 33,
+     "title": "ACID: Atomicity"
+    },
+    {
+     "number": 34,
+     "title": "ACID: Consistency"
+    },
+    {
+     "number": 35,
+     "title": "ACID: Isolation"
+    },
+    {
+     "number": 36,
+     "title": "ACID: Durability"
+    },
+    {
+     "number": 44,
+     "title": "Basic Idea: (Physical) Logging"
+    },
+    {
+     "number": 54,
+     "title": "Write-Ahead Logging (WAL) TXN Commit Protocol"
+    },
+    {
+     "number": 62,
+     "title": "Write-Ahead Logging (WAL)"
+    },
+    {
+     "number": 63,
+     "title": "Logging Summary"
+    },
+    {
+     "number": 74,
+     "title": "Conflict Types"
+    },
+    {
+     "number": 78,
+     "title": "Classic Anomalies with Interleaved Execution"
+    },
+    {
+     "number": 81,
+     "title": "The Conflict Graph"
+    },
+    {
+     "number": 83,
+     "title": "Serial Schedule:"
+    },
+    {
+     "number": 95,
+     "title": "Scheduling Definitions"
+    },
+    {
+     "number": 113,
+     "title": "Conflict Serializability"
+    },
+    {
+     "number": 126,
+     "title": "Connection to conflict serializability"
+    },
+    {
+     "number": 129,
+     "title": "Strict Two-phase Locking (Strict 2PL) Protocol:"
+    },
+    {
+     "number": 130,
+     "title": "Picture of 2-Phase Locking (2PL)"
+    },
+    {
+     "number": 139,
+     "title": "Dirty Read"
+    },
+    {
+     "number": 140,
+     "title": "Non Repeatable Read"
+    },
+    {
+     "number": 141,
+     "title": "Phantom Read"
+    },
+    {
+     "number": 148,
+     "title": "Isolation Levels: Summary"
+    },
+    {
+     "number": 174,
+     "title": "Deadlocks"
+    },
+    {
+     "number": 175,
+     "title": "Deadlock Detection"
+    },
+    {
+     "number": 176,
+     "title": "Summary"
+    }
+   ]
+  },
+  "content/decks-json/lecture-14-mongodb-full.json": {
+   "pptx": "decks/14_MongoDB_Full.pptx",
+   "slides": [
+    {
+     "number": 11,
+     "title": "NoSQL: Categories"
+    },
+    {
+     "number": 12,
+     "title": "What is NoSQL"
+    },
+    {
+     "number": 15,
+     "title": "CAP Theorem"
+    },
+    {
+     "number": 19,
+     "title": "Eventual Consistency"
+    },
+    {
+     "number": 23,
+     "title": "Terms Mapping (DB vs. MongoDB)"
+    },
+    {
+     "number": 29,
+     "title": "Flexible schema and validation"
+    },
+    {
+     "number": 36,
+     "title": "Document vs. Relational Models"
+    },
+    {
+     "number": 37,
+     "title": "Tradeoff: Normalization vs. Easy Usage"
+    },
+    {
+     "number": 39,
+     "title": "Embedding and joins with $lookup"
+    },
+    {
+     "number": 42,
+     "title": "Current CRUD methods"
+    }
+   ]
+  },
+  "content/decks-json/lecture-14-mongodb.json": {
+   "pptx": "decks/14_MongoDB.pptx",
+   "slides": [
+    {
+     "number": 3,
+     "title": "Collections, documents, and BSON"
+    },
+    {
+     "number": 5,
+     "title": "Filters and projections"
+    },
+    {
+     "number": 7,
+     "title": "Insert, update, and delete"
+    },
+    {
+     "number": 11,
+     "title": "Embedded orders and catalog references"
+    },
+    {
+     "number": 12,
+     "title": "Indexes and execution plans"
+    },
+    {
+     "number": 14,
+     "title": "The CAP theorem"
+    },
+    {
+     "number": 18,
+     "title": "PACELC and normal operation"
+    }
+   ]
+  },
+  "content/decks-json/lecture-15-review.json": {
+   "pptx": "decks/15_Review.pptx",
+   "slides": [
+    {
+     "number": 22,
+     "title": "General form of Grouping and Aggregation"
+    },
+    {
+     "number": 47,
+     "title": "Closure Algorithm"
+    },
+    {
+     "number": 61,
+     "title": "BCNF Decomposition Algorithm"
+    },
+    {
+     "number": 64,
+     "title": "Lossless Decompositions"
+    },
+    {
+     "number": 71,
+     "title": "Transaction Properties: ACID"
+    },
+    {
+     "number": 76,
+     "title": "Write-Ahead Logging (WAL)"
+    },
+    {
+     "number": 82,
+     "title": "Serializable?"
+    },
+    {
+     "number": 85,
+     "title": "Classic Anomalies with Interleaved Execution"
+    },
+    {
+     "number": 97,
+     "title": "Review Questions"
+    }
+   ]
+  }
+ }
+}
