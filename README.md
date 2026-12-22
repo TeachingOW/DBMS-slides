@@ -25,10 +25,10 @@ Goals:
 | 09_Triggers.pptx | 16, 26 | 40 | 4 | 0 | 4 / 0 |
 | 10_Storage_and_Indexes.pptx | 17-18 | 107 | 1 | 0 | 0 / 0 |
 | 11_Join_Algorithms.pptx | 19 | 89 | 7 | 0 | 2 / 0 |
-| 12_Query_Optimization.pptx | 20, 29 | 49 | 2 | 0 | 2 / 0 |
+| 12_Query_Optimization.pptx | 20 | 49 | 2 | 0 | 2 / 0 |
 | 13_Transactions.pptx | 21-24 | 183 | 25 | 3 | 5 / 0 |
 | 14_MongoDB.pptx | 27 (short version) | 18 | 18 | 0 | 0 / 0 |
-| 14_MongoDB_Full.pptx | 27-28 | 53 | 12 | 0 | 0 / 0 |
+| 14_MongoDB_Full.pptx | 27, 28 (replication and sharding) | 53 | 12 | 0 | 0 / 0 |
 | 15_Review.pptx | 13, 30 | 107 | 16 | 1 | 2 / 0 |
 | 16_Cloud_Databases.pptx | 28 | 13 | 0 | 0 | 7 / 1 |
 | 17_ETL.pptx | 29 | 13 | 0 | 0 | 5 / 0 |
