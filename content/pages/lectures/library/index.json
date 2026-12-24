@@ -48,7 +48,7 @@
       {
        "tag": "a",
        "attrs": {
-        "href": "../../presentations/reviewed/lecture-14-mongodb/index.html"
+        "href": "14_MongoDB_Short/index.html"
        },
        "children": [
         "MongoDB lab presentation"
@@ -172,7 +172,7 @@
           {
            "tag": "a",
            "attrs": {
-            "href": "../../presentations/reviewed/lecture-02-sql/index.html"
+            "href": "02_SQL/index.html"
            },
            "children": [
             "Open slides"

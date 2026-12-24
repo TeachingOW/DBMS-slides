@@ -258,7 +258,7 @@
     links.replaceChildren(...slide.links.map(url => { const entry = document.createElement('li'), link = document.createElement('a'); link.href = url; link.textContent = url; entry.append(link); return entry; }));
     updateMode(slide);
   }
-  function fromHash() { show(Number(location.hash.slice(1).match(/^\d+$/)?.[0])); }
+  function fromHash() { show(Number(location.hash.slice(1).match(/^\d+$/)?.[0] || new URLSearchParams(location.search).get('slide'))); }
   function go(index) { const target = Math.max(1, Math.min(slides.length, index)); if (target !== current) location.hash = String(target); }
   previous.addEventListener('click', () => go(current - 1));
   next.addEventListener('click', () => go(current + 1));

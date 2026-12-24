@@ -348,31 +348,27 @@
       "deck": "content/decks-json/mysql-window-functions.json"
     },
     "presentations/reviewed/lecture-02-sql/index.html": {
-      "document": "content/pages/presentations/reviewed/lecture-02-sql/index.json",
+      "document": "content/pages/presentations/reviewed/lecture-02-sql/index.library.json",
       "styles": [
-        "runtime/styles/1798d212a487.css",
-        "runtime/reviewed-source.css",
+        "lectures/library/library.css",
         "runtime/key-slides.css"
       ],
       "data": [],
       "scripts": [
-        "runtime/reviewed-source.js",
-        "runtime/editable.js",
+        "lectures/library/viewer.js",
         "runtime/key-slides.js"
       ],
       "deck": "content/decks-json/lecture-02-sql.json"
     },
     "presentations/reviewed/lecture-14-mongodb/index.html": {
-      "document": "content/pages/presentations/reviewed/lecture-14-mongodb/index.json",
+      "document": "content/pages/presentations/reviewed/lecture-14-mongodb/index.library.json",
       "styles": [
-        "runtime/styles/1798d212a487.css",
-        "runtime/reviewed-source.css",
+        "lectures/library/library.css",
         "runtime/key-slides.css"
       ],
       "data": [],
       "scripts": [
-        "runtime/reviewed-source.js",
-        "runtime/editable.js",
+        "lectures/library/viewer.js",
         "runtime/key-slides.js"
       ],
       "deck": "content/decks-json/lecture-14-mongodb.json"
@@ -402,6 +398,32 @@
         "runtime/key-slides.js"
       ],
       "deck": "content/decks-json/lecture-17-etl.json"
+    },
+    "lectures/library/02_SQL/index.html": {
+      "document": "content/pages/lectures/library/02_SQL/index.json",
+      "styles": [
+        "lectures/library/library.css",
+        "runtime/key-slides.css"
+      ],
+      "data": [],
+      "scripts": [
+        "lectures/library/viewer.js",
+        "runtime/key-slides.js"
+      ],
+      "deck": "content/decks-json/lecture-02-sql.json"
+    },
+    "lectures/library/14_MongoDB_Short/index.html": {
+      "document": "content/pages/lectures/library/14_MongoDB_Short/index.json",
+      "styles": [
+        "lectures/library/library.css",
+        "runtime/key-slides.css"
+      ],
+      "data": [],
+      "scripts": [
+        "lectures/library/viewer.js",
+        "runtime/key-slides.js"
+      ],
+      "deck": "content/decks-json/lecture-14-mongodb.json"
     }
   }
 }
