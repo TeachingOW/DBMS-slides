@@ -322,7 +322,9 @@
     if (['sldNum', 'dt', 'ftr'].includes(block.placeholder)) return '';
     if (block.kind === 'group') {
       const transform = block.group_transform || {}, offset = transform.off || {}, extent = transform.ext || {}, childOffset = transform.child_off || {}, childExtent = transform.child_ext || {};
-      const childContext = childExtent.width ? {sx:context.sx * (extent.width || bounds.width) / childExtent.width, sy:context.sy * (extent.height || bounds.height) / childExtent.height, tx:context.tx + ((offset.x || 0) - (childOffset.x || 0)) * context.sx, ty:context.ty + ((offset.y || 0) - (childOffset.y || 0)) * context.sy} : context;
+      // A child at c maps to off + (c - chOff) * ext / chExt on the parent.
+      const scaleX = childExtent.width ? (extent.width || bounds.width) / childExtent.width : 1, scaleY = childExtent.height ? (extent.height || bounds.height) / childExtent.height : 1;
+      const childContext = childExtent.width ? {sx:context.sx * scaleX, sy:context.sy * scaleY, tx:context.tx + context.sx * ((offset.x || 0) - (childOffset.x || 0) * scaleX), ty:context.ty + context.sy * ((offset.y || 0) - (childOffset.y || 0) * scaleY)} : context;
       return [...(block.children || [])].sort((a, b) => (a.source_order ?? 0) - (b.source_order ?? 0)).map(child => renderObject(child, childContext)).join('');
     }
     const box = {x:context.tx + (bounds.x || 0) * context.sx, y:context.ty + (bounds.y || 0) * context.sy, w:(bounds.width || 0) * context.sx, h:(bounds.height || 0) * context.sy};
