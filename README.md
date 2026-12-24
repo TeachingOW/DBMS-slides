@@ -14,25 +14,25 @@ Goals:
 
 | Deck | Meetings | Slides | Slides without a title | Shapes off the slide | MySQL / PostgreSQL mentions |
 |---|---|---|---|---|---|
-| 01_Introduction.pptx | 1 | 30 | 1 | 0 | 3 / 0 |
+| 01_Introduction.pptx | 1 | 29 | 1 | 0 | 3 / 0 |
 | 02_SQL.pptx | 2-4 | 217 | 6 | 5 | 3 / 0 |
-| 03_ER_Modeling.pptx | 5-6 | 268 | 75 | 4 | 0 / 0 |
+| 03_ER_Modeling.pptx | 5-6 | 260 | 75 | 4 | 0 / 0 |
 | 04_Relational_Algebra.pptx | 7-8 | 98 | 28 | 0 | 2 / 0 |
 | 05_Normalization.pptx | 9-10 | 195 | 4 | 10 | 0 / 0 |
 | 06_Window_Functions.pptx | 11 | 150 | 88 | 1 | 101 / 87 |
 | 07_Recursive_SQL.pptx | 12 | 15 | 1 | 0 | 1 / 0 |
 | 08_Stored_Programs.pptx | 15, 25 | 59 | 8 | 2 | 23 / 0 |
 | 09_Triggers.pptx | 16, 26 | 40 | 4 | 0 | 4 / 0 |
-| 10_Storage_and_Indexes.pptx | 17-18 | 107 | 1 | 0 | 0 / 0 |
+| 10_Storage_and_Indexes.pptx | 17-18 | 105 | 1 | 0 | 0 / 0 |
 | 11_Join_Algorithms.pptx | 19 | 89 | 7 | 0 | 2 / 0 |
-| 12_Query_Optimization.pptx | 20 | 49 | 2 | 0 | 2 / 0 |
+| 12_Query_Optimization.pptx | 20 | 47 | 2 | 0 | 2 / 0 |
 | 13_Transactions.pptx | 21-24 | 183 | 25 | 3 | 5 / 0 |
 | 14_MongoDB.pptx | 27 (short version) | 18 | 18 | 0 | 0 / 0 |
 | 14_MongoDB_Full.pptx | 27, 28 (replication and sharding) | 53 | 12 | 0 | 0 / 0 |
 | 15_Review.pptx | 13, 30 | 107 | 16 | 1 | 2 / 0 |
 | 16_Cloud_Databases.pptx | 28 | 13 | 0 | 0 | 7 / 1 |
 | 17_ETL.pptx | 29 | 13 | 0 | 0 | 5 / 0 |
-Counts are from an automated pass over the PowerPoint files on 2026-12-21 (python-pptx). Repeated titles are common because many slides build a diagram step by step, so they are not counted as problems.
+Counts are from an automated pass over the PowerPoint files on 2026-12-21 (python-pptx); slide counts updated 2026-12-24 after the activity slides were removed. Repeated titles are common because many slides build a diagram step by step, so they are not counted as problems.
 
 ## Web slides (JSON presentations)
 
@@ -72,18 +72,18 @@ Fixes in the "Done" rows were made by `tools/fix_decks.py` (PowerPoint) and `too
 | All | 296 slides had no slide title, so the outline, screen readers and the web viewer could not name them | Done: every slide now has a title. 148 headings drawn as text boxes became real titles with the same look; the other 148 slides (diagram build-ups, pictures) got a hidden title, named after the slide before plus "(continued)", or the key-slide title. A hidden title is marked hidden and sits just above the slide, so it does not show |
 | All | About 40 shapes hung past the slide edge | Done for text boxes, tables and groups (made narrower or shorter, or moved in). Left as they are: titles that sit at the edge by design, diagram lines and braces, and filled boxes in diagrams (23 shapes). Five slide-number boxes placed entirely off the Triggers slides were removed |
 | 02 SQL | Links to old lab pages that no longer exist (`Lab2_3`, `Lab2_4`, `inclass/Lab2` on the DBMS-SQL-Labs site), an old SQL Fiddle link and a short link to it | Done: pointed to the current aggregation and set/nested query labs |
-| 03 ER Modeling | 268 slides; the site also carries six variant ER and design decks (`er-v26*`, `db-design*`) | Titles and layout done. Open: merge into one deck for two meetings. Slide 117 still names `erd.sql`, but its link to a personal OneDrive folder was removed; the file is not in any TeachingOW repository, so it needs to be added here before the slide links to it again |
+| 03 ER Modeling | 260 slides; the site also carries six variant ER and design decks (`er-v26*`, `db-design*`) | Titles and layout done. Open: merge into one deck for two meetings. Slide 117 still names `erd.sql`, but its link to a personal OneDrive folder was removed; the file is not in any TeachingOW repository, so it needs to be added here before the slide links to it again |
 | 05 Normalization | 195 slides, shapes off the slide | Layout done. Open: trim to two meetings |
 | 06 Window Functions | PostgreSQL syntax in a MySQL deck; 88 slides without a title; links to MySQL 8.0 docs | Done: `::numeric` casts became `ROUND(...)`, `SERIAL` became `INT AUTO_INCREMENT PRIMARY KEY`, curly quotes in the `emp` setup became straight quotes, the GROUPS frame mode (not in MySQL) is noted as missing, the PostgreSQL docs link points to MySQL 8.4, "MySQL 8.0+" reads "MySQL 8.4", and the stray "N / 85" page numbers from the source deck were removed. The query output is still in the psql table layout. The credit to Bruce Momjian's "Postgres Window Magic" stays, as its licence requires |
 | 07 Recursive SQL | Only 15 slides; links to `inclass/Lab4`, which no longer exists | Link done (window and recursive lab). Open: add worked hierarchy and graph examples |
 | 08 Stored Programs | Links to MySQL 8.0 docs and mysqltutorial.org | MySQL docs done (8.4). The mysqltutorial.org link was not checked |
 | 13 Transactions | 183 slides across four meetings; loads `inclass/users.sql`, now `sql/users.sql` | Data link done. Open: split by meeting |
-| 01, 10, 12 | Links to Stanford activity notebooks (`Lecture_1_1.ipynb`) that are not in any repository | Done: the dead links were removed; the slide text stays |
+| 01, 02, 03, 04, 05, 10, 12, 15 | Stanford CS145 activity slides and lines pointing to Jupyter notebooks that this course does not use | Done (2026-12-24, `tools/remove_activity.py`): removed 13 slides (01: 19; 03: 78, 79, 95, 96, 172, 173, 180, 181; 10: 32, 33; 12: 24, 46, numbered as before removal) and 13 activity or notebook lines; footers and key slides renumbered. The ER exercise slides with content stay, retitled "E/R exercise: players, teams and games", and so do the two FD exercises in 05 ("ACTIVITY") |
 | 14 MongoDB | Two versions (18 and 53 slides); the short one had no slide titles | Titles done. Open: keep one deck |
 | 01 Introduction | The site has three introduction decks (`intro`, `lecture1`, `lecture-01-introduction`); `intro` says Spring 2026 | Open: keep one; no term dates |
 | All | Several decks still show the PostgreSQL syntax used by the fall 2026 labs | Open outside the window deck: change graded examples to MySQL 8.4 |
 
-The web slides' static pictures (`assets/reviewed-media`, shown by the "static reference" toggle) were not regenerated, so they still show the old text on the changed slides.
+The web viewer (`lectures/library/viewer.js`) lays slides out from the JSON like PowerPoint does: the deck's own slide size, stacking order, indents, spacing, text anchoring, theme colours and transparency, and common shapes, and it sizes the slide to the browser window. The static pictures behind "Show PowerPoint source image" were re-rendered with LibreOffice (`tools/render_reference.py`) for the slides changed on 2026-12-24; on slides changed earlier they may still show the old text.
 
 ## New lectures
 

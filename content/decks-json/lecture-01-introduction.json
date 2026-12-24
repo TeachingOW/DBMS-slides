@@ -525,16 +525,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "1 / 30"
+            "1 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "1 / 30",
+              "text": "1 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "1 / 30",
+                  "text": "1 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -1272,11 +1272,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/0411162be14f8ab00c2206c449657e7499be5abde22baecf3a936a1057b7d74b.webp",
+          "media_src": "../../../assets/reviewed-media/8d6b985dd1d16deb4e5cfd590f608c4d30dd1082cb75aa42e1f19a250c7bd9b4.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "0411162be14f8ab00c2206c449657e7499be5abde22baecf3a936a1057b7d74b",
-          "kind": "native-source-static",
+          "sha256": "8d6b985dd1d16deb4e5cfd590f608c4d30dd1082cb75aa42e1f19a250c7bd9b4",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:257",
           "source_slide_number": 1
         }
@@ -1788,16 +1788,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "2 / 30"
+            "2 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "2 / 30",
+              "text": "2 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "2 / 30",
+                  "text": "2 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -2505,11 +2505,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/97d8f24e8de53c04aa3205a17651e2629b77bd81735a3c7a1011492800b37681.webp",
+          "media_src": "../../../assets/reviewed-media/3b4602f4f6ed53de7827c0e03e9e85863b397bd8ae772718db77d74f6654385d.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "97d8f24e8de53c04aa3205a17651e2629b77bd81735a3c7a1011492800b37681",
-          "kind": "native-source-static",
+          "sha256": "3b4602f4f6ed53de7827c0e03e9e85863b397bd8ae772718db77d74f6654385d",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:331",
           "source_slide_number": 2
         }
@@ -3362,16 +3362,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "3 / 30"
+            "3 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "3 / 30",
+              "text": "3 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "3 / 30",
+                  "text": "3 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -4420,11 +4420,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/48d5fdac025aa4b04fbafdd6dc3424b7b475fbe09fb9f304c3c0800b6feece33.webp",
+          "media_src": "../../../assets/reviewed-media/6a8dbb354512b5c408dd074ed767a9ecb9ab446c0993f53e1893be7e3e66a6d8.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "48d5fdac025aa4b04fbafdd6dc3424b7b475fbe09fb9f304c3c0800b6feece33",
-          "kind": "native-source-static",
+          "sha256": "6a8dbb354512b5c408dd074ed767a9ecb9ab446c0993f53e1893be7e3e66a6d8",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:339",
           "source_slide_number": 3
         }
@@ -5162,16 +5162,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "4 / 30"
+            "4 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "4 / 30",
+              "text": "4 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "4 / 30",
+                  "text": "4 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -6099,11 +6099,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/9474f42baf0d10f94e1c5d5e4736e280ef907bc42176533475875e961e946e41.webp",
+          "media_src": "../../../assets/reviewed-media/bdc4aedfa940405cf82e3ed299dffe081516d1a13db4ade9f649ffa75a6c18ec.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "9474f42baf0d10f94e1c5d5e4736e280ef907bc42176533475875e961e946e41",
-          "kind": "native-source-static",
+          "sha256": "bdc4aedfa940405cf82e3ed299dffe081516d1a13db4ade9f649ffa75a6c18ec",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:340",
           "source_slide_number": 4
         }
@@ -6809,16 +6809,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "5 / 30"
+            "5 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "5 / 30",
+              "text": "5 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "5 / 30",
+                  "text": "5 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -7740,11 +7740,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/c4e47393687ea86d5aed6c68e2e2955f7b64279d7070e268912ecfc6a9c5a977.webp",
+          "media_src": "../../../assets/reviewed-media/55c1d0994c1d20dd9895ab176c9ffaea93b2afab172245e63a6db6924e007f92.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "c4e47393687ea86d5aed6c68e2e2955f7b64279d7070e268912ecfc6a9c5a977",
-          "kind": "native-source-static",
+          "sha256": "55c1d0994c1d20dd9895ab176c9ffaea93b2afab172245e63a6db6924e007f92",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:260",
           "source_slide_number": 5
         }
@@ -8941,16 +8941,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "6 / 30"
+            "6 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "6 / 30",
+              "text": "6 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "6 / 30",
+                  "text": "6 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -10492,11 +10492,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/7fd1545d29334d39edd151f694576312a9b90202b0e354eb21e4cebb3889afac.webp",
+          "media_src": "../../../assets/reviewed-media/515ee65eacb3568f4fc276b43f0ced7d4df11200af8822d104aa854efd267478.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "7fd1545d29334d39edd151f694576312a9b90202b0e354eb21e4cebb3889afac",
-          "kind": "native-source-static",
+          "sha256": "515ee65eacb3568f4fc276b43f0ced7d4df11200af8822d104aa854efd267478",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:261",
           "source_slide_number": 6
         }
@@ -11374,16 +11374,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "7 / 30"
+            "7 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "7 / 30",
+              "text": "7 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "7 / 30",
+                  "text": "7 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -12496,11 +12496,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/37bba53b8e1d93f86bcb233ce5aeee27feb9af42df447741785c979a086f9e49.webp",
+          "media_src": "../../../assets/reviewed-media/6ce7aaa31feb071fd2629a3651545eb112d67890d0bb8c9e572a02e332e274cd.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "37bba53b8e1d93f86bcb233ce5aeee27feb9af42df447741785c979a086f9e49",
-          "kind": "native-source-static",
+          "sha256": "6ce7aaa31feb071fd2629a3651545eb112d67890d0bb8c9e572a02e332e274cd",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:262",
           "source_slide_number": 7
         }
@@ -13071,16 +13071,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "8 / 30"
+            "8 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "8 / 30",
+              "text": "8 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "8 / 30",
+                  "text": "8 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -13847,11 +13847,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/07ea5b695ceeeb40613c9f504762e1897b31d53303cbf1471910cef7e6d20684.webp",
+          "media_src": "../../../assets/reviewed-media/041665cb4d903027419182df73dfb899a538ee001e3bd35f104bf7dff2471e4e.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "07ea5b695ceeeb40613c9f504762e1897b31d53303cbf1471910cef7e6d20684",
-          "kind": "native-source-static",
+          "sha256": "041665cb4d903027419182df73dfb899a538ee001e3bd35f104bf7dff2471e4e",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:314",
           "source_slide_number": 8
         }
@@ -14003,8 +14003,7 @@
             "Data models & the relational data model",
             "",
             "Schemas & data independence",
-            "",
-            "ACTIVITY: Jupyter + SQL"
+            ""
           ],
           "rich_paragraphs": [
             {
@@ -14163,63 +14162,6 @@
               "level": 0,
               "alignment": null,
               "runs": [],
-              "paragraph_format": {
-                "marL": 514350,
-                "indent": -514350,
-                "defTabSz": 914400,
-                "spcBef": {
-                  "spcPts": "1000"
-                },
-                "lnSpc": {
-                  "spcPct": "90000"
-                }
-              },
-              "bullet": {
-                "type": "number",
-                "scheme": "arabicPeriod",
-                "start_at": null,
-                "source": "explicit"
-              }
-            },
-            {
-              "text": "ACTIVITY: Jupyter + SQL",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "ACTIVITY: ",
-                  "style": {
-                    "sz": "2800",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
-                },
-                {
-                  "text": "Jupyter",
-                  "style": {
-                    "sz": "2800",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
-                },
-                {
-                  "text": " + SQL",
-                  "style": {
-                    "sz": "2800",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
-                }
-              ],
               "paragraph_format": {
                 "marL": 514350,
                 "indent": -514350,
@@ -14685,16 +14627,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "9 / 30"
+            "9 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "9 / 30",
+              "text": "9 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "9 / 30",
+                  "text": "9 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -15730,11 +15672,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/b511f41c0c88e014fe566cf92e8e545b64b9a7f57ed407d35bd9cd400df3511c.webp",
+          "media_src": "../../../assets/reviewed-media/f1d159fdf9da91da0c8fdbe152427509db0d9fc8fc44deed32ef0040cd3d7038.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "b511f41c0c88e014fe566cf92e8e545b64b9a7f57ed407d35bd9cd400df3511c",
-          "kind": "native-source-static",
+          "sha256": "f1d159fdf9da91da0c8fdbe152427509db0d9fc8fc44deed32ef0040cd3d7038",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:313",
           "source_slide_number": 9
         }
@@ -16611,16 +16553,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "10 / 30"
+            "10 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "10 / 30",
+              "text": "10 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "10 / 30",
+                  "text": "10 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -17742,11 +17684,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/0bf9aae74f257316baecd917678685b3b298d562caacaa63f928374dd32f2c9a.webp",
+          "media_src": "../../../assets/reviewed-media/858f2fb06c326d9d6309bbe4e9745cc171c1b2b647d4a01b7ae2bea83d911b75.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "0bf9aae74f257316baecd917678685b3b298d562caacaa63f928374dd32f2c9a",
-          "kind": "native-source-static",
+          "sha256": "858f2fb06c326d9d6309bbe4e9745cc171c1b2b647d4a01b7ae2bea83d911b75",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:341",
           "source_slide_number": 10
         }
@@ -18611,16 +18553,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "11 / 30"
+            "11 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "11 / 30",
+              "text": "11 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "11 / 30",
+                  "text": "11 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -19723,11 +19665,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/2ed5a542f3f8e1c0453bb8196146409f708aaadad3339479b9e92794a1e74521.webp",
+          "media_src": "../../../assets/reviewed-media/231a351b4105f14165622d6997721a828aa24f9a0286ecf3ff81928656f1b8de.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "2ed5a542f3f8e1c0453bb8196146409f708aaadad3339479b9e92794a1e74521",
-          "kind": "native-source-static",
+          "sha256": "231a351b4105f14165622d6997721a828aa24f9a0286ecf3ff81928656f1b8de",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:279",
           "source_slide_number": 11
         }
@@ -20842,16 +20784,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "12 / 30"
+            "12 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "12 / 30",
+              "text": "12 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "12 / 30",
+                  "text": "12 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -22271,11 +22213,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/3e16e56f08466233b7688b64507e6f9bda12853b349374a99d8841a9a1b23a59.webp",
+          "media_src": "../../../assets/reviewed-media/9a872a3987ca8b3664afdc41c9e049eb34496a5261603358f6644e2220b68fc4.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "3e16e56f08466233b7688b64507e6f9bda12853b349374a99d8841a9a1b23a59",
-          "kind": "native-source-static",
+          "sha256": "9a872a3987ca8b3664afdc41c9e049eb34496a5261603358f6644e2220b68fc4",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:280",
           "source_slide_number": 12
         }
@@ -23247,16 +23189,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "13 / 30"
+            "13 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "13 / 30",
+              "text": "13 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "13 / 30",
+                  "text": "13 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -24460,11 +24402,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/965bf0476ecea5e85d67212a05b0fe49454a93cb40986d8c339322dcfd2715b4.webp",
+          "media_src": "../../../assets/reviewed-media/c3db02fa072e802dfe30e40803270a3cc70545be56469162aa7587d56f18b857.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "965bf0476ecea5e85d67212a05b0fe49454a93cb40986d8c339322dcfd2715b4",
-          "kind": "native-source-static",
+          "sha256": "c3db02fa072e802dfe30e40803270a3cc70545be56469162aa7587d56f18b857",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:282",
           "source_slide_number": 13
         }
@@ -25079,16 +25021,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "14 / 30"
+            "14 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "14 / 30",
+              "text": "14 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "14 / 30",
+                  "text": "14 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -25905,11 +25847,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/a4694d97dec33491de7f51dd84fdf233c82aa2e63a1067fecb42a1761a7329ec.webp",
+          "media_src": "../../../assets/reviewed-media/68bc49c6701304124ec4ae37842ec81db1d3cc063f21ac6cbc70ff9a2db8e8d4.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "a4694d97dec33491de7f51dd84fdf233c82aa2e63a1067fecb42a1761a7329ec",
-          "kind": "native-source-static",
+          "sha256": "68bc49c6701304124ec4ae37842ec81db1d3cc063f21ac6cbc70ff9a2db8e8d4",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:316",
           "source_slide_number": 14
         }
@@ -27359,16 +27301,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "15 / 30"
+            "15 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "15 / 30",
+              "text": "15 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "15 / 30",
+                  "text": "15 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -29165,11 +29107,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/4ccadf88343ea28cdc7c1dab56cfbacf5c84524ceda06031bbefeb8e8b071369.webp",
+          "media_src": "../../../assets/reviewed-media/6f4cdc80fcd929af445c07c18d5353f9b96e4ee86f206899e78fced0d45a5bf9.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "4ccadf88343ea28cdc7c1dab56cfbacf5c84524ceda06031bbefeb8e8b071369",
-          "kind": "native-source-static",
+          "sha256": "6f4cdc80fcd929af445c07c18d5353f9b96e4ee86f206899e78fced0d45a5bf9",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:284",
           "source_slide_number": 15
         }
@@ -30701,16 +30643,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "16 / 30"
+            "16 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "16 / 30",
+              "text": "16 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "16 / 30",
+                  "text": "16 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -32601,11 +32543,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/330408edafe6b93415bd1fff540116bc0ce1cefb20b4c079fb9c89cfd1460f12.webp",
+          "media_src": "../../../assets/reviewed-media/03c19b40c80fb0b0a501f939c2d85a620ff1b5074d4b60d464df82989b896f2c.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "330408edafe6b93415bd1fff540116bc0ce1cefb20b4c079fb9c89cfd1460f12",
-          "kind": "native-source-static",
+          "sha256": "03c19b40c80fb0b0a501f939c2d85a620ff1b5074d4b60d464df82989b896f2c",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:285",
           "source_slide_number": 16
         }
@@ -33754,16 +33696,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "17 / 30"
+            "17 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "17 / 30",
+              "text": "17 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "17 / 30",
+                  "text": "17 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -35175,11 +35117,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/0e979230556d0049114e2c176ec7c043c243ea51f2755752522d8dd69a184832.webp",
+          "media_src": "../../../assets/reviewed-media/88d703b1fa41e8fefcb0a157f828348d150ad4acc9d40a5950fe59b7aea638c3.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "0e979230556d0049114e2c176ec7c043c243ea51f2755752522d8dd69a184832",
-          "kind": "native-source-static",
+          "sha256": "88d703b1fa41e8fefcb0a157f828348d150ad4acc9d40a5950fe59b7aea638c3",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:286",
           "source_slide_number": 17
         }
@@ -36180,16 +36122,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "18 / 30"
+            "18 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "18 / 30",
+              "text": "18 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "18 / 30",
+                  "text": "18 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -37474,11 +37416,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/b10169f0d50a6aeed86640efd9ef9221e248135c1dadc2f5524e9cbd43c886de.webp",
+          "media_src": "../../../assets/reviewed-media/a17f8ddfde82be4062abdda3889542405ea4029cba37d7f699e3262e63ccfd3d.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "b10169f0d50a6aeed86640efd9ef9221e248135c1dadc2f5524e9cbd43c886de",
-          "kind": "native-source-static",
+          "sha256": "a17f8ddfde82be4062abdda3889542405ea4029cba37d7f699e3262e63ccfd3d",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:287",
           "source_slide_number": 18
         }
@@ -37493,1246 +37435,9 @@
       "website_links": []
     },
     {
-      "id": "authored:dbec677d2c864a4794554193daaf23ae",
+      "id": "authored:e0fc6f14f4fa4412bd9dee4628ef0505",
       "source_part": "ppt/slides/slide19.xml",
       "number": 19,
-      "title": "Activity-1-2.ipynb",
-      "subtitle": null,
-      "hidden": true,
-      "content": [
-        {
-          "kind": "text",
-          "name": "Title 1",
-          "placeholder": "title",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "Activity-1-2.ipynb"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "Activity-1-2.ipynb",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "Activity-1-2.ipynb",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
-                }
-              ],
-              "paragraph_format": {
-                "defTabSz": 914400,
-                "spcBef": {
-                  "spcPct": "0"
-                },
-                "lnSpc": {
-                  "spcPct": "90000"
-                }
-              },
-              "bullet": {
-                "type": "none",
-                "source": "layout"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "2",
-          "bounds_emu": {
-            "x": 831850,
-            "y": 1709738,
-            "width": 10515600,
-            "height": 2852737,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "auto_fit": null
-          },
-          "source_order": 1,
-          "bounds_source": "layout",
-          "layout_placeholder": {
-            "type": "title",
-            "idx": null,
-            "layout_object_name": "Title 1"
-          }
-        },
-        {
-          "kind": "text",
-          "name": "Slide Number Placeholder 3",
-          "placeholder": "sldNum",
-          "placeholder_idx": "12",
-          "paragraphs": [
-            "19"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "19",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "19",
-                  "style": {
-                    "sz": "1800",
-                    "font": "+mn-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  },
-                  "field_type": "slidenum"
-                }
-              ],
-              "paragraph_format": {
-                "marL": 0,
-                "defTabSz": 914400
-              },
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "4",
-          "bounds_emu": {
-            "x": 8610600,
-            "y": 6356350,
-            "width": 2743200,
-            "height": 365125,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "auto_fit": null
-          },
-          "source_order": 2,
-          "bounds_source": "master",
-          "layout_placeholder": {
-            "type": "sldNum",
-            "idx": "12",
-            "layout_object_name": "Slide Number Placeholder 5"
-          }
-        },
-        {
-          "kind": "group",
-          "name": "Group 4",
-          "object_type": "grpSp",
-          "shape_id": "5",
-          "bounds_emu": {
-            "x": 0,
-            "y": -22510,
-            "width": 12192000,
-            "height": 307777,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "group_transform": {
-            "off": {
-              "x": 0,
-              "y": -22510
-            },
-            "ext": {
-              "width": 12192000,
-              "height": 307777
-            },
-            "child_off": {
-              "x": 0,
-              "y": -22510
-            },
-            "child_ext": {
-              "width": 12192000,
-              "height": 307777
-            },
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "children": [
-            {
-              "kind": "text",
-              "name": "Rectangle 5",
-              "placeholder": "",
-              "placeholder_idx": null,
-              "paragraphs": [
-                ""
-              ],
-              "rich_paragraphs": [
-                {
-                  "text": "",
-                  "level": 0,
-                  "alignment": "r",
-                  "runs": [],
-                  "paragraph_format": {},
-                  "bullet": {
-                    "type": "none",
-                    "source": "default"
-                  }
-                }
-              ],
-              "render_list_hint": null,
-              "object_type": "sp",
-              "shape_id": "6",
-              "bounds_emu": {
-                "x": 0,
-                "y": 0,
-                "width": 12192000,
-                "height": 262759,
-                "rotation_60000deg": 0,
-                "flipH": false,
-                "flipV": false
-              },
-              "text_box": {
-                "anchor": "ctr",
-                "auto_fit": null
-              },
-              "geometry": {
-                "type": "preset",
-                "name": "rect",
-                "adjustments": []
-              },
-              "fill": {
-                "type": "schemeClr",
-                "value": "tx2",
-                "lumMod": 20000,
-                "lumOff": 80000
-              },
-              "line": {
-                "width_emu": 0,
-                "cap": null,
-                "compound": null,
-                "alignment": null,
-                "dash": null
-              },
-              "source_order": 1
-            },
-            {
-              "kind": "text",
-              "name": "TextBox 6",
-              "placeholder": "",
-              "placeholder_idx": null,
-              "paragraphs": [
-                "Section 2  >  ACTIVITY"
-              ],
-              "rich_paragraphs": [
-                {
-                  "text": "Section 2  >  ACTIVITY",
-                  "level": 0,
-                  "alignment": null,
-                  "runs": [
-                    {
-                      "text": "Section 2  >  ACTIVITY",
-                      "style": {
-                        "b": "1",
-                        "i": "1",
-                        "sz": "1400",
-                        "bold": true,
-                        "italic": true,
-                        "font": "+mj-lt",
-                        "color": {
-                          "type": "schemeClr",
-                          "value": "tx1"
-                        }
-                      }
-                    }
-                  ],
-                  "paragraph_format": {},
-                  "bullet": {
-                    "type": "none",
-                    "source": "default"
-                  }
-                }
-              ],
-              "render_list_hint": null,
-              "object_type": "sp",
-              "shape_id": "7",
-              "bounds_emu": {
-                "x": 188780,
-                "y": -22510,
-                "width": 1724768,
-                "height": 307777,
-                "rotation_60000deg": 0,
-                "flipH": false,
-                "flipV": false
-              },
-              "text_box": {
-                "wrap": "none",
-                "auto_fit": "spAutoFit"
-              },
-              "geometry": {
-                "type": "preset",
-                "name": "rect",
-                "adjustments": []
-              },
-              "fill": {
-                "type": "none"
-              },
-              "source_order": 2
-            }
-          ],
-          "source_order": 3
-        },
-        {
-          "kind": "drawing",
-          "object_type": "sp",
-          "shape_id": "8",
-          "name": "DBMS-F26 footer band",
-          "bounds_emu": {
-            "x": 0,
-            "y": 6858000,
-            "width": 12192000,
-            "height": 381000,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "srgbClr",
-            "value": "0B5D3B"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 4
-        },
-        {
-          "kind": "drawing",
-          "object_type": "sp",
-          "shape_id": "9",
-          "name": "DBMS-F26 gold rule",
-          "bounds_emu": {
-            "x": 0,
-            "y": 6858000,
-            "width": 12192000,
-            "height": 19050,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "srgbClr",
-            "value": "C7A34A"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 5
-        },
-        {
-          "kind": "text",
-          "name": "DBMS-F26 course",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "DBMS-F26"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "DBMS-F26",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "DBMS-F26",
-                  "style": {
-                    "b": "1",
-                    "sz": "1050",
-                    "bold": true,
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "FFFFFF"
-                    }
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "10",
-          "bounds_emu": {
-            "x": 247650,
-            "y": 6962775,
-            "width": 895350,
-            "height": 200025,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "anchor": "t",
-            "lIns": "0",
-            "rIns": "0",
-            "tIns": "0",
-            "bIns": "0",
-            "auto_fit": "noAutofit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "none"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 6
-        },
-        {
-          "kind": "text",
-          "name": "DBMS-F26 topic",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "Introduction"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "Introduction",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "Introduction",
-                  "style": {
-                    "sz": "1050",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "F0F6F2"
-                    }
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "11",
-          "bounds_emu": {
-            "x": 1219200,
-            "y": 6962775,
-            "width": 9763125,
-            "height": 200025,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "anchor": "t",
-            "lIns": "0",
-            "rIns": "0",
-            "tIns": "0",
-            "bIns": "0",
-            "auto_fit": "noAutofit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "none"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 7
-        },
-        {
-          "kind": "text",
-          "name": "DBMS-F26 number",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "19 / 30"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "19 / 30",
-              "level": 0,
-              "alignment": "r",
-              "runs": [
-                {
-                  "text": "19 / 30",
-                  "style": {
-                    "sz": "1050",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "F0F6F2"
-                    }
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "12",
-          "bounds_emu": {
-            "x": 11134725,
-            "y": 6962775,
-            "width": 809625,
-            "height": 200025,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "anchor": "t",
-            "lIns": "0",
-            "rIns": "0",
-            "tIns": "0",
-            "bIns": "0",
-            "auto_fit": "noAutofit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "none"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 8
-        }
-      ],
-      "diagram_objects": [
-        {
-          "kind": "text",
-          "name": "Title 1",
-          "placeholder": "title",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "Activity-1-2.ipynb"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "Activity-1-2.ipynb",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "Activity-1-2.ipynb",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
-                }
-              ],
-              "paragraph_format": {
-                "defTabSz": 914400,
-                "spcBef": {
-                  "spcPct": "0"
-                },
-                "lnSpc": {
-                  "spcPct": "90000"
-                }
-              },
-              "bullet": {
-                "type": "none",
-                "source": "layout"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "2",
-          "bounds_emu": {
-            "x": 831850,
-            "y": 1709738,
-            "width": 10515600,
-            "height": 2852737,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "auto_fit": null
-          },
-          "source_order": 1,
-          "bounds_source": "layout",
-          "layout_placeholder": {
-            "type": "title",
-            "idx": null,
-            "layout_object_name": "Title 1"
-          }
-        },
-        {
-          "kind": "text",
-          "name": "Slide Number Placeholder 3",
-          "placeholder": "sldNum",
-          "placeholder_idx": "12",
-          "paragraphs": [
-            "19"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "19",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "19",
-                  "style": {
-                    "sz": "1800",
-                    "font": "+mn-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  },
-                  "field_type": "slidenum"
-                }
-              ],
-              "paragraph_format": {
-                "marL": 0,
-                "defTabSz": 914400
-              },
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "4",
-          "bounds_emu": {
-            "x": 8610600,
-            "y": 6356350,
-            "width": 2743200,
-            "height": 365125,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "auto_fit": null
-          },
-          "source_order": 2,
-          "bounds_source": "master",
-          "layout_placeholder": {
-            "type": "sldNum",
-            "idx": "12",
-            "layout_object_name": "Slide Number Placeholder 5"
-          }
-        },
-        {
-          "kind": "group",
-          "name": "Group 4",
-          "object_type": "grpSp",
-          "shape_id": "5",
-          "bounds_emu": {
-            "x": 0,
-            "y": -22510,
-            "width": 12192000,
-            "height": 307777,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "group_transform": {
-            "off": {
-              "x": 0,
-              "y": -22510
-            },
-            "ext": {
-              "width": 12192000,
-              "height": 307777
-            },
-            "child_off": {
-              "x": 0,
-              "y": -22510
-            },
-            "child_ext": {
-              "width": 12192000,
-              "height": 307777
-            },
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "children": [
-            {
-              "kind": "text",
-              "name": "Rectangle 5",
-              "placeholder": "",
-              "placeholder_idx": null,
-              "paragraphs": [
-                ""
-              ],
-              "rich_paragraphs": [
-                {
-                  "text": "",
-                  "level": 0,
-                  "alignment": "r",
-                  "runs": [],
-                  "paragraph_format": {},
-                  "bullet": {
-                    "type": "none",
-                    "source": "default"
-                  }
-                }
-              ],
-              "render_list_hint": null,
-              "object_type": "sp",
-              "shape_id": "6",
-              "bounds_emu": {
-                "x": 0,
-                "y": 0,
-                "width": 12192000,
-                "height": 262759,
-                "rotation_60000deg": 0,
-                "flipH": false,
-                "flipV": false
-              },
-              "text_box": {
-                "anchor": "ctr",
-                "auto_fit": null
-              },
-              "geometry": {
-                "type": "preset",
-                "name": "rect",
-                "adjustments": []
-              },
-              "fill": {
-                "type": "schemeClr",
-                "value": "tx2",
-                "lumMod": 20000,
-                "lumOff": 80000
-              },
-              "line": {
-                "width_emu": 0,
-                "cap": null,
-                "compound": null,
-                "alignment": null,
-                "dash": null
-              },
-              "source_order": 1
-            },
-            {
-              "kind": "text",
-              "name": "TextBox 6",
-              "placeholder": "",
-              "placeholder_idx": null,
-              "paragraphs": [
-                "Section 2  >  ACTIVITY"
-              ],
-              "rich_paragraphs": [
-                {
-                  "text": "Section 2  >  ACTIVITY",
-                  "level": 0,
-                  "alignment": null,
-                  "runs": [
-                    {
-                      "text": "Section 2  >  ACTIVITY",
-                      "style": {
-                        "b": "1",
-                        "i": "1",
-                        "sz": "1400",
-                        "bold": true,
-                        "italic": true,
-                        "font": "+mj-lt",
-                        "color": {
-                          "type": "schemeClr",
-                          "value": "tx1"
-                        }
-                      }
-                    }
-                  ],
-                  "paragraph_format": {},
-                  "bullet": {
-                    "type": "none",
-                    "source": "default"
-                  }
-                }
-              ],
-              "render_list_hint": null,
-              "object_type": "sp",
-              "shape_id": "7",
-              "bounds_emu": {
-                "x": 188780,
-                "y": -22510,
-                "width": 1724768,
-                "height": 307777,
-                "rotation_60000deg": 0,
-                "flipH": false,
-                "flipV": false
-              },
-              "text_box": {
-                "wrap": "none",
-                "auto_fit": "spAutoFit"
-              },
-              "geometry": {
-                "type": "preset",
-                "name": "rect",
-                "adjustments": []
-              },
-              "fill": {
-                "type": "none"
-              },
-              "source_order": 2
-            }
-          ],
-          "source_order": 3
-        },
-        {
-          "kind": "drawing",
-          "object_type": "sp",
-          "shape_id": "8",
-          "name": "DBMS-F26 footer band",
-          "bounds_emu": {
-            "x": 0,
-            "y": 6858000,
-            "width": 12192000,
-            "height": 381000,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "srgbClr",
-            "value": "0B5D3B"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 4
-        },
-        {
-          "kind": "drawing",
-          "object_type": "sp",
-          "shape_id": "9",
-          "name": "DBMS-F26 gold rule",
-          "bounds_emu": {
-            "x": 0,
-            "y": 6858000,
-            "width": 12192000,
-            "height": 19050,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "srgbClr",
-            "value": "C7A34A"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 5
-        },
-        {
-          "kind": "text",
-          "name": "DBMS-F26 course",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "DBMS-F26"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "DBMS-F26",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "DBMS-F26",
-                  "style": {
-                    "b": "1",
-                    "sz": "1050",
-                    "bold": true,
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "FFFFFF"
-                    }
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "10",
-          "bounds_emu": {
-            "x": 247650,
-            "y": 6962775,
-            "width": 895350,
-            "height": 200025,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "anchor": "t",
-            "lIns": "0",
-            "rIns": "0",
-            "tIns": "0",
-            "bIns": "0",
-            "auto_fit": "noAutofit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "none"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 6
-        },
-        {
-          "kind": "text",
-          "name": "DBMS-F26 topic",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "Introduction"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "Introduction",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "Introduction",
-                  "style": {
-                    "sz": "1050",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "F0F6F2"
-                    }
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "11",
-          "bounds_emu": {
-            "x": 1219200,
-            "y": 6962775,
-            "width": 9763125,
-            "height": 200025,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "anchor": "t",
-            "lIns": "0",
-            "rIns": "0",
-            "tIns": "0",
-            "bIns": "0",
-            "auto_fit": "noAutofit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "none"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 7
-        },
-        {
-          "kind": "text",
-          "name": "DBMS-F26 number",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "19 / 30"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "19 / 30",
-              "level": 0,
-              "alignment": "r",
-              "runs": [
-                {
-                  "text": "19 / 30",
-                  "style": {
-                    "sz": "1050",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "F0F6F2"
-                    }
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "12",
-          "bounds_emu": {
-            "x": 11134725,
-            "y": 6962775,
-            "width": 809625,
-            "height": 200025,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "anchor": "t",
-            "lIns": "0",
-            "rIns": "0",
-            "tIns": "0",
-            "bIns": "0",
-            "auto_fit": "noAutofit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "none"
-          },
-          "line": {
-            "width_emu": 0,
-            "cap": null,
-            "compound": null,
-            "alignment": null,
-            "dash": null
-          },
-          "source_order": 8
-        }
-      ],
-      "scene": {
-        "coordinate_system": "EMU; origin at slide top-left",
-        "objects": [
-          {
-            "shape_id": "2",
-            "content_index": 0,
-            "source_order": 1,
-            "object_type": "sp"
-          },
-          {
-            "shape_id": "4",
-            "content_index": 1,
-            "source_order": 2,
-            "object_type": "sp"
-          },
-          {
-            "shape_id": "5",
-            "content_index": 2,
-            "source_order": 3,
-            "object_type": "grpSp"
-          },
-          {
-            "shape_id": "8",
-            "content_index": 3,
-            "source_order": 4,
-            "object_type": "sp"
-          },
-          {
-            "shape_id": "9",
-            "content_index": 4,
-            "source_order": 5,
-            "object_type": "sp"
-          },
-          {
-            "shape_id": "10",
-            "content_index": 5,
-            "source_order": 6,
-            "object_type": "sp"
-          },
-          {
-            "shape_id": "11",
-            "content_index": 6,
-            "source_order": 7,
-            "object_type": "sp"
-          },
-          {
-            "shape_id": "12",
-            "content_index": 7,
-            "source_order": 8,
-            "object_type": "sp"
-          }
-        ],
-        "connections": [],
-        "object_count": 8,
-        "concept_candidates": {
-          "type": null,
-          "confidence": "none",
-          "evidence_shape_ids": [],
-          "warning": "This identifies a dense visual composition only. Domain concepts such as entities, relationships, attributes, and cardinalities require semantic review."
-        }
-      },
-      "animation_steps": [],
-      "animation_timing_xml": null,
-      "speaker_notes": "",
-      "provenance": {
-        "slide_id": "lecture-01-introduction:319",
-        "deck_sha256": "f15f6a912792a86189ca7611d49b220476841516e536f5537f292b0d930eb1ec",
-        "source": "reviewed/lecture-01-introduction/43d37cdd03699e62a2b1d5a3b4629f00901c1ebc38e56db6e6fa37c4d3b26e65/deck.json",
-        "prior": null
-      },
-      "slide_size_emu": {
-        "width": 12192000,
-        "height": 7239000
-      },
-      "theme_colors": {
-        "dk1": "000000",
-        "lt1": "FFFFFF",
-        "dk2": "44546A",
-        "lt2": "E7E6E6",
-        "accent1": "5B9BD5",
-        "accent2": "ED7D31",
-        "accent3": "A5A5A5",
-        "accent4": "FFC000",
-        "accent5": "4472C4",
-        "accent6": "70AD47",
-        "hlink": "0563C1",
-        "folHlink": "954F72"
-      },
-      "presentation": {
-        "reference": {
-          "media_src": "../../../assets/reviewed-media/5866c9ec2d9d643902b58654725f220d28fc1de33a3a62d7c4b823267d5c1cd4.webp",
-          "width": 1440,
-          "height": 855,
-          "sha256": "5866c9ec2d9d643902b58654725f220d28fc1de33a3a62d7c4b823267d5c1cd4",
-          "kind": "native-source-static",
-          "source_slide_id": "lecture-01-introduction:319",
-          "source_slide_number": 19
-        }
-      },
-      "review": {
-        "status": "source-reviewed",
-        "scope": "Native static reference; editable layout and animation playback are not fidelity-approved.",
-        "source_slide_id": "lecture-01-introduction:319",
-        "source_sha256": "2df9ac2e0b0ad18dd07614fd97cf8c0543607bad858226b5669144eb24af7f5f",
-        "reference_repair": null
-      },
-      "website_links": []
-    },
-    {
-      "id": "authored:e0fc6f14f4fa4412bd9dee4628ef0505",
-      "source_part": "ppt/slides/slide20.xml",
-      "number": 20,
       "title": "3. Overview of DBMS topics",
       "subtitle": null,
       "hidden": false,
@@ -38875,16 +37580,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "20"
+            "19"
           ],
           "rich_paragraphs": [
             {
-              "text": "20",
+              "text": "19",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "20",
+                  "text": "19",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -39298,16 +38003,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "20 / 30"
+            "19 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "20 / 30",
+              "text": "19 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "20 / 30",
+                  "text": "19 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -40086,13 +38791,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/1df747da4a52f0dbbd7017441d6b9c659091e0927c2e01f82470186214eca558.webp",
+          "media_src": "../../../assets/reviewed-media/ff73c60cc6ba17a4ffb061b234265defb98b03a6c913afa85ee8aa3744b11fef.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "1df747da4a52f0dbbd7017441d6b9c659091e0927c2e01f82470186214eca558",
-          "kind": "native-source-static",
+          "sha256": "ff73c60cc6ba17a4ffb061b234265defb98b03a6c913afa85ee8aa3744b11fef",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:320",
-          "source_slide_number": 20
+          "source_slide_number": 19
         }
       },
       "review": {
@@ -40106,8 +38811,8 @@
     },
     {
       "id": "authored:61f68e1246ad4c168a1bd5ab68a40235",
-      "source_part": "ppt/slides/slide21.xml",
-      "number": 21,
+      "source_part": "ppt/slides/slide20.xml",
+      "number": 20,
       "title": "What you will learn about in this section",
       "subtitle": null,
       "hidden": false,
@@ -40424,16 +39129,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "21"
+            "20"
           ],
           "rich_paragraphs": [
             {
-              "text": "21",
+              "text": "20",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "21",
+                  "text": "20",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -40847,16 +39552,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "21 / 30"
+            "20 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "21 / 30",
+              "text": "20 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "21 / 30",
+                  "text": "20 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -41809,13 +40514,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/421a9cab001a7e1db603e6c9c82f47d4599a00b351b55e4ece9f3dfc26f08692.webp",
+          "media_src": "../../../assets/reviewed-media/9f2909e252d1696ffb51c2246e1e23d42558ebe6711f8952d458b3971fd3d900.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "421a9cab001a7e1db603e6c9c82f47d4599a00b351b55e4ece9f3dfc26f08692",
-          "kind": "native-source-static",
+          "sha256": "9f2909e252d1696ffb51c2246e1e23d42558ebe6711f8952d458b3971fd3d900",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:321",
-          "source_slide_number": 21
+          "source_slide_number": 20
         }
       },
       "review": {
@@ -41829,8 +40534,8 @@
     },
     {
       "id": "authored:5379098c75a34318aa996e0c074cf1d7",
-      "source_part": "ppt/slides/slide22.xml",
-      "number": 22,
+      "source_part": "ppt/slides/slide21.xml",
+      "number": 21,
       "title": "Challenges with Many Users",
       "subtitle": null,
       "hidden": false,
@@ -42076,16 +40781,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "22"
+            "21"
           ],
           "rich_paragraphs": [
             {
-              "text": "22",
+              "text": "21",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "22",
+                  "text": "21",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -42905,16 +41610,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "22 / 30"
+            "21 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "22 / 30",
+              "text": "21 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "22 / 30",
+                  "text": "21 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -44290,13 +42995,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/0ba152a4418f498cff231cd882fd2ed09dc418939e49ad2a2d94224694664f53.webp",
+          "media_src": "../../../assets/reviewed-media/fcfa21e3be453377758146e75c597ac0573eb36522023e00c87e6661fc036cb2.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "0ba152a4418f498cff231cd882fd2ed09dc418939e49ad2a2d94224694664f53",
-          "kind": "native-source-static",
+          "sha256": "fcfa21e3be453377758146e75c597ac0573eb36522023e00c87e6661fc036cb2",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:288",
-          "source_slide_number": 22
+          "source_slide_number": 21
         }
       },
       "review": {
@@ -44310,8 +43015,8 @@
     },
     {
       "id": "authored:ff6a674322c346c1963e11f1d9f4f0db",
-      "source_part": "ppt/slides/slide23.xml",
-      "number": 23,
+      "source_part": "ppt/slides/slide22.xml",
+      "number": 22,
       "title": "Transactions",
       "subtitle": null,
       "hidden": false,
@@ -44544,16 +43249,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "23"
+            "22"
           ],
           "rich_paragraphs": [
             {
-              "text": "23",
+              "text": "22",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "23",
+                  "text": "22",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -45478,16 +44183,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "23 / 30"
+            "22 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "23 / 30",
+              "text": "22 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "23 / 30",
+                  "text": "22 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -46976,13 +45681,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/e8d797c3b8c1d02658d2dc7ae5005421a0d9bb3127843c1fbdd1e2e95299db49.webp",
+          "media_src": "../../../assets/reviewed-media/61e02f3dd4689bb549f4d5c9da66c6287bf1e2f417fab7eaedf2b1f1a115dcb8.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "e8d797c3b8c1d02658d2dc7ae5005421a0d9bb3127843c1fbdd1e2e95299db49",
-          "kind": "native-source-static",
+          "sha256": "61e02f3dd4689bb549f4d5c9da66c6287bf1e2f417fab7eaedf2b1f1a115dcb8",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:342",
-          "source_slide_number": 23
+          "source_slide_number": 22
         }
       },
       "review": {
@@ -46996,8 +45701,8 @@
     },
     {
       "id": "authored:b8ce5447bfcc4cb9be2dd1a0c1557d2f",
-      "source_part": "ppt/slides/slide24.xml",
-      "number": 24,
+      "source_part": "ppt/slides/slide23.xml",
+      "number": 23,
       "title": "Transactions",
       "subtitle": null,
       "hidden": false,
@@ -47230,16 +45935,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "24"
+            "23"
           ],
           "rich_paragraphs": [
             {
-              "text": "24",
+              "text": "23",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "24",
+                  "text": "23",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -48164,16 +46869,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "24 / 30"
+            "23 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "24 / 30",
+              "text": "23 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "24 / 30",
+                  "text": "23 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -49662,13 +48367,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/75796fbeb9ce3a989efd32b1066bac26140ed5ff60cd2be32249d817a65746c4.webp",
+          "media_src": "../../../assets/reviewed-media/80565c643a936d14b48f6d058045830787965007e012726c687829c4698767fb.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "75796fbeb9ce3a989efd32b1066bac26140ed5ff60cd2be32249d817a65746c4",
-          "kind": "native-source-static",
+          "sha256": "80565c643a936d14b48f6d058045830787965007e012726c687829c4698767fb",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:289",
-          "source_slide_number": 24
+          "source_slide_number": 23
         }
       },
       "review": {
@@ -49682,8 +48387,8 @@
     },
     {
       "id": "authored:3ef6179b60034dfd83a4fec91008aa03",
-      "source_part": "ppt/slides/slide25.xml",
-      "number": 25,
+      "source_part": "ppt/slides/slide24.xml",
+      "number": 24,
       "title": "Transactions",
       "subtitle": null,
       "hidden": false,
@@ -50085,16 +48790,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "25"
+            "24"
           ],
           "rich_paragraphs": [
             {
-              "text": "25",
+              "text": "24",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "25",
+                  "text": "24",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -50756,16 +49461,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "25 / 30"
+            "24 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "25 / 30",
+              "text": "24 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "25 / 30",
+                  "text": "24 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -52132,13 +50837,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/48c8968663629eed3c0320a32ed1330f0f46fcbb07ffb00fe6f40e1676339e95.webp",
+          "media_src": "../../../assets/reviewed-media/a1a5716ea32a400e4b1bd620e611c796afb05632801eda3cf6163e902d3c47e3.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "48c8968663629eed3c0320a32ed1330f0f46fcbb07ffb00fe6f40e1676339e95",
-          "kind": "native-source-static",
+          "sha256": "a1a5716ea32a400e4b1bd620e611c796afb05632801eda3cf6163e902d3c47e3",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:336",
-          "source_slide_number": 25
+          "source_slide_number": 24
         }
       },
       "review": {
@@ -52152,8 +50857,8 @@
     },
     {
       "id": "authored:e940ba1f28fc4db582a84f0517006977",
-      "source_part": "ppt/slides/slide26.xml",
-      "number": 26,
+      "source_part": "ppt/slides/slide25.xml",
+      "number": 25,
       "title": "Challenge: Scheduling Concurrent Transactions",
       "subtitle": null,
       "hidden": false,
@@ -52849,16 +51554,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "26"
+            "25"
           ],
           "rich_paragraphs": [
             {
-              "text": "26",
+              "text": "25",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "26",
+                  "text": "25",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -53599,16 +52304,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "26 / 30"
+            "25 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "26 / 30",
+              "text": "25 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "26 / 30",
+                  "text": "25 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -55362,13 +54067,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/8acc7ecdfa35617c0c142d6ecacdde8b70c03eac089f80524305f6df1d2c4c82.webp",
+          "media_src": "../../../assets/reviewed-media/0f960b9f81cb0c546e889351ddb5e0fcd4d38ba5f88e919c91bfef529e849bab.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "8acc7ecdfa35617c0c142d6ecacdde8b70c03eac089f80524305f6df1d2c4c82",
-          "kind": "native-source-static",
+          "sha256": "0f960b9f81cb0c546e889351ddb5e0fcd4d38ba5f88e919c91bfef529e849bab",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:317",
-          "source_slide_number": 26
+          "source_slide_number": 25
         }
       },
       "review": {
@@ -55382,8 +54087,8 @@
     },
     {
       "id": "authored:b33229fed78f454387619a10d999ffb7",
-      "source_part": "ppt/slides/slide27.xml",
-      "number": 27,
+      "source_part": "ppt/slides/slide26.xml",
+      "number": 26,
       "title": "Ensuring Atomicity & Durability",
       "subtitle": null,
       "hidden": false,
@@ -55763,16 +54468,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "27"
+            "26"
           ],
           "rich_paragraphs": [
             {
-              "text": "27",
+              "text": "26",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "27",
+                  "text": "26",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -56371,16 +55076,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "27 / 30"
+            "26 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "27 / 30",
+              "text": "26 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "27 / 30",
+                  "text": "26 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -57662,13 +56367,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/4a42cc99aced7c3644a2c9efaab0f69d3bb5f9321008e642ed1758c0fb0a9bfc.webp",
+          "media_src": "../../../assets/reviewed-media/be9c3738cc0abc3a017d0279bd3f380adea0425ccde3c81cad94c7469d3e48ca.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "4a42cc99aced7c3644a2c9efaab0f69d3bb5f9321008e642ed1758c0fb0a9bfc",
-          "kind": "native-source-static",
+          "sha256": "be9c3738cc0abc3a017d0279bd3f380adea0425ccde3c81cad94c7469d3e48ca",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:318",
-          "source_slide_number": 27
+          "source_slide_number": 26
         }
       },
       "review": {
@@ -57682,8 +56387,8 @@
     },
     {
       "id": "authored:e77cd1ee373a43b6a6486ccf0953c6ea",
-      "source_part": "ppt/slides/slide28.xml",
-      "number": 28,
+      "source_part": "ppt/slides/slide27.xml",
+      "number": 27,
       "title": "A Well-Designed DBMS makes many people happy!",
       "subtitle": null,
       "hidden": false,
@@ -58042,16 +56747,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "28"
+            "27"
           ],
           "rich_paragraphs": [
             {
-              "text": "28",
+              "text": "27",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "28",
+                  "text": "27",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -58547,16 +57252,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "28 / 30"
+            "27 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "28 / 30",
+              "text": "27 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "28 / 30",
+                  "text": "27 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -59689,13 +58394,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/9e68070828516367f8fd03dba0c10dea60b0b0bdd515465b5e415ef7f81c851f.webp",
+          "media_src": "../../../assets/reviewed-media/b6ee7c400d0bd8c581bd2efb4fb10b91424dedbd3205899227df98df93f2c727.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "9e68070828516367f8fd03dba0c10dea60b0b0bdd515465b5e415ef7f81c851f",
-          "kind": "native-source-static",
+          "sha256": "b6ee7c400d0bd8c581bd2efb4fb10b91424dedbd3205899227df98df93f2c727",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:293",
-          "source_slide_number": 28
+          "source_slide_number": 27
         }
       },
       "review": {
@@ -59709,8 +58414,8 @@
     },
     {
       "id": "authored:4dc26057909c4776ad9093ebe5bba8d5",
-      "source_part": "ppt/slides/slide29.xml",
-      "number": 29,
+      "source_part": "ppt/slides/slide28.xml",
+      "number": 28,
       "title": "Summary of DBMS",
       "subtitle": null,
       "hidden": false,
@@ -60035,16 +58740,16 @@
           "placeholder": "sldNum",
           "placeholder_idx": "12",
           "paragraphs": [
-            "29"
+            "28"
           ],
           "rich_paragraphs": [
             {
-              "text": "29",
+              "text": "28",
               "level": 0,
               "alignment": null,
               "runs": [
                 {
-                  "text": "29",
+                  "text": "28",
                   "style": {
                     "sz": "1800",
                     "font": "+mn-lt",
@@ -60503,16 +59208,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "29 / 30"
+            "28 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "29 / 30",
+              "text": "28 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "29 / 30",
+                  "text": "28 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -61547,13 +60252,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/cbbfeb841224d1c7233ac105f1b3d7df9ba8c89ead19dc4756ea6fa00e5e183d.webp",
+          "media_src": "../../../assets/reviewed-media/54c6f7118f63070b0c2676c9bf1ab92a49493fa917333ce7208db6ef07d6e299.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "cbbfeb841224d1c7233ac105f1b3d7df9ba8c89ead19dc4756ea6fa00e5e183d",
-          "kind": "native-source-static",
+          "sha256": "54c6f7118f63070b0c2676c9bf1ab92a49493fa917333ce7208db6ef07d6e299",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:294",
-          "source_slide_number": 29
+          "source_slide_number": 28
         }
       },
       "review": {
@@ -61567,8 +60272,8 @@
     },
     {
       "id": "authored:d8fbbf89b2c543778cd037652ef86046",
-      "source_part": "ppt/slides/slide30.xml",
-      "number": 30,
+      "source_part": "ppt/slides/slide29.xml",
+      "number": 29,
       "title": "Practice and hosted labs",
       "subtitle": null,
       "hidden": false,
@@ -62211,16 +60916,16 @@
           "placeholder": "",
           "placeholder_idx": null,
           "paragraphs": [
-            "30 / 30"
+            "29 / 29"
           ],
           "rich_paragraphs": [
             {
-              "text": "30 / 30",
+              "text": "29 / 29",
               "level": 0,
               "alignment": "r",
               "runs": [
                 {
-                  "text": "30 / 30",
+                  "text": "29 / 29",
                   "style": {
                     "sz": "1050",
                     "font": "Arial",
@@ -63112,13 +61817,13 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/632beda8d93453958a5e1c253b2be2c6d54b81b0e610381b9f237afdee69107c.webp",
+          "media_src": "../../../assets/reviewed-media/5b8fb3fb2e78bb3444b22843961de2e540185fd43cde66a2cb2d16f86e74dc66.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "632beda8d93453958a5e1c253b2be2c6d54b81b0e610381b9f237afdee69107c",
-          "kind": "native-source-static",
+          "sha256": "5b8fb3fb2e78bb3444b22843961de2e540185fd43cde66a2cb2d16f86e74dc66",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-01-introduction:343",
-          "source_slide_number": 30
+          "source_slide_number": 29
         }
       },
       "review": {

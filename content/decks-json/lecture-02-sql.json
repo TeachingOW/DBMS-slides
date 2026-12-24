@@ -370305,63 +370305,6 @@
           "source_order": 6
         },
         {
-          "kind": "text",
-          "name": "TextBox 17",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "See bonus activity on website!"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "See bonus activity on website!",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "See bonus activity on website!",
-                  "style": {
-                    "font": "+mj-lt"
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "18",
-          "bounds_emu": {
-            "x": 7771557,
-            "y": 6279799,
-            "width": 2997744,
-            "height": 369332,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "wrap": "none",
-            "auto_fit": "spAutoFit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "schemeClr",
-            "value": "accent2",
-            "lumMod": 20000,
-            "lumOff": 80000
-          },
-          "source_order": 7
-        },
-        {
           "kind": "drawing",
           "object_type": "sp",
           "shape_id": "124935",
@@ -372366,11 +372309,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/b3e5295680493c558d324bce9eecbcd599bc327da738148968e26b8b6a2d119f.webp",
+          "media_src": "../../../assets/reviewed-media/daeb09b1bb5455b609a9c7032ece2d71432a1576500fbb3be5804668a822a5d7.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "b3e5295680493c558d324bce9eecbcd599bc327da738148968e26b8b6a2d119f",
-          "kind": "native-source-static",
+          "sha256": "daeb09b1bb5455b609a9c7032ece2d71432a1576500fbb3be5804668a822a5d7",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-02-sql:448",
           "source_slide_number": 205
         }
@@ -376929,63 +376872,6 @@
           "source_order": 11
         },
         {
-          "kind": "text",
-          "name": "TextBox 17",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "See bonus activity on website!"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "See bonus activity on website!",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "See bonus activity on website!",
-                  "style": {
-                    "font": "+mj-lt"
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "18",
-          "bounds_emu": {
-            "x": 7771557,
-            "y": 6279799,
-            "width": 2997744,
-            "height": 369332,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "wrap": "none",
-            "auto_fit": "spAutoFit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "schemeClr",
-            "value": "accent2",
-            "lumMod": 20000,
-            "lumOff": 80000
-          },
-          "source_order": 12
-        },
-        {
           "kind": "drawing",
           "object_type": "sp",
           "shape_id": "124983",
@@ -378962,11 +378848,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/0da7f0ef38465861156344c4d570d42de0e07a50e4a4e198918e38a73dd1792d.webp",
+          "media_src": "../../../assets/reviewed-media/a1aa77dbd3365ab6e5ba3e9195578581c06c665e5d4a1505258c1d65f1333870.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "0da7f0ef38465861156344c4d570d42de0e07a50e4a4e198918e38a73dd1792d",
-          "kind": "native-source-static",
+          "sha256": "a1aa77dbd3365ab6e5ba3e9195578581c06c665e5d4a1505258c1d65f1333870",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-02-sql:420",
           "source_slide_number": 207
         }
@@ -383525,63 +383411,6 @@
           "source_order": 11
         },
         {
-          "kind": "text",
-          "name": "TextBox 17",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "See bonus activity on website!"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "See bonus activity on website!",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "See bonus activity on website!",
-                  "style": {
-                    "font": "+mj-lt"
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "18",
-          "bounds_emu": {
-            "x": 7771557,
-            "y": 6279799,
-            "width": 2997744,
-            "height": 369332,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "wrap": "none",
-            "auto_fit": "spAutoFit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "schemeClr",
-            "value": "accent2",
-            "lumMod": 20000,
-            "lumOff": 80000
-          },
-          "source_order": 12
-        },
-        {
           "kind": "drawing",
           "object_type": "sp",
           "shape_id": "125007",
@@ -385558,11 +385387,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/cd9fd5422c72cc3cc73e9bb1380c4e933b67adc6b73ba85441c41af92df1530d.webp",
+          "media_src": "../../../assets/reviewed-media/c8c92b070481edd3193bd8ee210506903dc8259e2263c627dd1912dc94a99537.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "cd9fd5422c72cc3cc73e9bb1380c4e933b67adc6b73ba85441c41af92df1530d",
-          "kind": "native-source-static",
+          "sha256": "c8c92b070481edd3193bd8ee210506903dc8259e2263c627dd1912dc94a99537",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-02-sql:374",
           "source_slide_number": 209
         }

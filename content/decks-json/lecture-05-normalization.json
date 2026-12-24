@@ -5705,9 +5705,7 @@
             "",
             "It is a mostly mechanical process",
             "Tools can carry out routine portions",
-            "",
-            "We have a notebook implementing all algorithms!",
-            "We’ll play with it in the activities!"
+            ""
           ],
           "rich_paragraphs": [
             {
@@ -5871,80 +5869,6 @@
               "runs": [],
               "paragraph_format": {
                 "marL": 685800,
-                "indent": -228600,
-                "defTabSz": 914400,
-                "spcBef": {
-                  "spcPts": "500"
-                },
-                "lnSpc": {
-                  "spcPct": "90000"
-                }
-              },
-              "bullet": {
-                "type": "char",
-                "value": "•",
-                "font": "Arial",
-                "source": "layout"
-              }
-            },
-            {
-              "text": "We have a notebook implementing all algorithms!",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "We have a notebook implementing all algorithms!",
-                  "style": {
-                    "sz": "2800",
-                    "font": "+mn-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    },
-                    "i": "1",
-                    "italic": true
-                  }
-                }
-              ],
-              "paragraph_format": {
-                "marL": 228600,
-                "indent": -228600,
-                "defTabSz": 914400,
-                "spcBef": {
-                  "spcPts": "1000"
-                },
-                "lnSpc": {
-                  "spcPct": "90000"
-                }
-              },
-              "bullet": {
-                "type": "char",
-                "value": "•",
-                "font": "Arial",
-                "source": "layout"
-              }
-            },
-            {
-              "text": "We’ll play with it in the activities!",
-              "level": 2,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "We’ll play with it in the activities!",
-                  "style": {
-                    "sz": "2000",
-                    "font": "+mn-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    },
-                    "i": "1",
-                    "italic": true
-                  }
-                }
-              ],
-              "paragraph_format": {
-                "marL": 1143000,
                 "indent": -228600,
                 "defTabSz": 914400,
                 "spcBef": {
@@ -7334,11 +7258,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/5ab3d08ad9fefe0174e484dd0592567bddee1110fa36f908156f6c036e01b383.webp",
+          "media_src": "../../../assets/reviewed-media/5ebd7795655f4ff8a996df05e2b33fbf7727ed0650717e9d0c69082a474d551a.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "5ab3d08ad9fefe0174e484dd0592567bddee1110fa36f908156f6c036e01b383",
-          "kind": "native-source-static",
+          "sha256": "5ebd7795655f4ff8a996df05e2b33fbf7727ed0650717e9d0c69082a474d551a",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-05-normalization:368",
           "source_slide_number": 5
         }
@@ -103181,8 +103105,7 @@
             "Finding FDs",
             "",
             "Closures",
-            "",
-            "ACTIVITY: Compute the closures"
+            ""
           ],
           "rich_paragraphs": [
             {
@@ -103341,41 +103264,6 @@
               "level": 0,
               "alignment": null,
               "runs": [],
-              "paragraph_format": {
-                "marL": 514350,
-                "indent": -514350,
-                "defTabSz": 914400,
-                "spcBef": {
-                  "spcPts": "1000"
-                },
-                "lnSpc": {
-                  "spcPct": "90000"
-                }
-              },
-              "bullet": {
-                "type": "number",
-                "scheme": "arabicPeriod",
-                "start_at": null,
-                "source": "explicit"
-              }
-            },
-            {
-              "text": "ACTIVITY: Compute the closures",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "ACTIVITY: Compute the closures",
-                  "style": {
-                    "sz": "2800",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
-                }
-              ],
               "paragraph_format": {
                 "marL": 514350,
                 "indent": -514350,
@@ -104893,11 +104781,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/2d7ca13d502bfa67532b0a1267a45b12e58d2f3206a8ace7a6025d45869f2dec.webp",
+          "media_src": "../../../assets/reviewed-media/bf6e80919be3d28e48cf1047ca6b3a40f55cf0926fe8c0c65024f25c60cde30d.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "2d7ca13d502bfa67532b0a1267a45b12e58d2f3206a8ace7a6025d45869f2dec",
-          "kind": "native-source-static",
+          "sha256": "bf6e80919be3d28e48cf1047ca6b3a40f55cf0926fe8c0c65024f25c60cde30d",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-05-normalization:517",
           "source_slide_number": 50
         }
@@ -244745,8 +244633,7 @@
             "Closures Pt. II",
             "",
             "Superkeys & Keys",
-            "",
-            "ACTIVITY:  The key or a key?"
+            ""
           ],
           "rich_paragraphs": [
             {
@@ -244858,41 +244745,6 @@
               "level": 0,
               "alignment": null,
               "runs": [],
-              "paragraph_format": {
-                "marL": 514350,
-                "indent": -514350,
-                "defTabSz": 914400,
-                "spcBef": {
-                  "spcPts": "1000"
-                },
-                "lnSpc": {
-                  "spcPct": "90000"
-                }
-              },
-              "bullet": {
-                "type": "number",
-                "scheme": "arabicPeriod",
-                "start_at": null,
-                "source": "explicit"
-              }
-            },
-            {
-              "text": "ACTIVITY:  The key or a key?",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "ACTIVITY:  The key or a key?",
-                  "style": {
-                    "sz": "2800",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
-                }
-              ],
               "paragraph_format": {
                 "marL": 514350,
                 "indent": -514350,
@@ -246354,11 +246206,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/c4a716090f992121bf11ed2eb642a8a27ca6650dd8a2aa974232fb3cecd94a69.webp",
+          "media_src": "../../../assets/reviewed-media/e765fee5fcf9c9a33f04062c44d09a9570db60600a70b5163a8ed3da548644a0.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "c4a716090f992121bf11ed2eb642a8a27ca6650dd8a2aa974232fb3cecd94a69",
-          "kind": "native-source-static",
+          "sha256": "e765fee5fcf9c9a33f04062c44d09a9570db60600a70b5163a8ed3da548644a0",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-05-normalization:519",
           "source_slide_number": 111
         }

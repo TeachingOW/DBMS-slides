@@ -1942,8 +1942,7 @@
             "Relational Algebra: Basic Operators",
             "",
             "Execution",
-            "",
-            "ACTIVITY: From SQL to RA & Back"
+            ""
           ],
           "rich_paragraphs": [
             {
@@ -2125,41 +2124,6 @@
               "level": 0,
               "alignment": null,
               "runs": [],
-              "paragraph_format": {
-                "marL": 514350,
-                "indent": -514350,
-                "defTabSz": 914400,
-                "spcBef": {
-                  "spcPts": "1000"
-                },
-                "lnSpc": {
-                  "spcPct": "90000"
-                }
-              },
-              "bullet": {
-                "type": "number",
-                "scheme": "arabicPeriod",
-                "start_at": null,
-                "source": "explicit"
-              }
-            },
-            {
-              "text": "ACTIVITY: From SQL to RA & Back",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "ACTIVITY: From SQL to RA & Back",
-                  "style": {
-                    "sz": "2800",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
-                }
-              ],
               "paragraph_format": {
                 "marL": 514350,
                 "indent": -514350,
@@ -3388,11 +3352,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/167ae6ee309eda0e2313db3c67c2b15d09e472399473bd02592e25c0115b6523.webp",
+          "media_src": "../../../assets/reviewed-media/277588a9822ba4a38043063f7daa91a48e842a83a1b1380fc314f88115cd5782.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "167ae6ee309eda0e2313db3c67c2b15d09e472399473bd02592e25c0115b6523",
-          "kind": "native-source-static",
+          "sha256": "277588a9822ba4a38043063f7daa91a48e842a83a1b1380fc314f88115cd5782",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-04-relational-algebra:416",
           "source_slide_number": 3
         }

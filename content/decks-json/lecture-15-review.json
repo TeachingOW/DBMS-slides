@@ -147009,64 +147009,6 @@
           }
         },
         {
-          "kind": "text",
-          "name": "TextBox 8",
-          "placeholder": "",
-          "placeholder_idx": null,
-          "paragraphs": [
-            "Also see Lecture-5.ipynb!!!"
-          ],
-          "rich_paragraphs": [
-            {
-              "text": "Also see Lecture-5.ipynb!!!",
-              "level": 0,
-              "alignment": null,
-              "runs": [
-                {
-                  "text": "Also see Lecture-5.ipynb!!!",
-                  "style": {
-                    "sz": "2400",
-                    "font": "+mj-lt"
-                  }
-                }
-              ],
-              "paragraph_format": {},
-              "bullet": {
-                "type": "none",
-                "source": "default"
-              }
-            }
-          ],
-          "render_list_hint": null,
-          "object_type": "sp",
-          "shape_id": "9",
-          "bounds_emu": {
-            "x": 838200,
-            "y": 6311900,
-            "width": 3575146,
-            "height": 461665,
-            "rotation_60000deg": 0,
-            "flipH": false,
-            "flipV": false
-          },
-          "text_box": {
-            "wrap": "square",
-            "auto_fit": "spAutoFit"
-          },
-          "geometry": {
-            "type": "preset",
-            "name": "rect",
-            "adjustments": []
-          },
-          "fill": {
-            "type": "schemeClr",
-            "value": "accent4",
-            "lumMod": 20000,
-            "lumOff": 80000
-          },
-          "source_order": 2
-        },
-        {
           "kind": "group",
           "name": "Group 13",
           "object_type": "grpSp",
@@ -150305,11 +150247,11 @@
       },
       "presentation": {
         "reference": {
-          "media_src": "../../../assets/reviewed-media/bdd842ba57e12ecf0da25c9f397155862d004c7c66f06c04c2f778af6e663334.webp",
+          "media_src": "../../../assets/reviewed-media/206bacdd7e096f1e0bee21d1d2c7beb4f8ced5dc75775e7c77259f9f1bd01906.webp",
           "width": 1440,
           "height": 855,
-          "sha256": "bdd842ba57e12ecf0da25c9f397155862d004c7c66f06c04c2f778af6e663334",
-          "kind": "native-source-static",
+          "sha256": "206bacdd7e096f1e0bee21d1d2c7beb4f8ced5dc75775e7c77259f9f1bd01906",
+          "kind": "libreoffice-static",
           "source_slide_id": "lecture-15-review:376",
           "source_slide_number": 49
         }
