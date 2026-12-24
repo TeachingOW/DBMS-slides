@@ -69,7 +69,9 @@
   }
 
   function paragraphHtml(block) {
-    const paragraphs = block.rich_paragraphs?.length ? block.rich_paragraphs : (block.paragraphs || []).map(text => ({text, runs:[]}));
+    const paragraphs = (block.rich_paragraphs?.length ? block.rich_paragraphs : (block.paragraphs || []).map(text => ({text, runs:[]}))).slice();
+    // Trailing empty lines take space but show nothing; drop them so anchoring and fitting match PowerPoint.
+    while (paragraphs.length > 1 && !(paragraphs[paragraphs.length - 1].text || '').trim()) paragraphs.pop();
     let lastSize = null;
     return paragraphs.map(paragraph => {
       const level = paragraph.level || 0;
@@ -171,7 +173,7 @@
     const css = [`justify-content:${{t:'flex-start', ctr:'center', b:'flex-end', just:'flex-start', dist:'space-between'}[anchor] || 'flex-start'}`,
       `padding:${inset('tIns', 45720).toFixed(3)}cqw ${inset('rIns', 91440).toFixed(3)}cqw ${inset('bIns', 45720).toFixed(3)}cqw ${inset('lIns', 91440).toFixed(3)}cqw`,
       box.wrap === 'none' ? 'white-space:nowrap' : ''].filter(Boolean).join(';');
-    const fit = box.auto_fit === 'normAutofit' || (block.placeholder_idx != null && box.auto_fit !== 'spAutoFit') || isTitle ? ' data-fit="shrink"' : '';
+    const fit = box.auto_fit === 'normAutofit' ? ' data-fit="shrink"' : '';
     return `<div class="json-text"${fit} style="${css}">${paragraphHtml(block)}</div>`;
   }
 
