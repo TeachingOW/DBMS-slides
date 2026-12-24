@@ -28,13 +28,15 @@ button:disabled { opacity: .48; cursor: default; }
 input { width: 4.4rem; }
 figure { margin: 0; }
 figure img { display: block; width: auto; max-width: 100%; height: auto; max-height: 82vh; margin: 0 auto; background: white; box-shadow: 0 1px 7px #14251c29; }
-.json-slide-view { width: min(100%, 90rem); margin: 0 auto; }
-.json-slide { position: relative; width: 100%; aspect-ratio: 16 / 9; container-type: inline-size; overflow: hidden; background: white; box-shadow: 0 1px 7px #14251c29; }
-.json-object { position: absolute; box-sizing: border-box; overflow: hidden; }
-.json-object > img, .json-shape { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-.json-text { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; justify-content: center; box-sizing: border-box; padding: .25cqw .45cqw; font-size: 1.8cqw; line-height: 1.18; }
-.json-text p { margin: .12em 0; line-height: inherit; }
-.json-bullet { display: inline-block; min-width: 1.1em; }
+.json-slide-view { --slide-ratio: 1.6842; width: min(100%, 90rem, max(28rem, calc((100vh - 17rem) * var(--slide-ratio)))); margin: 0 auto; }
+.json-slide { position: relative; width: 100%; aspect-ratio: 16 / 9; container-type: inline-size; overflow: hidden; background: white; box-shadow: 0 1px 7px #14251c29; font-family: Calibri, Carlito, "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: #000; }
+.json-object { position: absolute; box-sizing: border-box; overflow: visible; }
+.json-object.json-table { overflow: hidden; }
+.json-object > img, .json-shape { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; overflow: visible; }
+.json-text { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-start; box-sizing: border-box; font-size: 1.6cqw; line-height: 1.2; overflow-wrap: break-word; }
+.json-text[data-fit="shrink"] { overflow: hidden; }
+.json-text p { margin: 0; flex: none; }
+.json-bullet { display: inline-block; text-indent: 0; white-space: nowrap; }
 .json-object table { width: 100%; height: 100%; border-collapse: collapse; table-layout: fixed; font-size: 1.15cqw; }
 .json-object th, .json-object td { padding: .22cqw .35cqw; border: .08cqw solid #4a5b50; overflow: hidden; }
 .json-object th { color: white; background: var(--course-green); }
