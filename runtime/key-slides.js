@@ -1,7 +1,7 @@
 /* Highlights the key slides listed in content/key-slides.json. Every slide stays in the deck. */
 (async () => {
   const page = window.DBMS_PAGE; if (!page?.deck) return;
-  const response = await fetch(new URL('content/key-slides.json', page.rootUrl)); if (!response.ok) return;
+  const response = await fetch(new URL('content/key-slides.json', page.rootUrl), {cache: 'no-cache'}); if (!response.ok) return;
   const entry = (await response.json()).decks?.[page.deck]; if (!entry?.slides?.length) return;
   const keys = entry.slides.map(s => s.number), titles = new Map(entry.slides.map(s => [s.number, s.title]));
   const library = Boolean(document.querySelector('[data-status]'));

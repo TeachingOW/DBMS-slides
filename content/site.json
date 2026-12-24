@@ -1,5 +1,6 @@
 {
   "schemaVersion": 1,
+  "version": "2026-12-24-1",
   "routes": {
     "lectures/library/01_Introduction/index.html": {
       "document": "content/pages/lectures/library/01_Introduction/index.json",

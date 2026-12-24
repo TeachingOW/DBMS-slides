@@ -1,5 +1,5 @@
 (async () => {
-  const response = await fetch(window.DBMS_PAGE.deckUrl);
+  const response = await fetch(window.DBMS_PAGE.deckUrl, {cache: 'no-cache'});
   if (!response.ok) throw new Error('Reviewed presentation could not load');
   const deck = await response.json();
   const width = deck.slide_size_emu?.width || 12192000;

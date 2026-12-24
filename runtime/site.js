@@ -3,8 +3,11 @@
   const root = new URL('../', document.currentScript.src);
   const asset = path => new URL(path, root).href;
   const loaded = new Set();
+  let version = '';
+  const versioned = path => { const url = new URL(path, root); if (version && url.origin === root.origin) url.searchParams.set('v', version); return url.href; };
   async function json(path) {
-    const response = await fetch(asset(path));
+    // Revalidate JSON on every visit so a new deploy is seen at once.
+    const response = await fetch(asset(path), {cache: 'no-cache'});
     if (!response.ok) throw new Error(`Cannot load ${path} (${response.status})`);
     return response.json();
   }
@@ -26,7 +29,7 @@
     loaded.add(path);
     return new Promise((resolve, reject) => {
       const el = document.createElement('script');
-      el.src = asset(path); el.async = false;
+      el.src = versioned(path); el.async = false;
       el.onload = resolve;
       el.onerror = () => reject(new Error(`Cannot load renderer ${path}`));
       document.body.append(el);
@@ -34,6 +37,7 @@
   }
   async function start() {
     const manifest = await json('content/site.json');
+    version = manifest.version || '';
     let route = decodeURIComponent(location.pathname.slice(root.pathname.length));
     if (!route || route.endsWith('/')) route += 'index.html';
     const config = manifest.routes[route];
@@ -60,7 +64,7 @@
     for (const attribute of [...document.body.attributes]) document.body.removeAttribute(attribute.name);
     for (const [key,value] of Object.entries(page.bodyAttributes || {})) document.body.setAttribute(key,value);
     const sheets = (config.styles || []).map(path => new Promise((resolve, reject) => {
-      const link=document.createElement('link');link.rel='stylesheet';link.href=asset(path);
+      const link=document.createElement('link');link.rel='stylesheet';link.href=versioned(path);
       link.onload=resolve;link.onerror=()=>new URL(link.href).origin===root.origin ? reject(new Error(`Cannot load styles ${path}`)) : resolve();document.head.append(link);
     }));
     document.body.replaceChildren(...page.nodes.map(node => element(node)));
