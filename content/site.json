@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-24-1",
+  "version": "2026-12-24-2",
   "routes": {
     "lectures/library/01_Introduction/index.html": {
       "document": "content/pages/lectures/library/01_Introduction/index.json",
@@ -425,6 +425,258 @@
         "runtime/key-slides.js"
       ],
       "deck": "content/decks-json/lecture-14-mongodb.json"
+    },
+    "docs/GETTING_STARTED.html": {
+      "document": "content/pages/docs/GETTING_STARTED.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/b2a5bf7abca7.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "docs/SQL_CHEAT_SHEET.html": {
+      "document": "content/pages/docs/SQL_CHEAT_SHEET.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/b2a5bf7abca7.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/aggregation/aggregation-grouping.html": {
+      "document": "content/pages/labs/aggregation/aggregation-grouping.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/b6c99b56d086.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/foundations/data-types-use-cases.html": {
+      "document": "content/pages/labs/foundations/data-types-use-cases.json",
+      "styles": [
+        "runtime/styles/4b02ff1143f2.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/foundations/foundations-lab.html": {
+      "document": "content/pages/labs/foundations/foundations-lab.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/97120a350c18.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/foundations/inclass-exercise.html": {
+      "document": "content/pages/labs/foundations/inclass-exercise.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/2e22708e9dc3.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/joins-foreign-keys/foreign-keys.html": {
+      "document": "content/pages/labs/joins-foreign-keys/foreign-keys.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/97120a350c18.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/joins-foreign-keys/joins-part1.html": {
+      "document": "content/pages/labs/joins-foreign-keys/joins-part1.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/b6c99b56d086.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/joins-foreign-keys/multi-tables.html": {
+      "document": "content/pages/labs/joins-foreign-keys/multi-tables.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/97120a350c18.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/nosql/mongodb.html": {
+      "document": "content/pages/labs/nosql/mongodb.json",
+      "styles": [
+        "runtime/styles/ada88685a666.css"
+      ],
+      "data": [],
+      "scripts": [
+        "runtime/lab-copy.js"
+      ]
+    },
+    "labs/quick-start/quick-start-guide.html": {
+      "document": "content/pages/labs/quick-start/quick-start-guide.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/94969dbc3231.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/semester/analytics.html": {
+      "document": "content/pages/labs/semester/analytics.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/application.html": {
+      "document": "content/pages/labs/semester/application.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/concurrency.html": {
+      "document": "content/pages/labs/semester/concurrency.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/design.html": {
+      "document": "content/pages/labs/semester/design.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/foundations.html": {
+      "document": "content/pages/labs/semester/foundations.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/models.html": {
+      "document": "content/pages/labs/semester/models.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/operations.html": {
+      "document": "content/pages/labs/semester/operations.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/performance.html": {
+      "document": "content/pages/labs/semester/performance.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/programming.html": {
+      "document": "content/pages/labs/semester/programming.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/project.html": {
+      "document": "content/pages/labs/semester/project.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/semester/query-reasoning.html": {
+      "document": "content/pages/labs/semester/query-reasoning.json",
+      "styles": [
+        "runtime/styles/6cad0046083c.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/set-nested/set-nested-queries.html": {
+      "document": "content/pages/labs/set-nested/set-nested-queries.json",
+      "styles": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css",
+        "runtime/styles/b6c99b56d086.css"
+      ],
+      "data": [],
+      "scripts": [
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js",
+        "https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/sql.min.js",
+        "runtime/handouts.js"
+      ]
+    },
+    "labs/single-table/single-table-queries.html": {
+      "document": "content/pages/labs/single-table/single-table-queries.json",
+      "styles": [
+        "runtime/styles/8d5b1ab15651.css"
+      ],
+      "data": [],
+      "scripts": []
+    },
+    "labs/index.html": {
+      "document": "content/pages/labs/index.json",
+      "styles": [
+        "lectures/library/library.css"
+      ],
+      "data": [],
+      "scripts": []
     }
   }
 }

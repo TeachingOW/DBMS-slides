@@ -32,7 +32,7 @@ Goals:
 | 15_Review.pptx | 13, 30 | 107 | 16 | 1 | 2 / 0 |
 | 16_Cloud_Databases.pptx | 28 | 13 | 0 | 0 | 7 / 1 |
 | 17_ETL.pptx | 29 | 13 | 0 | 0 | 5 / 0 |
-Counts are from an automated pass over the PowerPoint files on 2026-12-21 (python-pptx); slide counts updated 2026-12-24 after the activity slides were removed. Repeated titles are common because many slides build a diagram step by step, so they are not counted as problems.
+Counts are from an automated pass over the PowerPoint files on 2026-12-21 (python-pptx); slide counts updated 2026-12-24 (10 lost one slide). Repeated titles are common because many slides build a diagram step by step, so they are not counted as problems.
 
 ## Web slides (JSON presentations)
 
@@ -78,12 +78,12 @@ Fixes in the "Done" rows were made by `tools/fix_decks.py` (PowerPoint) and `too
 | 07 Recursive SQL | Only 15 slides; links to `inclass/Lab4`, which no longer exists | Link done (window and recursive lab). Open: add worked hierarchy and graph examples |
 | 08 Stored Programs | Links to MySQL 8.0 docs and mysqltutorial.org | MySQL docs done (8.4). The mysqltutorial.org link was not checked |
 | 13 Transactions | 183 slides across four meetings; loads `inclass/users.sql`, now `sql/users.sql` | Data link done. Open: split by meeting |
-| 01, 02, 03, 04, 05, 10, 12, 15 | Stanford CS145 activity slides and lines pointing to Jupyter notebooks that this course does not use | Done (2026-12-24, `tools/remove_activity.py`): removed 13 slides (01: 19; 03: 78, 79, 95, 96, 172, 173, 180, 181; 10: 32, 33; 12: 24, 46, numbered as before removal) and 13 activity or notebook lines; footers and key slides renumbered. The ER exercise slides with content stay, retitled "E/R exercise: players, teams and games", and so do the two FD exercises in 05 ("ACTIVITY") |
+| 01, 02, 03, 04, 05, 10, 12, 15 | Stanford CS145 activity slides and lines pointing to Jupyter notebooks that this course does not use | Done (2026-12-24). Where the course has a matching lab, the activity stays and now names and links it (`tools/link_activities.py`): 01 slides 9 and 19 (Lab 1: database creation and basic SQL); 02 slides 205, 207, 209 and 04 slide 3 (query reasoning lab); 03 slides 78, 79, 95, 96, 172, 173, 180, 181 (ER design studio); 05 slides 5, 50, 111 and 15 slide 49 (design lab, functional dependencies); 10 slides 19 and 32 and 12 slide 26 and 46 (storage, indexes and optimizer lab); 12 slides 5 and 24 (equivalence workshop). Speaker notes name the matching MySQL in-class exercise in DBMS-teaching-materials. With no match, removed (`tools/remove_activity.py`): 10 slide 33 (Stanford project 2 hint), the 05 slide 5 line about a notebook, and the 10 slide 106 line about a notebook; deck 10 renumbered |
 | 14 MongoDB | Two versions (18 and 53 slides); the short one had no slide titles | Titles done. Open: keep one deck |
 | 01 Introduction | The site has three introduction decks (`intro`, `lecture1`, `lecture-01-introduction`); `intro` says Spring 2026 | Open: keep one; no term dates |
 | All | Several decks still show the PostgreSQL syntax used by the fall 2026 labs | Open outside the window deck: change graded examples to MySQL 8.4 |
 
-The web viewer (`lectures/library/viewer.js`) lays slides out from the JSON like PowerPoint does: the deck's own slide size, stacking order, indents, spacing, text anchoring, theme colours and transparency, and common shapes, and it sizes the slide to the browser window. The static pictures behind "Show PowerPoint source image" were re-rendered with LibreOffice (`tools/render_reference.py`) for the slides changed on 2026-12-24; on slides changed earlier they may still show the old text.
+The web viewer (`lectures/library/viewer.js`) lays slides out from the JSON like PowerPoint does: the deck's own slide size, stacking order, indents, spacing, text anchoring, theme colours and transparency, and common shapes, and it sizes the slide to the browser window. Formatting that slides inherit (bullets, default sizes and fonts, shape-style line colours and arrowheads, table styles and cell fills) is read from the PowerPoint files by `tools/enrich_json.py`; run it after any tool that rewrites the web decks. The static pictures behind "Show PowerPoint source image" were re-rendered with LibreOffice (`tools/render_reference.py`) for the slides changed on 2026-12-24; on slides changed earlier they may still show the old text.
 
 ## New lectures
 
@@ -95,3 +95,12 @@ The web viewer (`lectures/library/viewer.js`) lays slides out from the JSON like
 Both decks are short overviews placed after MongoDB (meetings 28 and 29). The full treatment is in CS 6030 Data Warehousing: cloud warehouses in sessions 1 and 8; dimensional design and slowly changing dimensions in sessions 4 and 5; ELT with dbt in session 6; ETL, change data capture, orchestration and data quality in session 9; lakehouse in session 13; streaming in session 14. The decks say so on their first and last slides, and do not repeat that material.
 
 They are built by `tools/build_overview_decks.py` in the style of the short MongoDB deck, and their web slides by `tools/add_overview_web.py` (it uses the course converter in DBMS-teaching-materials). Edit the text in `build_overview_decks.py` and run both again.
+
+## Labs
+
+The DBMS labs publish here with the slides, so they stay online when the fall repositories are archived (`tools/import_labs.py`, 2026-12-24):
+- `labs/`: the DBMS-F26 lab pages (11 semester labs and the practice labs) at the same paths as on DBMS-F26, with `labs/index.html` listing them, and the two help pages in `docs/`.
+- `sql-labs/`: the DBMS-SQL-Labs site and its `.sql` files.
+- Slide links to DBMS-F26 labs, DBMS-SQL-Labs pages and its raw `.sql` files now point here.
+- Answer keys are not published: collapsible "Solution" and "answers" blocks became a short note (F26: 16 blocks in 4 labs; SQL labs: 20 blocks in 5 labs), and `sql/drivers_sol.sql`, the old lab backups, reports and build scripts were not copied.
+

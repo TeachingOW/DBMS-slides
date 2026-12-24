@@ -22,11 +22,11 @@
      "title": "Data independence"
     },
     {
-     "number": 24,
+     "number": 25,
      "title": "Transactions"
     },
     {
-     "number": 28,
+     "number": 29,
      "title": "Summary of DBMS"
     }
    ]
@@ -200,51 +200,51 @@
      "title": "Choose an entity when the event has identity"
     },
     {
-     "number": 102,
+     "number": 106,
      "title": "E/R Summary"
     },
     {
-     "number": 123,
+     "number": 127,
      "title": "ER-to-Relational Mapping Algorithm"
     },
     {
-     "number": 133,
+     "number": 137,
      "title": "Mapping Summary"
     },
     {
-     "number": 139,
+     "number": 143,
      "title": "Mapping decisions you should make automatically"
     },
     {
-     "number": 153,
+     "number": 157,
      "title": "IsA Review"
     },
     {
-     "number": 161,
+     "number": 165,
      "title": "Participation Constraints: Partial v. Total"
     },
     {
-     "number": 164,
+     "number": 168,
      "title": "Referential Integrity Constraints"
     },
     {
-     "number": 167,
+     "number": 171,
      "title": "Strong and Weak Entities"
     },
     {
-     "number": 173,
+     "number": 179,
      "title": "Weak entities borrow identity - not just existence"
     },
     {
-     "number": 183,
+     "number": 191,
      "title": "Mapping EER Model Constructs to Relations"
     },
     {
-     "number": 184,
+     "number": 192,
      "title": "Mapping of Specialization or Generalization"
     },
     {
-     "number": 191,
+     "number": 199,
      "title": "Chen Notation (Summary)"
     }
    ]
@@ -595,43 +595,43 @@
      "title": "High-level Categories of Index Types"
     },
     {
-     "number": 41,
+     "number": 42,
      "title": "B+ Tree Basics"
     },
     {
-     "number": 47,
+     "number": 48,
      "title": "B+ Tree: High Fanout = Smaller & Lower IO"
     },
     {
-     "number": 51,
+     "number": 52,
      "title": "Simple Cost Model for Search"
     },
     {
-     "number": 53,
+     "number": 54,
      "title": "Clustered Indexes"
     },
     {
-     "number": 55,
+     "number": 56,
      "title": "Clustered vs. Unclustered Index"
     },
     {
-     "number": 56,
+     "number": 57,
      "title": "Summary"
     },
     {
-     "number": 70,
+     "number": 71,
      "title": "Recap: External Merge Algorithm"
     },
     {
-     "number": 81,
+     "number": 82,
      "title": "Calculating IO Cost"
     },
     {
-     "number": 91,
+     "number": 92,
      "title": "Using B+1 buffer pages to reduce # of passes"
     },
     {
-     "number": 104,
+     "number": 105,
      "title": "Summary"
     }
    ]
@@ -721,27 +721,27 @@
      "title": "Optimizing RA Plan"
     },
     {
-     "number": 26,
+     "number": 27,
      "title": "Index Selection"
     },
     {
-     "number": 29,
+     "number": 30,
      "title": "Simple Heuristic"
     },
     {
-     "number": 31,
+     "number": 32,
      "title": "Ex: Clustered vs. Unclustered"
     },
     {
-     "number": 34,
+     "number": 35,
      "title": "IO Cost Estimation via Histograms"
     },
     {
-     "number": 38,
+     "number": 39,
      "title": "Fundamental Tradeoffs"
     },
     {
-     "number": 46,
+     "number": 48,
      "title": "Course Summary"
     }
    ]

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Remove the Stanford CS145 activity slides and activity lines (Jupyter notebooks that
-this course does not use), from the PowerPoint decks and the web slides together.
+"""Remove the Stanford CS145 activity slides and lines that have no matching activity in this
+course (Jupyter notebooks and a Stanford project hint), from the PowerPoint decks and the web
+slides together. Activities that do match a course lab are kept: see tools/link_activities.py.
 
 Usage (from the repository root): python3 tools/remove_activity.py
 Then rerun tools/render_reference.py for the decks it lists, to refresh the
@@ -21,23 +22,16 @@ NS = {"a": "http://schemas.openxmlformats.org/drawingml/2006/main",
       "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
       "p14": "http://schemas.microsoft.com/office/powerpoint/2010/main"}
 
+# Only what has no matching activity in this course is removed; the other activity slides and
+# lines are kept and pointed at the course's own labs by tools/link_activities.py.
 # deck json name -> (pptx, slide numbers to remove)
 REMOVE_SLIDES = {
-    "lecture-01-introduction": ("01_Introduction.pptx", [19]),            # Activity-1-2.ipynb
-    "lecture-03-er-modeling": ("03_ER_Modeling.pptx", [78, 79, 95, 96, 172, 173, 180, 181]),  # ACTIVITY title slides
-    "lecture-10-storage-and-indexes": ("10_Storage_and_Indexes.pptx", [32, 33]),  # Activity-13.ipynb, project 2 trigger-activity hint
-    "lecture-12-query-optimization": ("12_Query_Optimization.pptx", [24, 46]),    # Activity-17-1/2.ipynb
+    "lecture-10-storage-and-indexes": ("10_Storage_and_Indexes.pptx", [33]),  # hint about the Stanford project 2 trigger activity
 }
 # deck json name -> (pptx, [(slide number, exact line text)]) lines to delete; a text box left empty is removed
 REMOVE_LINES = {
-    "lecture-01-introduction": ("01_Introduction.pptx", [(9, "ACTIVITY: Jupyter + SQL")]),
-    "lecture-02-sql": ("02_SQL.pptx", [(205, "See bonus activity on website!"), (207, "See bonus activity on website!"), (209, "See bonus activity on website!")]),
-    "lecture-04-relational-algebra": ("04_Relational_Algebra.pptx", [(3, "ACTIVITY: From SQL to RA & Back")]),
-    "lecture-05-normalization": ("05_Normalization.pptx", [(5, "We have a notebook implementing all algorithms!"), (5, "We’ll play with it in the activities!"),
-                                                            (50, "ACTIVITY: Compute the closures"), (111, "ACTIVITY:  The key or a key?")]),
-    "lecture-10-storage-and-indexes": ("10_Storage_and_Indexes.pptx", [(19, "ACTIVITY: Creating indexes"), (106, "See notebook for more fun! (Learn about sequential flooding)")]),
-    "lecture-12-query-optimization": ("12_Query_Optimization.pptx", [(5, "ACTIVITY: RA Plan Optimization"), (26, "ACTIVITY")]),
-    "lecture-15-review": ("15_Review.pptx", [(49, "Also see Lecture-5.ipynb!!!")]),
+    "lecture-05-normalization": ("05_Normalization.pptx", [(5, "We have a notebook implementing all algorithms!")]),
+    "lecture-10-storage-and-indexes": ("10_Storage_and_Indexes.pptx", [(106, "See notebook for more fun! (Learn about sequential flooding)")]),
 }
 # exercise slides that stay: retitle their "(continued)" titles
 RETITLE = {"lecture-03-er-modeling": ("ACTIVITY: E/R Diagrams (continued)", "E/R exercise: players, teams and games")}
@@ -159,7 +153,6 @@ def fix_json(name, lines, drop, retitle):
     for i, slide in enumerate(kept, 1):
         old_numbers[slide["number"]] = i
         slide["number"] = i
-        slide["source_part"] = "ppt/slides/slide{}.xml".format(i)
         for block in slide["content"]:
             if block.get("name") == NUMBER_SHAPE or block.get("placeholder") == "sldNum":
                 text = "{} / {}".format(i, total) if block.get("name") == NUMBER_SHAPE else str(i)

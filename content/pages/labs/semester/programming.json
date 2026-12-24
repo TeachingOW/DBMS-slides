@@ -1,0 +1,187 @@
+{
+ "schemaVersion": 1,
+ "title": "Stored programs and transactional audit lab · DBMS-F26",
+ "bodyAttributes": {},
+ "nodes": [
+  {
+   "tag": "nav",
+   "children": [
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "../index.html",
+      "class": "materials-link"
+     },
+     "children": [
+      "Student materials"
+     ]
+    },
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "../index.html"
+     },
+     "children": [
+      "32-meeting plan"
+     ]
+    },
+    " · ",
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "../../lectures/library/index.html"
+     },
+     "children": [
+      "Existing lecture library"
+     ]
+    },
+    " · ",
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "../index.html"
+     },
+     "children": [
+      "Course resources"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "main",
+   "children": [
+    {
+     "tag": "h1",
+     "children": [
+      "Stored programs and transactional audit lab"
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "children": [
+      "Meetings 17–18. The original stored-program slides include MySQL examples. This supplement deliberately uses PostgreSQL PL/pgSQL to match the repository’s runnable database. Do not mix DELIMITER or MySQL handler syntax into these scripts."
+     ]
+    },
+    "\n",
+    {
+     "tag": "h2",
+     "children": [
+      "Meeting 17: transfer function"
+     ]
+    },
+    {
+     "tag": "p",
+     "children": [
+      "Implement your own function from the requirements below. Instructor reference solutions are distributed separately. Required signature: ",
+      {
+       "tag": "code",
+       "children": [
+        "course32.transfer(from_id integer,to_id integer,amount numeric)"
+       ]
+      },
+      ". It must reject nonpositive amounts, identical accounts, absent accounts, and insufficient funds; lock accounts in ascending ID order; debit and credit in the caller’s transaction."
+     ]
+    },
+    {
+     "tag": "ol",
+     "children": [
+      {
+       "tag": "li",
+       "children": [
+        "Write the input-validation branches and explain why NULL must be handled explicitly."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Implement locking and updates. Explain why checking balance outside the transaction is unsafe."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "From balances 100/100 transfer 25 from 1 to 2. Expect 75/125."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Try 999, a negative amount, the same account twice, and an absent recipient in separate transactions. Roll back each failed transaction and verify balances unchanged."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Call a successful transfer inside BEGIN, inspect balances, then ROLLBACK. Explain why a function should not independently commit the caller’s unit of work."
+       ]
+      }
+     ]
+    },
+    "\n",
+    {
+     "tag": "h2",
+     "children": [
+      "Meeting 18: audit trigger"
+     ]
+    },
+    {
+     "tag": "ol",
+     "children": [
+      {
+       "tag": "li",
+       "children": [
+        "Design an audit row containing account ID, old/new balance, and timestamp. Implement and install your own AFTER UPDATE trigger."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Perform one committed transfer. Expect two audit rows, one per account update."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Attempt a transfer then ROLLBACK. Verify no persistent balance change or additional audit row from that transaction."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Choose mechanisms for nonnegative balance, existing recipient, unique email, seat capacity across rows, and logging every successful balance update. Explain why the audit trigger is different from a CHECK."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Discuss the limits: ordinary transactional audit rows roll back with the transaction and are not a tamper-proof compliance log."
+       ]
+      }
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "children": [
+      {
+       "tag": "strong",
+       "children": [
+        "Submit:"
+       ]
+      },
+      " function/trigger SQL, a six-case test matrix, and observed persistent state. ",
+      {
+       "tag": "strong",
+       "children": [
+        "Stretch:"
+       ]
+      },
+      " add a transaction reference and describe an idempotency design for retrying requests."
+     ]
+    },
+    "\n"
+   ]
+  }
+ ]
+}

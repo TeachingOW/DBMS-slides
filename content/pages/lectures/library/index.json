@@ -54,6 +54,16 @@
         "MongoDB lab presentation"
        ]
       },
+      "\n    ",
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "../../labs/index.html"
+       },
+       "children": [
+        "Labs"
+       ]
+      },
       "\n  "
      ]
     },

@@ -1,0 +1,371 @@
+{
+ "schemaVersion": 1,
+ "title": "Project milestones and cumulative exercises · DBMS-F26",
+ "bodyAttributes": {},
+ "nodes": [
+  {
+   "tag": "nav",
+   "children": [
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "../index.html",
+      "class": "materials-link"
+     },
+     "children": [
+      "Student materials"
+     ]
+    },
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "../index.html"
+     },
+     "children": [
+      "32-meeting plan"
+     ]
+    },
+    " · ",
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "../../lectures/library/index.html"
+     },
+     "children": [
+      "Existing lecture library"
+     ]
+    },
+    " · ",
+    {
+     "tag": "a",
+     "attrs": {
+      "href": "../index.html"
+     },
+     "children": [
+      "Course resources"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "main",
+   "children": [
+    {
+     "tag": "h1",
+     "children": [
+      "Project milestones and cumulative exercises"
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "children": [
+      "Meetings 15, 16, 31, and 32. Keep the instructor’s existing grading policy. The rubric below is a feedback rubric within each existing project component, not a new course-weight scheme."
+     ]
+    },
+    "\n",
+    {
+     "tag": "div",
+     "attrs": {
+      "class": "note"
+     },
+     "children": [
+      {
+       "tag": "strong",
+       "children": [
+        "Existing course project:"
+       ]
+      },
+      " Use the instructor-assigned project as the primary project. These milestones and generic exercises supplement that assignment; they do not replace its rubric or add a second required project. Where it already supplies an equivalent design, SQL, or concurrency task, submit that evidence once. Follow the assigned project’s database dialect rather than mixing it with the PostgreSQL practice fixture."
+     ]
+    },
+    {
+     "tag": "h2",
+     "children": [
+      "Milestones"
+     ]
+    },
+    {
+     "tag": "ul",
+     "children": [
+      {
+       "tag": "li",
+       "children": [
+        "Meeting 4: scenario, requirements, ER model, and scope."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Meeting 12: normalized schema, constraints, seed data, and dependency argument."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Meeting 15: query portfolio workshop."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Meeting 16: midterm project due and feedback."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Meeting 28: working database application and failure tests."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Meeting 31: performance and restore evidence."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Meeting 32: final demonstration and submission."
+       ]
+      }
+     ]
+    },
+    "\n",
+    {
+     "tag": "h2",
+     "children": [
+      "Meeting 15: midterm portfolio"
+     ]
+    },
+    {
+     "tag": "p",
+     "children": [
+      "10 minutes triage, 15 worked edge case, 60 implementation/peer review, 15 reporting. Submit at least ten purposeful queries: two multi-table joins including an outer join; two grouped reports; an anti-join; a correlated query; a set operation; a window query; a recursive query on a meaningful hierarchy; and one business-specific report. Use a separate supplied hierarchy if recursion is unnatural for the project. Include expected results and tests for empty groups, ties, NULLs, and duplicate-producing joins."
+     ]
+    },
+    "\n",
+    {
+     "tag": "h2",
+     "children": [
+      "Meeting 16: defense and individual debugging"
+     ]
+    },
+    {
+     "tag": "p",
+     "children": [
+      "10-minute quiz/retrieval, 15-minute common-error discussion, 60-minute rotating project defenses, 15-minute revision plans. Use six 10-minute stations/slots or parallel peer review; larger cohorts use recorded demonstrations plus individual questions."
+     ]
+    },
+    {
+     "tag": "p",
+     "children": [
+      {
+       "tag": "strong",
+       "children": [
+        "Debug this report:"
+       ]
+      },
+      " an event LEFT JOINs bookings, filters paid=true in WHERE, groups by title only, and uses COUNT(*). Identify the correctness problems and repair them using the shared fixture. Expected paid counts are SQL 2, Design 1, Data 1, Graph 0. Explain how two events with the same title change the grouping requirement."
+     ]
+    },
+    "\n",
+    {
+     "tag": "h2",
+     "children": [
+      "Meeting 31: integration clinic"
+     ]
+    },
+    {
+     "tag": "ol",
+     "children": [
+      {
+       "tag": "li",
+       "children": [
+        "Fresh setup: a peer can recreate the schema and data from your instructions."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Correctness: keys and constraints reject invalid state; query outputs match fixtures."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Atomicity: a forced error leaves no partial update."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Concurrency: two competing requests preserve a stated invariant."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Security: user values are bound; the runtime role has only required privileges; credentials are absent from source."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Performance: one measured plan/index comparison includes row counts and interpretation."
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        "Recovery: restore into a new database and compare both counts and business totals."
+       ]
+      }
+     ]
+    },
+    "\n",
+    {
+     "tag": "h2",
+     "children": [
+      "Meeting 32: demonstrations and cumulative synthesis"
+     ]
+    },
+    {
+     "tag": "p",
+     "children": [
+      "10 retrieval, 15 setup/rubric, 60 demonstrations or rotating stations, 15 individual reflection. Students waiting for a demo solve: (1) an FD/key proof; (2) a NULL/outer-join counterexample; (3) an index choice with workload assumptions; (4) a two-transaction conflict graph; (5) a crash-versus-backup distinction. Use the corresponding workbook inputs rather than undefined schemas."
+     ]
+    },
+    "\n",
+    {
+     "tag": "h2",
+     "children": [
+      "Feedback rubric"
+     ]
+    },
+    {
+     "tag": "table",
+     "children": [
+      {
+       "tag": "tbody",
+       "children": [
+        {
+         "tag": "tr",
+         "children": [
+          {
+           "tag": "th",
+           "children": [
+            "Dimension"
+           ]
+          },
+          {
+           "tag": "th",
+           "children": [
+            "Points within project feedback"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "tr",
+         "children": [
+          {
+           "tag": "td",
+           "children": [
+            "Schema and integrity"
+           ]
+          },
+          {
+           "tag": "td",
+           "children": [
+            "20"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "tr",
+         "children": [
+          {
+           "tag": "td",
+           "children": [
+            "Queries and edge-case correctness"
+           ]
+          },
+          {
+           "tag": "td",
+           "children": [
+            "25"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "tr",
+         "children": [
+          {
+           "tag": "td",
+           "children": [
+            "Transactions and application behavior (midterm: query/design reasoning)"
+           ]
+          },
+          {
+           "tag": "td",
+           "children": [
+            "20"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "tr",
+         "children": [
+          {
+           "tag": "td",
+           "children": [
+            "Reproducible tests and evidence"
+           ]
+          },
+          {
+           "tag": "td",
+           "children": [
+            "20"
+           ]
+          }
+         ]
+        },
+        {
+         "tag": "tr",
+         "children": [
+          {
+           "tag": "td",
+           "children": [
+            "Explanation and documentation"
+           ]
+          },
+          {
+           "tag": "td",
+           "children": [
+            "15"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "\n",
+    {
+     "tag": "p",
+     "children": [
+      "If a separately scheduled final examination is required, keep that outside these 32 teaching meetings or explicitly replace meeting 32; do not silently count the same time twice."
+     ]
+    },
+    "\n"
+   ]
+  },
+  "\n"
+ ]
+}

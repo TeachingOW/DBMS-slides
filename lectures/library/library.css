@@ -37,10 +37,16 @@ figure img { display: block; width: auto; max-width: 100%; height: auto; max-hei
 .json-text[data-fit="shrink"] { overflow: hidden; }
 .json-text p { margin: 0; flex: none; }
 .json-bullet { display: inline-block; text-indent: 0; white-space: nowrap; }
-.json-object table { width: 100%; height: 100%; border-collapse: collapse; table-layout: fixed; font-size: 1.15cqw; }
-.json-object th, .json-object td { padding: .22cqw .35cqw; border: .08cqw solid #4a5b50; overflow: hidden; }
-.json-object th { color: white; background: var(--course-green); }
-.json-object td { background: white; }
+.json-link { text-decoration: underline; pointer-events: auto; }
+.json-line { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.json-object table { width: 100%; height: 100%; border-collapse: collapse; table-layout: fixed; }
+.json-table.plain table { font-size: 1.15cqw; }
+.json-table.plain th, .json-table.plain td { padding: .22cqw .35cqw; border: .08cqw solid #4a5b50; overflow: hidden; }
+.json-table.plain th { color: white; background: var(--course-green); }
+.json-table.plain td { background: white; }
+.json-table.styled { overflow: visible; }
+.json-table.styled td { overflow: hidden; box-sizing: border-box; }
+.json-table.styled td p { margin: 0; }
 [data-slide][hidden], .json-slide-view[hidden] { display: none; }
 figcaption { padding: .6rem 0; color: #4a5b50; }
 details { padding: .65rem 0; border-top: 1px solid #b6c1b7; }

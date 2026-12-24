@@ -1,0 +1,420 @@
+{
+ "schemaVersion": 1,
+ "title": "Database labs",
+ "bodyAttributes": {},
+ "nodes": [
+  {
+   "tag": "main",
+   "attrs": {
+    "class": "catalog"
+   },
+   "children": [
+    {
+     "tag": "nav",
+     "attrs": {
+      "aria-label": "Course navigation"
+     },
+     "children": [
+      {
+       "tag": "a",
+       "attrs": {
+        "href": "../lectures/library/index.html"
+       },
+       "children": [
+        "All lectures"
+       ]
+      },
+      " ",
+      {
+       "tag": "strong",
+       "children": [
+        "Labs"
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "h1",
+     "children": [
+      "Database labs"
+     ]
+    },
+    {
+     "tag": "p",
+     "children": [
+      "Labs for CS 4550 Database Management Systems. Setup scripts are linked from each lab."
+     ]
+    },
+    {
+     "tag": "h2",
+     "children": [
+      "Semester labs (one per meeting group)"
+     ]
+    },
+    {
+     "tag": "ul",
+     "children": [
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/analytics.html"
+         },
+         "children": [
+          "Windows and recursive queries lab"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/application.html"
+         },
+         "children": [
+          "Database application and secure booking lab"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/concurrency.html"
+         },
+         "children": [
+          "Atomicity, recovery reasoning, and two-session concurrency"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/design.html"
+         },
+         "children": [
+          "ER design, dependencies, and decomposition studio"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/foundations.html"
+         },
+         "children": [
+          "Foundations and reproducible SQL"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/models.html"
+         },
+         "children": [
+          "Document models and distributed-system decisions"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/operations.html"
+         },
+         "children": [
+          "Restore verification and least-privilege exercise"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/performance.html"
+         },
+         "children": [
+          "Storage, indexes, joins, and optimizer laboratory"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/programming.html"
+         },
+         "children": [
+          "Stored programs and transactional audit lab"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/project.html"
+         },
+         "children": [
+          "Project milestones and cumulative exercises"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "semester/query-reasoning.html"
+         },
+         "children": [
+          "Query reasoning and relational algebra workbook"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "h2",
+     "children": [
+      "Practice labs"
+     ]
+    },
+    {
+     "tag": "ul",
+     "children": [
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "aggregation/aggregation-grouping.html"
+         },
+         "children": [
+          "Lab 3: Aggregate Functions and GROUP BY"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "foundations/data-types-use-cases.html"
+         },
+         "children": [
+          "Choosing SQL Data Types from Use Cases"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "foundations/foundations-lab.html"
+         },
+         "children": [
+          "Lab 1: Database Creation and Basic SQL Operations"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "foundations/inclass-exercise.html"
+         },
+         "children": [
+          "In-Class Exercise (from UMM)"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "joins-foreign-keys/foreign-keys.html"
+         },
+         "children": [
+          "Lab 3: Foreign Keys and Referential Integrity"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "joins-foreign-keys/joins-part1.html"
+         },
+         "children": [
+          "Lab 2: JOINs and Multi-Table Queries"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "joins-foreign-keys/multi-tables.html"
+         },
+         "children": [
+          "Another Example"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "nosql/mongodb.html"
+         },
+         "children": [
+          "MongoDB Lab"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "quick-start/quick-start-guide.html"
+         },
+         "children": [
+          "SQL Quick Start + HTML Labs"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "set-nested/set-nested-queries.html"
+         },
+         "children": [
+          "Lab 4: Set Operations and Advanced Queries"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "single-table/single-table-queries.html"
+         },
+         "children": [
+          "Labs 2-4: Advanced SQL Queries - Overview"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "h2",
+     "children": [
+      "SQL labs"
+     ]
+    },
+    {
+     "tag": "ul",
+     "children": [
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "../sql-labs/labs.html"
+         },
+         "children": [
+          "SQL labs site (older labs and their .sql files)"
+         ]
+        }
+       ]
+      },
+      {
+       "tag": "li",
+       "children": [
+        {
+         "tag": "a",
+         "attrs": {
+          "href": "../sql-labs/exercises/PRACTICE_EXERCISES.html"
+         },
+         "children": [
+          "SQL practice exercises"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
