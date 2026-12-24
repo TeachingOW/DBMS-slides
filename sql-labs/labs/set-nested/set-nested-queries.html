@@ -355,36 +355,7 @@ AND  p2.factory_loc = 'China';
 </div>
 Find students who are taking all courses taken by student 40
 
-    <summary>Solution</summary>
-<details>
-    
-
-
-<div class="code-block-wrapper">
-  <pre><code class="language-sql">
-SELECT DISTINCT NAME FROM STUDENT S WHERE major='cs’ AND NOT EXISTS
- (SELECT * FROM ENROLLED E2 WHERE SID=40 AND CID NOT IN (SELECT CID
- FROM ENROLLED E WHERE E.SID=S.SID) )
-</code></pre>
-  <button class="copy-button" onclick="copyCode(this)" title="Copy code">
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M4 2h8a2 2 0 0 1 2 2v8M4 2a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-  </button>
-</div>
-    
-<div class="code-block-wrapper">
-  <pre><code class="language-sql">  SELECT DISTINCT NAME FROM STUDENT S WHERE major=‘cs’ AND  NOT EXISTS
-     (SELECT * FROM ENROLLED E2  WHERE SID=40 AND NOT EXISTS ( SELECT *
-     FROM ENROLLED E WHERE E.SID=S.SID AND E2.CID=E.CID) )
-</code></pre>
-  <button class="copy-button" onclick="copyCode(this)" title="Copy code">
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M4 2h8a2 2 0 0 1 2 2v8M4 2a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-  </button>
-</div>
-</details>
+    <p class="solution-note"><em>The solution is not published here; your instructor shares it after the lab.</em></p>
 
 <h2>🎯 Additional Practice Examples</h2>
 

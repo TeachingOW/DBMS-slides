@@ -55,7 +55,23 @@ def strip_json_solutions(node, removed):
         if summary is not None and SOLUTION.search(text_of(summary)):
             removed.append(text_of(summary).strip())
             return {"tag": "p", "attrs": {"class": "solution-note"}, "children": [HIDDEN_NOTE]}
-    node["children"] = [strip_json_solutions(c, removed) for c in node.get("children", [])]
+    children, skip_next = [], False
+    kids = node.get("children", [])
+    for i, child in enumerate(kids):
+        if skip_next:
+            if isinstance(child, str) and not child.strip():
+                continue
+            skip_next = False
+            if isinstance(child, dict) and child.get("tag") == "details":
+                continue
+        # A stray <summary>Solution</summary> placed just before its <details>.
+        if isinstance(child, dict) and child.get("tag") == "summary" and SOLUTION.search(text_of(child)):
+            removed.append(text_of(child).strip())
+            children.append({"tag": "p", "attrs": {"class": "solution-note"}, "children": [HIDDEN_NOTE]})
+            skip_next = True
+            continue
+        children.append(strip_json_solutions(child, removed))
+    node["children"] = children
     for key in ("href", "src"):
         value = (node.get("attrs") or {}).get(key)
         if value in F26_PAGE_LINKS:
@@ -72,7 +88,10 @@ def strip_html_solutions(html, removed):
             removed.append(re.sub(r"<[^>]+>", "", match.group(1)).strip())
             return f'<p class="solution-note"><em>{HIDDEN_NOTE}</em></p>'
         return match.group(0)
-    return DETAILS.sub(swap, html)
+    html = DETAILS.sub(swap, html)
+    # A stray <summary>Solution</summary> placed just before its <details>.
+    stray = re.compile(r"<summary\b[^>]*>([^<]*)</summary>\s*<details\b[^>]*>.*?</details>", re.S | re.I)
+    return stray.sub(lambda m: swap(m) if SOLUTION.search(m.group(1)) else m.group(0), html)
 
 
 def import_f26(src):
@@ -86,7 +105,7 @@ def import_f26(src):
             continue
         page = json.loads((src / config["document"]).read_text(encoding="utf-8"))
         removed = []
-        page["nodes"] = [strip_json_solutions(n, removed) for n in page.get("nodes", [])]
+        page["nodes"] = strip_json_solutions({"tag": "root", "children": page.get("nodes", [])}, removed)["children"]
         page["title"] = page.get("title", "").replace("DBMS Fall 2026", "DBMS labs")
         target = ROOT / config["document"]
         target.parent.mkdir(parents=True, exist_ok=True)

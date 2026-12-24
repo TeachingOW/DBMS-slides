@@ -102,5 +102,5 @@ The DBMS labs publish here with the slides, so they stay online when the fall re
 - `labs/`: the DBMS-F26 lab pages (11 semester labs and the practice labs) at the same paths as on DBMS-F26, with `labs/index.html` listing them, and the two help pages in `docs/`.
 - `sql-labs/`: the DBMS-SQL-Labs site and its `.sql` files.
 - Slide links to DBMS-F26 labs, DBMS-SQL-Labs pages and its raw `.sql` files now point here.
-- Answer keys are not published: collapsible "Solution" and "answers" blocks became a short note (F26: 16 blocks in 4 labs; SQL labs: 20 blocks in 5 labs), and `sql/drivers_sol.sql`, the old lab backups, reports and build scripts were not copied.
+- Answer keys are not published: collapsible "Solution" and "answers" blocks became a short note (F26: 17 blocks in 5 labs; SQL labs: 21 blocks in 6 labs), and `sql/drivers_sol.sql`, the old lab backups, reports and build scripts were not copied.
 
