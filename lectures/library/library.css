@@ -64,8 +64,8 @@ details { padding: .65rem 0; border-top: 1px solid #b6c1b7; }
 summary { cursor: pointer; }
 .transcript { white-space: pre-wrap; }
 [data-links] { overflow-wrap: anywhere; }
-/* Questions about a slide: a panel over the right side of the slide, in the page and in full screen. */
-.qa-panel { position: absolute; top: 0; right: 0; bottom: 0; z-index: 5; width: min(26rem, 46%); display: flex; flex-direction: column; gap: .5rem; box-sizing: border-box; padding: .75rem; background: #fbfcfa; color: #18261f; border-left: 3px solid var(--course-green); box-shadow: -4px 0 18px rgb(0 0 0 / .18); font: 400 .95rem/1.4 system-ui, sans-serif; }
+/* Questions about a slide: a drawer on the right of the window, and inside the slide stage in full screen. */
+.qa-panel { position: fixed; top: 0; right: 0; bottom: 0; z-index: 900; width: min(26rem, 92vw); display: flex; flex-direction: column; gap: .5rem; box-sizing: border-box; padding: .75rem; background: #fbfcfa; color: #18261f; border-left: 3px solid var(--course-green); box-shadow: -4px 0 18px rgb(0 0 0 / .18); font: 400 .95rem/1.4 system-ui, sans-serif; }
 .qa-panel[hidden] { display: none; }
 .qa-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
 .qa-head strong { font-size: 1rem; }
@@ -80,9 +80,9 @@ summary { cursor: pointer; }
 .qa-pending { color: #4a5a51; font-style: italic; }
 .qa-error { border-color: #c98b8b; background: #fff3f3; }
 .qa-who { display: block; font-size: .78rem; font-weight: 600; color: #4a5a51; text-transform: uppercase; letter-spacing: .03em; }
-.qa-form { display: flex; flex-direction: column; gap: .35rem; }
+.qa-panel .qa-form { display: flex; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: .35rem; }
 .qa-label { font-weight: 600; font-size: .85rem; }
-.qa-form textarea { font: inherit; padding: .45rem; border: 1px solid #809388; border-radius: .3rem; resize: vertical; min-height: 3.5rem; }
+.qa-form textarea { box-sizing: border-box; width: 100%; font: inherit; padding: .45rem; border: 1px solid #809388; border-radius: .3rem; resize: vertical; min-height: 3.5rem; }
 .qa-actions { display: flex; align-items: center; gap: .6rem; }
 .qa-hint { font-size: .78rem; color: #4a5a51; }
-.slide-stage.is-full .qa-panel { top: 3rem; bottom: .75rem; right: .75rem; border-radius: .4rem; cursor: auto; }
+.slide-stage.is-full .qa-panel { position: absolute; top: 3rem; bottom: .75rem; right: .75rem; width: min(26rem, 40%); border-radius: .4rem; cursor: auto; }
