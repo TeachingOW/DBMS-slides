@@ -7,7 +7,7 @@ Goals:
 1. Fix the existing decks (audit below).
 2. Keep the SQL deck whole and teach it in at most three meetings (done: three PowerPoint sections).
 3. Add two new lectures: cloud databases and ETL.
-4. Mark the important slides without removing any (done: 232 key slides, see below).
+4. Mark the important slides without removing any (done: 242 key slides, see below).
 5. Publish student versions through the pipeline in DBMS-teaching-materials (`docs/deck-pipeline.md`), which turns a reviewed deck into the JSON slides on the student site. This repository holds decks and their web slides only; no solutions or exams.
 
 ## Decks
@@ -20,9 +20,9 @@ Goals:
 | 04_Relational_Algebra.pptx | 7-8 | 98 | 28 | 0 | 2 / 0 |
 | 05_Normalization.pptx | 9-10 | 195 | 4 | 10 | 0 / 0 |
 | 06_Window_Functions.pptx | 11 | 150 | 88 | 1 | 101 / 87 |
-| 07_Recursive_SQL.pptx | 12 | 15 | 1 | 0 | 1 / 0 |
-| 08_Stored_Programs.pptx | 15, 25 | 59 | 8 | 2 | 23 / 0 |
-| 09_Triggers.pptx | 16, 26 | 40 | 4 | 0 | 4 / 0 |
+| 07_Recursive_SQL.pptx | 12 | 23 | 1 | 0 | 1 / 0 |
+| 08_Stored_Programs.pptx | 15, 25 | 68 | 8 | 2 | 23 / 0 |
+| 09_Triggers.pptx | 16, 26 | 49 | 4 | 0 | 4 / 0 |
 | 10_Storage_and_Indexes.pptx | 17-18 | 105 | 1 | 0 | 0 / 0 |
 | 11_Join_Algorithms.pptx | 19 | 89 | 7 | 0 | 2 / 0 |
 | 12_Query_Optimization.pptx | 20 | 47 | 2 | 0 | 2 / 0 |
@@ -30,9 +30,9 @@ Goals:
 | 14_MongoDB.pptx | 27 (short version) | 18 | 18 | 0 | 0 / 0 |
 | 14_MongoDB_Full.pptx | 27, 28 (replication and sharding) | 53 | 12 | 0 | 0 / 0 |
 | 15_Review.pptx | 13, 30 | 107 | 16 | 1 | 2 / 0 |
-| 16_Cloud_Databases.pptx | 28 | 13 | 0 | 0 | 7 / 1 |
-| 17_ETL.pptx | 29 | 13 | 0 | 0 | 5 / 0 |
-Counts are from an automated pass over the PowerPoint files on 2026-12-21 (python-pptx); slide counts updated 2026-12-24 (10 lost one slide). Repeated titles are common because many slides build a diagram step by step, so they are not counted as problems.
+| 16_Cloud_Databases.pptx | 28 | 20 | 0 | 0 | 7 / 1 |
+| 17_ETL.pptx | 29 | 30 | 0 | 0 | 5 / 0 |
+Counts are from an automated pass over the PowerPoint files on 2026-12-21 (python-pptx); slide counts updated 2026-12-24 (10 lost one slide) and 2026-12-25 (07, 08, 09, 16 and 17 gained slides, see "Filling each meeting"). Repeated titles are common because many slides build a diagram step by step, so they are not counted as problems.
 
 ## Web slides (JSON presentations)
 
@@ -75,7 +75,7 @@ Fixes in the "Done" rows were made by `tools/fix_decks.py` (PowerPoint) and `too
 | 03 ER Modeling | 260 slides; the site also carries six variant ER and design decks (`er-v26*`, `db-design*`) | Titles and layout done. Open: merge into one deck for two meetings. Slide 117 still names `erd.sql`, but its link to a personal OneDrive folder was removed; the file is not in any TeachingOW repository, so it needs to be added here before the slide links to it again |
 | 05 Normalization | 195 slides, shapes off the slide | Layout done. Open: trim to two meetings |
 | 06 Window Functions | PostgreSQL syntax in a MySQL deck; 88 slides without a title; links to MySQL 8.0 docs | Done: `::numeric` casts became `ROUND(...)`, `SERIAL` became `INT AUTO_INCREMENT PRIMARY KEY`, curly quotes in the `emp` setup became straight quotes, the GROUPS frame mode (not in MySQL) is noted as missing, the PostgreSQL docs link points to MySQL 8.4, "MySQL 8.0+" reads "MySQL 8.4", and the stray "N / 85" page numbers from the source deck were removed. The query output is still in the psql table layout. The credit to Bruce Momjian's "Postgres Window Magic" stays, as its licence requires |
-| 07 Recursive SQL | Only 15 slides; links to `inclass/Lab4`, which no longer exists | Link done (window and recursive lab). Open: add worked hierarchy and graph examples |
+| 07 Recursive SQL | Only 15 slides; links to `inclass/Lab4`, which no longer exists | Done: link (window and recursive lab), and 8 slides of worked series, hierarchy, path and cycle examples added on 2026-12-25 |
 | 08 Stored Programs | Links to MySQL 8.0 docs and mysqltutorial.org | MySQL docs done (8.4). The mysqltutorial.org link was not checked |
 | 13 Transactions | 183 slides across four meetings; loads `inclass/users.sql`, now `sql/users.sql` | Data link done. Open: split by meeting |
 | 01, 02, 03, 04, 05, 10, 12, 15 | Stanford CS145 activity slides and lines pointing to Jupyter notebooks that this course does not use | Done (2026-12-24). Where the course has a matching lab, the activity stays and now names and links it (`tools/link_activities.py`): 01 slides 9 and 19 (Lab 1: database creation and basic SQL); 02 slides 205, 207, 209 and 04 slide 3 (query reasoning lab); 03 slides 78, 79, 95, 96, 172, 173, 180, 181 (ER design studio); 05 slides 5, 50, 111 and 15 slide 49 (design lab, functional dependencies); 10 slides 19 and 32 and 12 slide 26 and 46 (storage, indexes and optimizer lab); 12 slides 5 and 24 (equivalence workshop). Speaker notes name the matching MySQL in-class exercise in DBMS-teaching-materials. With no match, removed (`tools/remove_activity.py`): 10 slide 33 (Stanford project 2 hint), the 05 slide 5 line about a notebook, and the 10 slide 106 line about a notebook; deck 10 renumbered |
@@ -83,18 +83,36 @@ Fixes in the "Done" rows were made by `tools/fix_decks.py` (PowerPoint) and `too
 | 01 Introduction | The site has three introduction decks (`intro`, `lecture1`, `lecture-01-introduction`); `intro` says Spring 2026 | Open: keep one; no term dates |
 | All | Several decks still show the PostgreSQL syntax used by the fall 2026 labs | Open outside the window deck: change graded examples to MySQL 8.4 |
 
-The web viewer (`lectures/library/viewer.js`) lays slides out from the JSON like PowerPoint does: the deck's own slide size, stacking order, indents, spacing, text anchoring, theme colours and transparency, and common shapes, and it sizes the slide to the browser window. Formatting that slides inherit (bullets, default sizes and fonts, shape-style line colours and arrowheads, table styles and cell fills) is read from the PowerPoint files by `tools/enrich_json.py`; run it after any tool that rewrites the web decks. The static pictures behind "Show PowerPoint source image" were re-rendered with LibreOffice (`tools/render_reference.py`) for the slides changed on 2026-12-24; on slides changed earlier they may still show the old text.
+The web viewer (`lectures/library/viewer.js`) lays slides out from the JSON like PowerPoint does: the deck's own slide size, stacking order, indents, spacing, text anchoring, theme colours and transparency, and common shapes, and it sizes the slide to the browser window. Formatting that slides inherit (bullets, default sizes and fonts, shape-style line colours and arrowheads, table styles and cell fills) is read from the PowerPoint files by `tools/enrich_json.py`; run it after any tool that rewrites the web decks. The static pictures behind "Show PowerPoint source image" were re-rendered with LibreOffice (`tools/render_reference.py`) for the slides changed on 2026-12-24, and for all of 07, 08, 09, 16 and 17 on 2026-12-25; on other slides changed earlier they may still show the old text.
 
 ## New lectures
 
 | Deck | Status | What it covers |
 |---|---|---|
-| 16 Cloud Databases | Done (2026-12-22), 13 slides, overview | Managed MySQL services and the shared-responsibility split, backups and point-in-time recovery, read replicas and lag, failover and retrying transactions, storage and compute separation (Aurora), scaling writes, serverless, cost, operational database versus warehouse, choosing a service |
-| 17 ETL and Data Pipelines | Done (2026-12-22), 13 slides, overview | Why move data, ETL versus ELT, incremental extracts with a watermark, staging tables and LOAD DATA, cleaning with SQL, removing duplicates with ROW_NUMBER, idempotent loads with ON DUPLICATE KEY UPDATE, quality checks, a small Connector/Python pipeline, scheduling and change data capture |
+| 16 Cloud Databases | Done (2026-12-22, extended 2026-12-25), 20 slides, overview | Managed MySQL services and the shared-responsibility split, backups and point-in-time recovery, read replicas and lag, failover and retrying transactions, storage and compute separation (Aurora), scaling writes, serverless, cost, operational database versus warehouse, choosing a service; added 2026-12-25: consistency choices, choosing a shard key, two-phase commit (XA), paying per byte scanned, security, watching performance, migrating with mysqldump or replication |
+| 17 ETL and Data Pipelines | Done (2026-12-22, extended 2026-12-25), 30 slides, overview | Why move data, ETL versus ELT, incremental extracts with a watermark, staging tables and LOAD DATA, cleaning with SQL, removing duplicates with ROW_NUMBER, idempotent loads with ON DUPLICATE KEY UPDATE, quality checks, a small Connector/Python pipeline, scheduling and change data capture; added 2026-12-25: OLTP versus analytics, sources and formats, a pipeline in stages, a watermark table, extracting to a file, change data capture from the binary log, keeping rejects, surrogate key lookups, slowly changing dimension type 2, four ways to load, swapping a rebuilt table with RENAME TABLE, a batch log, freshness and volume checks, orchestration (Airflow), backfills and late data, common pitfalls, and a worked example on the course database |
 
 Both decks are short overviews placed after MongoDB (meetings 28 and 29). The full treatment is in CS 6030 Data Warehousing: cloud warehouses in sessions 1 and 8; dimensional design and slowly changing dimensions in sessions 4 and 5; ELT with dbt in session 6; ETL, change data capture, orchestration and data quality in session 9; lakehouse in session 13; streaming in session 14. The decks say so on their first and last slides, and do not repeat that material.
 
-They are built by `tools/build_overview_decks.py` in the style of the short MongoDB deck, and their web slides by `tools/add_overview_web.py` (it uses the course converter in DBMS-teaching-materials). Edit the text in `build_overview_decks.py` and run both again.
+They are built by `tools/build_overview_decks.py` in the style of the short MongoDB deck, and their web slides by `tools/add_overview_web.py` (it uses the course converter in DBMS-teaching-materials). The text is in `build_overview_decks.py` and, for the 2026-12-25 additions, `tools/deck_additions.py`; edit it there and run both again (then `tools/enrich_json.py`).
+
+## Filling each meeting
+
+On 2026-12-25 every deck was checked against the lecture time its meetings give it. The lecture time is the concept and worked-example parts of the in-class plans in DBMS-teaching-materials (`inclass/meetings/`), without the warm-up, exercise and debrief; a meeting is 100 minutes. A slide was counted as about 1.5 minutes, and a build-up or picture-only slide as about 0.5 minutes. No slide was removed.
+
+| Deck | Lecture time | Before | Added | After (about) |
+|---|---|---|---|---|
+| 07 Recursive SQL | 30 min (meeting 12) | 15 slides, about 20 min | 8 slides: generating a series, a hierarchy with depth, carrying the path, stopping at cycles, MySQL's recursion limits, how the database runs it, summary | 32 min |
+| 08 Stored Programs | 45 + 45 min (meetings 15, 25) | 59 slides, about 72 min; nothing for meeting 25's application work | 9 slides: calling the database from Python, connecting with a driver, parameters, transactions, stored procedures, error numbers, connection pools, ORMs, summary | 85 min |
+| 09 Triggers | 30 + 30 min (meetings 16, 26) | 40 slides, about 47 min; nothing for meeting 26's security and failure testing | 9 slides: a threat model, SQL injection, least privilege with roles, triggers and procedures as guards, a test matrix, idempotent refunds, a race for the last slot, summary | 60 min |
+| 16 Cloud Databases | shares meeting 28 with MongoDB replication | 13 slides, about 20 min | 7 slides (see New lectures) | 30 min |
+| 17 ETL | 35 min + worked example (meeting 29) | 13 slides, about 20 min | 17 slides (see New lectures) | 45 min |
+
+Every other deck already fills its time (01 is close: about 36 of 40 minutes). The 07, 08 and 09 additions are new sections at the end of each deck, made by `tools/extend_decks.py` from the text in `tools/deck_additions.py`; it renumbers the footers and adds the web slides. Every new SQL example was run on MySQL 8.0.46.
+
+## Full-screen mode
+
+Each web deck has a "Full screen" button beside the slide controls; F also turns it on and off, and Esc leaves it. In full screen the slide fills the screen at its own shape, Space, Enter, Page Down and the right or down arrow go forward, Page Up, Backspace and the left or up arrow go back, and a click on the left third of the slide goes back, anywhere else forward. The slide number shows in the bottom corner when the mouse moves there. Browsers that block the full-screen request get a full-window view instead.
 
 ## Labs
 

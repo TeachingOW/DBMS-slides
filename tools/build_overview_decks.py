@@ -320,70 +320,88 @@ def key_marker(slide, W, H):
     run.font.color.rgb = RGBColor(0x1D, 0x1D, 0x1D)
 
 
+def template_slides(prs):
+    originals = list(prs.slides)
+    return {"title": originals[0], "code": originals[1], "points": originals[12]}
+
+
+def add_slide(prs, templates, layout, s, topic, n, total, W, H, background=True, title_chars=18):
+    """Add one slide in the overview style to prs, from a template slide of 14_MongoDB.pptx."""
+    src = templates[s["kind"]]
+    slide = prs.slides.add_slide(layout)
+    if background:
+        bg = src.element.find(P + "cSld/" + P + "bg")
+        if bg is not None:
+            slide.element.find(P + "cSld").insert(0, copy.deepcopy(bg))
+    fill_slide(slide, src, s, topic, n, total, W, H, title_chars)
+    return slide
+
+
+def fill_slide(slide, src, s, topic, n, total, W, H, title_chars=18):
+    tree = slide.shapes._spTree
+    for child in list(tree)[2:]:
+        tree.remove(child)
+    for el in list(src.shapes._spTree)[2:]:
+        name = el.find(".//" + P + "cNvPr").get("name", "") if el.find(".//" + P + "cNvPr") is not None else ""
+        if name == "KeySlideMarker":
+            continue
+        c = copy.deepcopy(el)
+        strip_links(c)
+        tree.append(c)
+    shapes = {sh.name: sh for sh in slide.shapes}
+    # The title slide's 63 pt title fits about 18 characters on one line; shrink longer ones.
+    title_size = 6300 if s["kind"] != "title" or len(s["title"]) <= title_chars else max(3200, int(6300 * title_chars / len(s["title"])))
+    set_text(shapes["Title"], s["title"], size=title_size if s["kind"] == "title" else None)
+    set_text(shapes["Lead"], s["lead"])
+    set_text(shapes["Result or takeaway"], s["takeaway"])
+    set_text(shapes["DBMS-F26 topic"], topic)
+    set_text(shapes["DBMS-F26 number"], "%d / %d" % (n, total))
+    if "Slide number" in shapes:
+        set_text(shapes["Slide number"], str(n))
+    # points: the template has three; drop or add rows as needed
+    pts = s["points"]
+    step = shapes["Point 2"].top - shapes["Point 1"].top
+    for i in range(len(pts), 3):
+        for nm in ("Point %d" % (i + 1), "Bullet %d" % (i + 1)):
+            tree.remove(shapes[nm].element)
+    for i in range(3, len(pts)):
+        for nm in ("Point", "Bullet"):
+            el = copy.deepcopy(shapes["%s 3" % nm].element)
+            el.find(".//" + P + "cNvPr").set("name", "%s %d" % (nm, i + 1))
+            tree.append(el)
+    shapes = {sh.name: sh for sh in slide.shapes}
+    for i, text in enumerate(pts):
+        pt = shapes["Point %d" % (i + 1)]
+        bu = shapes["Bullet %d" % (i + 1)]
+        pt.top = shapes["Point 1"].top + step * i
+        bu.top = shapes["Bullet 1"].top + step * i
+        set_text(pt, text)
+    if s["kind"] == "code":
+        set_text(shapes["Example label"], s["label"])
+        longest = max(len(line) for line in s["code"])
+        size = 1575 if longest <= 42 else max(1150, int(1575 * 42 / longest))
+        set_text(shapes["Runnable example"], s["code"], size=size)
+        line_h = H * (size / 1575) * 0.034
+        box = shapes["Runnable example"]
+        box.height = int(H * 0.06 + line_h * len(s["code"]))
+        limit = shapes["Result or takeaway"].top - int(H * 0.02) - box.top
+        if box.height > limit:
+            box.height = limit
+    if s.get("notes"):
+        slide.notes_slide.notes_text_frame.text = s["notes"]
+    if s.get("key"):
+        key_marker(slide, W, H)
+
+
 def build(spec):
     prs = Presentation(TEMPLATE)
     W, H = prs.slide_width, prs.slide_height
     originals = list(prs.slides)
-    templates = {"title": originals[0], "code": originals[1], "points": originals[12]}
+    templates = template_slides(prs)
     blank = templates["code"].slide_layout
     total = len(spec["slides"])
     for n, s in enumerate(spec["slides"], 1):
-        src = templates[s["kind"]]
-        slide = prs.slides.add_slide(blank)
-        bg = src.element.find(P + "cSld/" + P + "bg")
-        if bg is not None:
-            slide.element.find(P + "cSld").insert(0, copy.deepcopy(bg))
-        tree = slide.shapes._spTree
-        for child in list(tree)[2:]:
-            tree.remove(child)
-        for el in list(src.shapes._spTree)[2:]:
-            name = el.find(".//" + P + "cNvPr").get("name", "") if el.find(".//" + P + "cNvPr") is not None else ""
-            if name == "KeySlideMarker":
-                continue
-            c = copy.deepcopy(el)
-            strip_links(c)
-            tree.append(c)
-        shapes = {sh.name: sh for sh in slide.shapes}
-        set_text(shapes["Title"], s["title"])
-        set_text(shapes["Lead"], s["lead"])
-        set_text(shapes["Result or takeaway"], s["takeaway"])
-        set_text(shapes["DBMS-F26 topic"], spec["topic"])
-        set_text(shapes["DBMS-F26 number"], "%d / %d" % (n, total))
-        if "Slide number" in shapes:
-            set_text(shapes["Slide number"], str(n))
-        # points: the template has three; drop or add rows as needed
-        pts = s["points"]
-        step = shapes["Point 2"].top - shapes["Point 1"].top
-        for i in range(len(pts), 3):
-            for nm in ("Point %d" % (i + 1), "Bullet %d" % (i + 1)):
-                tree.remove(shapes[nm].element)
-        for i in range(3, len(pts)):
-            for nm in ("Point", "Bullet"):
-                el = copy.deepcopy(shapes["%s 3" % nm].element)
-                el.find(".//" + P + "cNvPr").set("name", "%s %d" % (nm, i + 1))
-                tree.append(el)
-        shapes = {sh.name: sh for sh in slide.shapes}
-        for i, text in enumerate(pts):
-            pt = shapes["Point %d" % (i + 1)]
-            bu = shapes["Bullet %d" % (i + 1)]
-            pt.top = shapes["Point 1"].top + step * i
-            bu.top = shapes["Bullet 1"].top + step * i
-            set_text(pt, text)
-        if s["kind"] == "code":
-            set_text(shapes["Example label"], s["label"])
-            longest = max(len(line) for line in s["code"])
-            size = 1575 if longest <= 42 else max(1150, int(1575 * 42 / longest))
-            set_text(shapes["Runnable example"], s["code"], size=size)
-            line_h = H * (size / 1575) * 0.034
-            box = shapes["Runnable example"]
-            box.height = int(H * 0.06 + line_h * len(s["code"]))
-            limit = shapes["Result or takeaway"].top - int(H * 0.02) - box.top
-            if box.height > limit:
-                box.height = limit
-        if s.get("notes"):
-            slide.notes_slide.notes_text_frame.text = s["notes"]
-        if s.get("key"):
-            key_marker(slide, W, H)
+        add_slide(prs, templates, blank, s, spec["topic"], n, total, W, H)
     # drop the template's own slides
     ids = prs.slides._sldIdLst
     for sid in list(ids)[:len(originals)]:
@@ -395,6 +413,20 @@ def build(spec):
     return out
 
 
+def with_additions(spec, additions):
+    """Insert the slides of deck_additions.py after the slides they name."""
+    slides = list(spec["slides"])
+    for after, new in additions:
+        at = next(i for i, x in enumerate(slides) if x["title"] == after) + 1
+        slides[at:at] = new
+    return dict(spec, slides=slides)
+
+
 if __name__ == "__main__":
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from deck_additions import CLOUD_ADD, ETL_ADD
+    CLOUD = with_additions(CLOUD, CLOUD_ADD)
+    ETL = with_additions(ETL, ETL_ADD)
     for spec in (CLOUD, ETL):
         print("wrote", build(spec))

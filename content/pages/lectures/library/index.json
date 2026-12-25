@@ -443,7 +443,7 @@
         {
          "tag": "p",
          "children": [
-          "Common table expressions and recursive evaluation."
+          "Common table expressions and recursive evaluation; series, hierarchies, paths, cycles and MySQL limits."
          ]
         },
         "\n      ",
@@ -474,7 +474,7 @@
           {
            "tag": "span",
            "children": [
-            "15 slides"
+            "23 slides"
            ]
           }
          ]
@@ -497,7 +497,7 @@
         {
          "tag": "p",
          "children": [
-          "Variables, control flow, conditions, routines and cursors."
+          "Variables, control flow, conditions, routines and cursors; calling MySQL from Python."
          ]
         },
         "\n      ",
@@ -528,7 +528,7 @@
           {
            "tag": "span",
            "children": [
-            "59 slides"
+            "68 slides"
            ]
           }
          ]
@@ -551,7 +551,7 @@
         {
          "tag": "p",
          "children": [
-          "Events, conditions, actions, granularity and integrity."
+          "Events, conditions, actions, granularity and integrity; securing and testing applications."
          ]
         },
         "\n      ",
@@ -582,7 +582,7 @@
           {
            "tag": "span",
            "children": [
-            "40 slides"
+            "49 slides"
            ]
           }
          ]
@@ -905,7 +905,7 @@
           {
            "tag": "span",
            "children": [
-            "13 slides"
+            "20 slides"
            ]
           }
          ]
@@ -959,7 +959,7 @@
           {
            "tag": "span",
            "children": [
-            "13 slides"
+            "30 slides"
            ]
           }
          ]
@@ -967,6 +967,8 @@
         "\n    "
        ]
       },
+      "\n    ",
+      "\n    ",
       "\n    ",
       "\n    ",
       {

@@ -486,6 +486,14 @@
     {
      "number": 13,
      "title": "Query Execution"
+    },
+    {
+     "number": 17,
+     "title": "Generate a series"
+    },
+    {
+     "number": 18,
+     "title": "Walk a hierarchy with its depth"
     }
    ]
   },
@@ -527,6 +535,14 @@
     {
      "number": 55,
      "title": "Dynamic SQL"
+    },
+    {
+     "number": 61,
+     "title": "Connect with a driver"
+    },
+    {
+     "number": 62,
+     "title": "Always use parameters"
     }
    ]
   },
@@ -564,6 +580,14 @@
     {
      "number": 37,
      "title": "Triggers & Assertions"
+    },
+    {
+     "number": 43,
+     "title": "SQL injection"
+    },
+    {
+     "number": 47,
+     "title": "Make repeats harmless"
     }
    ]
   },
@@ -991,10 +1015,14 @@
     },
     {
      "number": 7,
+     "title": "Consistency choices"
+    },
+    {
+     "number": 8,
      "title": "Separating storage and compute"
     },
     {
-     "number": 11,
+     "number": 15,
      "title": "Operational database or warehouse?"
     }
    ]
@@ -1003,19 +1031,31 @@
    "pptx": "decks/17_ETL.pptx",
    "slides": [
     {
-     "number": 4,
+     "number": 6,
+     "title": "A pipeline in stages"
+    },
+    {
+     "number": 7,
      "title": "Extract: full or incremental"
     },
     {
-     "number": 6,
+     "number": 10,
+     "title": "Change data capture from the binary log"
+    },
+    {
+     "number": 12,
      "title": "Transform with SQL"
     },
     {
-     "number": 8,
+     "number": 17,
      "title": "Load so a rerun is safe"
     },
     {
-     "number": 9,
+     "number": 18,
+     "title": "Four ways to load"
+    },
+    {
+     "number": 21,
      "title": "Data quality checks"
     }
    ]
