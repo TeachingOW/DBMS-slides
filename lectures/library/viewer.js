@@ -380,7 +380,10 @@
   sourceToggle.type = 'button'; sourceToggle.textContent = 'Show PowerPoint source image';
   const fullToggle = document.createElement('button');
   fullToggle.type = 'button'; fullToggle.textContent = 'Full screen'; fullToggle.title = 'Full screen (F). Arrows, Space or a click move between slides; Esc leaves.';
-  document.querySelector('.slide-controls').append(sourceToggle, fullToggle);
+  const askToggle = document.createElement('button');
+  askToggle.type = 'button'; askToggle.textContent = 'Ask a question'; askToggle.title = 'Ask about this slide (Q or ?). Esc closes.';
+  askToggle.setAttribute('aria-expanded', 'false');
+  document.querySelector('.slide-controls').append(sourceToggle, fullToggle, askToggle);
   let current = 1, sourceMode = false;
   number.max = slides.length;
   document.querySelector('[data-total]').textContent = `of ${slides.length}`;
@@ -396,6 +399,137 @@
     }
   }
 
+  // Questions about a slide. A Q&A server answers POST {server}/ask with JSON
+  // {course, deck, slide_number, slide_title, slide_text, question} -> {answer} (markdown).
+  // The server address comes from content/qa.json, or ?server= in the page address.
+  // Only the slide's own content and the student's question are sent.
+  const qa = (() => {
+    const deckUrl = new URL(window.DBMS_PAGE.deckUrl, location.href);
+    const deck = deckUrl.pathname.split('/').pop().replace(/\.json$/, '');
+    const configUrl = new URL('../qa.json', deckUrl);
+    const settings = {server: '', course: '', timeoutSeconds: 60};
+    const ready = fetch(configUrl, {cache: 'no-cache'})
+      .then(r => (r.ok ? r.json() : {})).catch(() => ({}))
+      .then(cfg => {
+        settings.course = String(cfg.course || '');
+        settings.timeoutSeconds = Number(cfg.timeout_seconds) || 60;
+        const fromPage = new URLSearchParams(location.search).get('server');
+        settings.server = cleanServer(fromPage || cfg.server_url || '');
+      });
+    function cleanServer(value) {
+      try {
+        const url = new URL(value);
+        return /^https?:$/.test(url.protocol) ? url.href.replace(/\/+$/, '') : '';
+      } catch { return ''; }
+    }
+    const panel = document.createElement('aside');
+    panel.className = 'qa-panel'; panel.hidden = true;
+    panel.setAttribute('aria-label', 'Ask a question about this slide');
+    panel.innerHTML = `
+      <div class="qa-head"><strong>Ask about slide <span class="qa-slide"></span></strong>
+        <button type="button" class="qa-close" aria-label="Close questions">×</button></div>
+      <p class="qa-note" hidden></p>
+      <div class="qa-log" aria-live="polite"></div>
+      <form class="qa-form">
+        <label class="qa-label" for="qa-question">Your question</label>
+        <textarea id="qa-question" rows="3" maxlength="2000" placeholder="For example: why does this need a transaction?"></textarea>
+        <div class="qa-actions"><button type="submit" class="qa-send">Ask</button><span class="qa-hint">Ctrl+Enter sends · Esc closes</span></div>
+      </form>`;
+    stage.append(panel);
+    const log = panel.querySelector('.qa-log'), note = panel.querySelector('.qa-note');
+    const box = panel.querySelector('textarea'), send = panel.querySelector('.qa-send'), formEl = panel.querySelector('form');
+    let busy = false;
+
+    function inline(text) {
+      return text.replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+        .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+    }
+    // A small markdown subset, rendered from escaped text: paragraphs, lists, code blocks, inline code, bold.
+    function markdown(source) {
+      const blocks = [], lines = escapeHtml(String(source)).split('\n');
+      for (let i = 0; i < lines.length;) {
+        if (/^```/.test(lines[i])) {
+          const code = []; i++;
+          while (i < lines.length && !/^```/.test(lines[i])) code.push(lines[i++]);
+          i++; blocks.push(`<pre><code>${code.join('\n')}</code></pre>`);
+        } else if (/^\s*([-*]|\d+\.)\s+/.test(lines[i])) {
+          const ordered = /^\s*\d+\./.test(lines[i]), items = [];
+          while (i < lines.length && /^\s*([-*]|\d+\.)\s+/.test(lines[i])) items.push(`<li>${inline(lines[i++].replace(/^\s*([-*]|\d+\.)\s+/, ''))}</li>`);
+          blocks.push(ordered ? `<ol>${items.join('')}</ol>` : `<ul>${items.join('')}</ul>`);
+        } else if (!lines[i].trim()) { i++; }
+        else {
+          const para = [];
+          while (i < lines.length && lines[i].trim() && !/^```|^\s*([-*]|\d+\.)\s+/.test(lines[i])) para.push(lines[i++]);
+          blocks.push(`<p>${inline(para.join(' ').replace(/^#{1,6}\s+/, ''))}</p>`);
+        }
+      }
+      return blocks.join('');
+    }
+    function entry(kind, html) {
+      const el = document.createElement('div');
+      el.className = `qa-entry qa-${kind}`; el.innerHTML = html;
+      log.append(el); log.scrollTop = log.scrollHeight;
+      return el;
+    }
+    function refresh() {
+      panel.querySelector('.qa-slide').textContent = `${current}: ${slides[current - 1].title || ''}`;
+      const configured = Boolean(settings.server);
+      note.hidden = configured;
+      note.textContent = configured ? '' : 'The Q&A server is not configured for this site, so questions cannot be sent yet. Ask your instructor in class or on the course page.';
+      box.disabled = !configured; send.disabled = !configured || busy;
+    }
+    function setOpen(open) {
+      panel.hidden = !open;
+      askToggle.setAttribute('aria-expanded', String(open));
+      stage.classList.toggle('qa-open', open);
+      if (open) ready.then(() => { refresh(); if (!box.disabled) box.focus(); });
+    }
+    async function ask(question) {
+      await ready;
+      if (!settings.server || busy) return;
+      const slide = slides[current - 1];
+      const payload = {course: settings.course, deck, slide_number: current, slide_title: slide.title || '',
+        slide_text: (slide.text || '').slice(0, 8000), question: question.slice(0, 2000)};
+      entry('question', `<span class="qa-who">You, slide ${current}</span>${markdown(question)}`);
+      const pending = entry('answer qa-pending', '<span class="qa-who">Answer</span><p>Thinking…</p>');
+      busy = true; refresh();
+      const controller = new AbortController();
+      const slow = setTimeout(() => { pending.querySelector('p').textContent = 'Still working on it. Long answers can take up to a minute.'; }, 8000);
+      const stop = setTimeout(() => controller.abort(), settings.timeoutSeconds * 1000);
+      try {
+        const response = await fetch(`${settings.server}/ask`, {method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify(payload), signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer'});
+        let data = null;
+        try { data = await response.json(); } catch { data = null; }
+        if (!response.ok) throw new Error(data?.error || `The Q&A server answered with an error (${response.status}).`);
+        if (!data || typeof data.answer !== 'string') throw new Error('The Q&A server sent a reply this page cannot read.');
+        pending.classList.remove('qa-pending');
+        pending.innerHTML = `<span class="qa-who">Answer</span>${markdown(data.answer)}`;
+        box.value = '';
+      } catch (error) {
+        pending.classList.remove('qa-pending'); pending.classList.add('qa-error');
+        const text = error.name === 'AbortError' ? `No answer after ${settings.timeoutSeconds} seconds. Try again, or ask a shorter question.`
+          : error.name === 'TypeError' ? 'Could not reach the Q&A server. Check your connection and try again.' : error.message;
+        pending.innerHTML = `<span class="qa-who">Not answered</span><p>${escapeHtml(text)}</p>`;
+      } finally {
+        clearTimeout(slow); clearTimeout(stop); busy = false; refresh();
+        if (!panel.hidden) box.focus();
+      }
+    }
+    formEl.addEventListener('submit', event => {
+      event.preventDefault();
+      const question = box.value.trim();
+      if (question) ask(question);
+    });
+    box.addEventListener('keydown', event => {
+      if (event.key === 'Enter' && (event.ctrlKey || event.metaKey)) { event.preventDefault(); formEl.requestSubmit(); }
+      if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); setOpen(false); askToggle.focus(); }
+    });
+    panel.querySelector('.qa-close').addEventListener('click', () => setOpen(false));
+    askToggle.addEventListener('click', () => setOpen(panel.hidden));
+    return {toggle: () => setOpen(panel.hidden), close: () => setOpen(false), isOpen: () => !panel.hidden, refresh: () => { if (!panel.hidden) refresh(); }};
+  })();
+
   function show(index) {
     current = Math.max(1, Math.min(slides.length, index || 1));
     const slide = slides[current - 1];
@@ -409,6 +543,7 @@
     links.replaceChildren(...slide.links.map(url => { const entry = document.createElement('li'), link = document.createElement('a'); link.href = url; link.textContent = url; entry.append(link); return entry; }));
     updateMode(slide);
     overlay.querySelector('.stage-count').textContent = `${current} / ${slides.length}`;
+    qa.refresh();
   }
   function fromHash() { show(Number(location.hash.slice(1).match(/^\d+$/)?.[0] || new URLSearchParams(location.search).get('slide'))); }
   function go(index) { const target = Math.max(1, Math.min(slides.length, index)); if (target !== current) location.hash = String(target); }
@@ -447,7 +582,7 @@
   fullToggle.addEventListener('click', () => setFull(!isFull()));
   overlay.querySelector('.stage-exit').addEventListener('click', event => { event.stopPropagation(); setFull(false); });
   stage.addEventListener('click', event => {
-    if (!isFull() || event.target.closest('a, button')) return;
+    if (!isFull() || event.target.closest('a, button, .qa-panel')) return;
     const box = stage.getBoundingClientRect();
     go(event.clientX < box.left + box.width / 3 ? current - 1 : current + 1);
   });
@@ -456,6 +591,8 @@
     const full = isFull();
     if (!full && event.target.closest('button, a, summary')) return;
     if (event.key === 'f' || event.key === 'F') { event.preventDefault(); setFull(!full); fullChanged(); return; }
+    if (event.key === 'q' || event.key === 'Q' || event.key === '?') { event.preventDefault(); qa.toggle(); return; }
+    if (event.key === 'Escape' && qa.isOpen()) { qa.close(); return; }
     if (event.key === 'Escape' && stage.classList.contains('pseudo-full')) { setFull(false); fullChanged(); return; }
     const keys = {ArrowLeft:current - 1, ArrowRight:current + 1, Home:1, End:slides.length};
     if (full) Object.assign(keys, {' ':current + 1, PageDown:current + 1, Enter:current + 1, ArrowDown:current + 1, PageUp:current - 1, Backspace:current - 1, ArrowUp:current - 1});

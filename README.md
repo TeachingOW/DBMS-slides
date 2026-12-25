@@ -110,6 +110,10 @@ On 2026-12-25 every deck was checked against the lecture time its meetings give 
 
 Every other deck already fills its time (01 is close: about 36 of 40 minutes). The 07, 08 and 09 additions are new sections at the end of each deck, made by `tools/extend_decks.py` from the text in `tools/deck_additions.py`; it renumbers the footers and adds the web slides. Every new SQL example was run on MySQL 8.0.46.
 
+## Questions about a slide
+
+Each web deck has an **Ask a question** button (also the Q or ? key, in the page and in full screen; Esc closes it). A student types a question about the slide on screen; the viewer sends it with that slide's number, title and text to a Q&A server and shows the answer. The server address is `server_url` in [`content/qa.json`](content/qa.json), empty for now, so the panel says the server is not configured; `?server=` in a deck's address overrides it for testing. A reference server with a stub mode and an optional Claude backend, and the protocol the C++ slides share, are in [`server/`](server/README.md).
+
 ## Full-screen mode
 
 Each web deck has a "Full screen" button beside the slide controls; F also turns it on and off, and Esc leaves it. In full screen the slide fills the screen at its own shape, Space, Enter, Page Down and the right or down arrow go forward, Page Up, Backspace and the left or up arrow go back, and a click on the left third of the slide goes back, anywhere else forward. The slide number and an exit button show faintly in the top right corner, and clearly when the mouse moves there. Browsers that block the full-screen request get a full-window view instead.
