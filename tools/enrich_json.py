@@ -566,6 +566,7 @@ def enrich_deck(name, pptx):
         if slide.get("source_part") != part:
             changed["source_part"] = changed.get("source_part", 0) + 1
             slide["source_part"] = part
+        authored = (slide.get("review") or {}).get("status") == "authored"
         root = pkg.xml(part) if part else None
         if root is None:
             continue
@@ -650,6 +651,22 @@ def enrich_deck(name, pptx):
                 target["resolved"] = props
                 fonts_in_runs = [rpr_props(first(r, "a:rPr"), theme).get("font") for r in x(p, "a:r|a:fld")]
                 runs = target.get("runs") or []
+                if authored and len(runs) == len(fonts_in_runs):
+                    # Slides written by tools/build_overview_decks.py style their text in each shape's own list
+                    # style, which `resolved` already holds. The converter fills run styles from the master's
+                    # title style instead (the shapes are title placeholders), so keep only what the run sets itself.
+                    for run, r in zip(runs, x(p, "a:r|a:fld")):
+                        rpr, style = first(r, "a:rPr"), run.get("style") or {}
+                        own = set()
+                        if rpr is not None:
+                            own |= {"sz"} if rpr.get("sz") else set()
+                            own |= {"b", "bold"} if rpr.get("b") is not None else set()
+                            own |= {"i", "italic"} if rpr.get("i") is not None else set()
+                            own |= {"color"} if first(rpr, "a:solidFill") is not None else set()
+                            own |= {"font", "font_resolved"} if first(rpr, "a:latin") is not None else set()
+                        for key in ("sz", "b", "bold", "i", "italic", "color", "font", "font_resolved"):
+                            if key not in own:
+                                style.pop(key, None)
                 if len(runs) == len(fonts_in_runs):
                     for run, font in zip(runs, fonts_in_runs):
                         if font:

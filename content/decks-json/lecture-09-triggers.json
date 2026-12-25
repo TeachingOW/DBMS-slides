@@ -93575,12 +93575,7 @@
                 {
                   "text": "Securing the Application and Testing Failures",
                   "style": {
-                    "sz": "2720",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
+                    "sz": "2720"
                   }
                 }
               ],
@@ -95906,14 +95901,7 @@
               "runs": [
                 {
                   "text": "A threat model for a database application",
-                  "style": {
-                    "sz": "3600",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -98238,14 +98226,7 @@
               "runs": [
                 {
                   "text": "SQL injection",
-                  "style": {
-                    "sz": "3600",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -101503,14 +101484,7 @@
               "runs": [
                 {
                   "text": "Least privilege with roles",
-                  "style": {
-                    "sz": "3600",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -104634,14 +104608,7 @@
               "runs": [
                 {
                   "text": "Triggers and procedures as guards",
-                  "style": {
-                    "sz": "3600",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -106966,14 +106933,7 @@
               "runs": [
                 {
                   "text": "Test the failures, not only the happy path",
-                  "style": {
-                    "sz": "3600",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -109298,14 +109258,7 @@
               "runs": [
                 {
                   "text": "Make repeats harmless",
-                  "style": {
-                    "sz": "3600",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -112563,14 +112516,7 @@
               "runs": [
                 {
                   "text": "Test a race: the last slot",
-                  "style": {
-                    "sz": "3600",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -115637,14 +115583,7 @@
               "runs": [
                 {
                   "text": "Summary",
-                  "style": {
-                    "sz": "3600",
-                    "font": "Arial",
-                    "color": {
-                      "type": "srgbClr",
-                      "value": "C00000"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {

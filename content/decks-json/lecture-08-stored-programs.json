@@ -93467,12 +93467,7 @@
                 {
                   "text": "Calling the Database from an Application",
                   "style": {
-                    "sz": "3307",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
+                    "sz": "3307"
                   }
                 }
               ],
@@ -95746,14 +95741,7 @@
               "runs": [
                 {
                   "text": "Connect with a driver",
-                  "style": {
-                    "sz": "3600",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -98857,14 +98845,7 @@
               "runs": [
                 {
                   "text": "Always use parameters",
-                  "style": {
-                    "sz": "3600",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -101968,14 +101949,7 @@
               "runs": [
                 {
                   "text": "Transactions from code",
-                  "style": {
-                    "sz": "3600",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -104997,14 +104971,7 @@
               "runs": [
                 {
                   "text": "Call a stored procedure",
-                  "style": {
-                    "sz": "3600",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -107818,14 +107785,7 @@
               "runs": [
                 {
                   "text": "Errors your code must handle",
-                  "style": {
-                    "sz": "3600",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -110847,14 +110807,7 @@
               "runs": [
                 {
                   "text": "Connections in a real application",
-                  "style": {
-                    "sz": "3600",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -113127,14 +113080,7 @@
               "runs": [
                 {
                   "text": "Object-relational mappers",
-                  "style": {
-                    "sz": "3600",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -115407,14 +115353,7 @@
               "runs": [
                 {
                   "text": "Summary",
-                  "style": {
-                    "sz": "3600",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "accent2"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {

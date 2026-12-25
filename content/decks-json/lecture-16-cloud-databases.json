@@ -45,12 +45,7 @@
                 {
                   "text": "Cloud Databases",
                   "style": {
-                    "sz": "6300",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
+                    "sz": "6300"
                   }
                 }
               ],
@@ -2296,14 +2291,7 @@
               "runs": [
                 {
                   "text": "From your own server to a managed service",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -4708,14 +4696,7 @@
               "runs": [
                 {
                   "text": "Shared responsibility",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -7733,14 +7714,7 @@
               "runs": [
                 {
                   "text": "Backups and point-in-time recovery",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -10574,14 +10548,7 @@
               "runs": [
                 {
                   "text": "Read replicas",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -13549,14 +13516,7 @@
               "runs": [
                 {
                   "text": "High availability and failover",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -16774,14 +16734,7 @@
               "runs": [
                 {
                   "text": "Consistency choices",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -19370,14 +19323,7 @@
               "runs": [
                 {
                   "text": "Separating storage and compute",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -21966,14 +21912,7 @@
               "runs": [
                 {
                   "text": "Scaling writes",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -24378,14 +24317,7 @@
               "runs": [
                 {
                   "text": "Choosing a shard key",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -27319,14 +27251,7 @@
               "runs": [
                 {
                   "text": "Transactions across servers",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -29731,14 +29656,7 @@
               "runs": [
                 {
                   "text": "Serverless and autoscaling",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -32143,14 +32061,7 @@
               "runs": [
                 {
                   "text": "What it costs",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -35134,14 +35045,7 @@
               "runs": [
                 {
                   "text": "Paying per byte scanned",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -38225,14 +38129,7 @@
               "runs": [
                 {
                   "text": "Operational database or warehouse?",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -40821,14 +40718,7 @@
               "runs": [
                 {
                   "text": "Security in the cloud",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -43233,14 +43123,7 @@
               "runs": [
                 {
                   "text": "Watching performance",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -46174,14 +46057,7 @@
               "runs": [
                 {
                   "text": "Moving a database to a managed service",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -49165,14 +49041,7 @@
               "runs": [
                 {
                   "text": "Choosing a service",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -51577,14 +51446,7 @@
               "runs": [
                 {
                   "text": "Summary",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {

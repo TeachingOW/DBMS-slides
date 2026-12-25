@@ -19928,12 +19928,7 @@
                 {
                   "text": "More Recursive SQL in MySQL",
                   "style": {
-                    "sz": "4900",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
+                    "sz": "4900"
                   }
                 }
               ],
@@ -22207,14 +22202,7 @@
               "runs": [
                 {
                   "text": "Generate a series",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -25266,14 +25254,7 @@
               "runs": [
                 {
                   "text": "Walk a hierarchy with its depth",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -28429,14 +28410,7 @@
               "runs": [
                 {
                   "text": "Carry the path",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -31406,14 +31380,7 @@
               "runs": [
                 {
                   "text": "Stop at cycles",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -34435,14 +34402,7 @@
               "runs": [
                 {
                   "text": "MySQL's limits on recursion",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -37360,14 +37320,7 @@
               "runs": [
                 {
                   "text": "How the database runs it",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -39640,14 +39593,7 @@
               "runs": [
                 {
                   "text": "Summary",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {

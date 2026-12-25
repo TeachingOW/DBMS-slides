@@ -45,12 +45,7 @@
                 {
                   "text": "ETL and Data Pipelines",
                   "style": {
-                    "sz": "5154",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
+                    "sz": "5154"
                   }
                 }
               ],
@@ -2296,14 +2291,7 @@
               "runs": [
                 {
                   "text": "Why move data at all?",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -4708,14 +4696,7 @@
               "runs": [
                 {
                   "text": "Operational and analytical work side by side",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -7120,14 +7101,7 @@
               "runs": [
                 {
                   "text": "Sources and formats",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -9532,14 +9506,7 @@
               "runs": [
                 {
                   "text": "ETL and ELT",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -11944,14 +11911,7 @@
               "runs": [
                 {
                   "text": "A pipeline in stages",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -14540,14 +14500,7 @@
               "runs": [
                 {
                   "text": "Extract: full or incremental",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -17665,14 +17618,7 @@
               "runs": [
                 {
                   "text": "Keep the watermark in a table",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -20856,14 +20802,7 @@
               "runs": [
                 {
                   "text": "Extract from MySQL to a file",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -23797,14 +23736,7 @@
               "runs": [
                 {
                   "text": "Change data capture from the binary log",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -26872,14 +26804,7 @@
               "runs": [
                 {
                   "text": "Staging tables",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -30063,14 +29988,7 @@
               "runs": [
                 {
                   "text": "Transform with SQL",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -33338,14 +33256,7 @@
               "runs": [
                 {
                   "text": "Remove duplicates",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -36329,14 +36240,7 @@
               "runs": [
                 {
                   "text": "Validate and keep the rejects",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -39470,14 +39374,7 @@
               "runs": [
                 {
                   "text": "Look up keys in the target",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -42561,14 +42458,7 @@
               "runs": [
                 {
                   "text": "History: slowly changing dimensions",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -45652,14 +45542,7 @@
               "runs": [
                 {
                   "text": "Load so a rerun is safe",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -48927,14 +48810,7 @@
               "runs": [
                 {
                   "text": "Four ways to load",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -51523,14 +51399,7 @@
               "runs": [
                 {
                   "text": "Swap a rebuilt table in one step",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -54564,14 +54433,7 @@
               "runs": [
                 {
                   "text": "Log every batch",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -57605,14 +57467,7 @@
               "runs": [
                 {
                   "text": "Data quality checks",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -60730,14 +60585,7 @@
               "runs": [
                 {
                   "text": "Freshness and volume checks",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -63771,14 +63619,7 @@
               "runs": [
                 {
                   "text": "A small pipeline in Python",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -66912,14 +66753,7 @@
               "runs": [
                 {
                   "text": "Scheduling and change data capture",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -69324,14 +69158,7 @@
               "runs": [
                 {
                   "text": "Orchestration: tasks and dependencies",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -72265,14 +72092,7 @@
               "runs": [
                 {
                   "text": "Backfills and late data",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -74677,14 +74497,7 @@
               "runs": [
                 {
                   "text": "Common pitfalls",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -77089,14 +76902,7 @@
               "runs": [
                 {
                   "text": "Worked example: the daily price file",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -79501,14 +79307,7 @@
               "runs": [
                 {
                   "text": "Where this goes next",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
@@ -81913,14 +81712,7 @@
               "runs": [
                 {
                   "text": "Summary",
-                  "style": {
-                    "sz": "4400",
-                    "font": "+mj-lt",
-                    "color": {
-                      "type": "schemeClr",
-                      "value": "tx1"
-                    }
-                  }
+                  "style": {}
                 }
               ],
               "paragraph_format": {
