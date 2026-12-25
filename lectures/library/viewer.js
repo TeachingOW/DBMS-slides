@@ -365,12 +365,22 @@
   const sourceImage = document.querySelector('[data-slide]');
   const jsonView = document.createElement('div');
   jsonView.className = 'json-slide-view';
-  sourceImage.before(jsonView);
+  // The stage holds both views, so full-screen mode shows whichever is on.
+  const stage = document.createElement('div');
+  stage.className = 'slide-stage';
+  sourceImage.before(stage);
+  stage.append(jsonView, sourceImage);
   sourceImage.hidden = true;
+  const overlay = document.createElement('div');
+  overlay.className = 'stage-overlay';
+  overlay.innerHTML = '<span class="stage-count" aria-live="polite"></span><button type="button" class="stage-exit">Exit full screen (Esc)</button>';
+  stage.append(overlay);
   const caption = document.querySelector('[data-caption]'), status = document.querySelector('[data-status]'), previous = document.querySelector('[data-prev]'), next = document.querySelector('[data-next]'), form = document.querySelector('[data-jump]'), number = form.querySelector('input'), transcript = document.querySelector('[data-text]'), links = document.querySelector('[data-links]');
   const sourceToggle = document.createElement('button');
   sourceToggle.type = 'button'; sourceToggle.textContent = 'Show PowerPoint source image';
-  document.querySelector('.slide-controls').append(sourceToggle);
+  const fullToggle = document.createElement('button');
+  fullToggle.type = 'button'; fullToggle.textContent = 'Full screen'; fullToggle.title = 'Full screen (F). Arrows, Space or a click move between slides; Esc leaves.';
+  document.querySelector('.slide-controls').append(sourceToggle, fullToggle);
   let current = 1, sourceMode = false;
   number.max = slides.length;
   document.querySelector('[data-total]').textContent = `of ${slides.length}`;
@@ -398,6 +408,7 @@
     transcript.textContent = slide.text || 'No selectable text on this slide.';
     links.replaceChildren(...slide.links.map(url => { const entry = document.createElement('li'), link = document.createElement('a'); link.href = url; link.textContent = url; entry.append(link); return entry; }));
     updateMode(slide);
+    overlay.querySelector('.stage-count').textContent = `${current} / ${slides.length}`;
   }
   function fromHash() { show(Number(location.hash.slice(1).match(/^\d+$/)?.[0] || new URLSearchParams(location.search).get('slide'))); }
   function go(index) { const target = Math.max(1, Math.min(slides.length, index)); if (target !== current) location.hash = String(target); }
@@ -405,9 +416,41 @@
   next.addEventListener('click', () => go(current + 1));
   sourceToggle.addEventListener('click', () => { sourceMode = !sourceMode; updateMode(slides[current - 1]); });
   form.addEventListener('submit', event => { event.preventDefault(); go(number.valueAsNumber); });
+  // Full screen: the browser's Fullscreen API where it exists, otherwise the stage covers the window.
+  const isFull = () => document.fullscreenElement === stage || document.webkitFullscreenElement === stage || stage.classList.contains('pseudo-full');
+  function setFull(on) {
+    if (on === isFull()) return;
+    if (on) {
+      const request = stage.requestFullscreen || stage.webkitRequestFullscreen;
+      if (request) Promise.resolve(request.call(stage)).catch(() => stage.classList.add('pseudo-full'));
+      else stage.classList.add('pseudo-full');
+    } else if (stage.classList.contains('pseudo-full')) stage.classList.remove('pseudo-full');
+    else (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+  }
+  function fullChanged() {
+    const on = isFull();
+    stage.classList.toggle('is-full', on);
+    fullToggle.setAttribute('aria-pressed', String(on));
+    document.body.classList.toggle('stage-locked', stage.classList.contains('pseudo-full'));
+    requestAnimationFrame(() => fitText(jsonView));
+  }
+  document.addEventListener('fullscreenchange', fullChanged);
+  document.addEventListener('webkitfullscreenchange', fullChanged);
+  fullToggle.addEventListener('click', () => { setFull(!isFull()); fullChanged(); });
+  overlay.querySelector('.stage-exit').addEventListener('click', () => { setFull(false); fullChanged(); });
+  stage.addEventListener('click', event => {
+    if (!isFull() || event.target.closest('a, button')) return;
+    const box = stage.getBoundingClientRect();
+    go(event.clientX < box.left + box.width / 3 ? current - 1 : current + 1);
+  });
   document.addEventListener('keydown', event => {
-    if (event.target.closest('input, button, a, summary') || event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.altKey || event.ctrlKey || event.metaKey || event.target.closest('input, select, textarea')) return;
+    const full = isFull();
+    if (!full && event.target.closest('button, a, summary')) return;
+    if (event.key === 'f' || event.key === 'F') { event.preventDefault(); setFull(!full); fullChanged(); return; }
+    if (event.key === 'Escape' && stage.classList.contains('pseudo-full')) { setFull(false); fullChanged(); return; }
     const keys = {ArrowLeft:current - 1, ArrowRight:current + 1, Home:1, End:slides.length};
+    if (full) Object.assign(keys, {' ':current + 1, PageDown:current + 1, Enter:current + 1, ArrowDown:current + 1, PageUp:current - 1, Backspace:current - 1, ArrowUp:current - 1});
     if (Object.hasOwn(keys, event.key)) { event.preventDefault(); go(keys[event.key]); }
   });
   window.addEventListener('hashchange', fromHash);
