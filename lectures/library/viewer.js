@@ -416,28 +416,36 @@
   next.addEventListener('click', () => go(current + 1));
   sourceToggle.addEventListener('click', () => { sourceMode = !sourceMode; updateMode(slides[current - 1]); });
   form.addEventListener('submit', event => { event.preventDefault(); go(number.valueAsNumber); });
-  // Full screen: the browser's Fullscreen API where it exists, otherwise the stage covers the window.
-  const isFull = () => document.fullscreenElement === stage || document.webkitFullscreenElement === stage || stage.classList.contains('pseudo-full');
+  // Full screen: the stage covers the window (a fixed layer), and the page asks the browser for full
+  // screen too, so its toolbars go away. Leaving the browser's full screen (Esc) also closes the layer.
+  const isFull = () => stage.classList.contains('pseudo-full');
+  const browserFull = () => document.fullscreenElement || document.webkitFullscreenElement;
+  let wasBrowserFull = false;
   function setFull(on) {
     if (on === isFull()) return;
+    stage.classList.toggle('pseudo-full', on);
     if (on) {
-      const request = stage.requestFullscreen || stage.webkitRequestFullscreen;
-      if (request) Promise.resolve(request.call(stage)).catch(() => stage.classList.add('pseudo-full'));
-      else stage.classList.add('pseudo-full');
-    } else if (stage.classList.contains('pseudo-full')) stage.classList.remove('pseudo-full');
-    else (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+      const root = document.documentElement, request = root.requestFullscreen || root.webkitRequestFullscreen;
+      if (request) Promise.resolve(request.call(root)).catch(() => {});
+    } else if (browserFull()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    fullChanged();
   }
   function fullChanged() {
     const on = isFull();
     stage.classList.toggle('is-full', on);
     fullToggle.setAttribute('aria-pressed', String(on));
-    document.body.classList.toggle('stage-locked', stage.classList.contains('pseudo-full'));
+    document.body.classList.toggle('stage-locked', on);
     requestAnimationFrame(() => fitText(jsonView));
   }
-  document.addEventListener('fullscreenchange', fullChanged);
-  document.addEventListener('webkitfullscreenchange', fullChanged);
-  fullToggle.addEventListener('click', () => { setFull(!isFull()); fullChanged(); });
-  overlay.querySelector('.stage-exit').addEventListener('click', () => { setFull(false); fullChanged(); });
+  function browserFullChanged() {
+    if (browserFull()) wasBrowserFull = true;
+    else if (wasBrowserFull) { wasBrowserFull = false; setFull(false); }
+    fullChanged();
+  }
+  document.addEventListener('fullscreenchange', browserFullChanged);
+  document.addEventListener('webkitfullscreenchange', browserFullChanged);
+  fullToggle.addEventListener('click', () => setFull(!isFull()));
+  overlay.querySelector('.stage-exit').addEventListener('click', event => { event.stopPropagation(); setFull(false); });
   stage.addEventListener('click', event => {
     if (!isFull() || event.target.closest('a, button')) return;
     const box = stage.getBoundingClientRect();
