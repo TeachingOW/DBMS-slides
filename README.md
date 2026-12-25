@@ -112,7 +112,7 @@ Every other deck already fills its time (01 is close: about 36 of 40 minutes). T
 
 ## Full-screen mode
 
-Each web deck has a "Full screen" button beside the slide controls; F also turns it on and off, and Esc leaves it. In full screen the slide fills the screen at its own shape, Space, Enter, Page Down and the right or down arrow go forward, Page Up, Backspace and the left or up arrow go back, and a click on the left third of the slide goes back, anywhere else forward. The slide number shows in the bottom corner when the mouse moves there. Browsers that block the full-screen request get a full-window view instead.
+Each web deck has a "Full screen" button beside the slide controls; F also turns it on and off, and Esc leaves it. In full screen the slide fills the screen at its own shape, Space, Enter, Page Down and the right or down arrow go forward, Page Up, Backspace and the left or up arrow go back, and a click on the left third of the slide goes back, anywhere else forward. The slide number and an exit button show faintly in the top right corner, and clearly when the mouse moves there. Browsers that block the full-screen request get a full-window view instead.
 
 ## Labs
 
